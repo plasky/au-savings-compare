@@ -537,13 +537,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "features": [
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "At call account denominated in a foreign currency provided you do so prior to the relevant \"cut off time\" for the applicable currency otherwise it will be the next business day.",
-            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
-          }
-        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -562,6 +555,13 @@
             "applicationFrequency": "P1Y",
             "additionalInfo": "The rate will vary depending upon the currency pair and interest tiers involved.",
             "applicationType": "PERIODIC"
+          }
+        ],
+        "features": [
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "At call account denominated in a foreign currency provided you do so prior to the relevant \"cut off time\" for the applicable currency otherwise it will be the next business day.",
+            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
           }
         ],
         "additionalInformation": {
@@ -2226,6 +2226,7 @@
             "additionalInfo": "Existing customers only"
           }
         ],
+        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -2238,7 +2239,6 @@
             "additionalValue": "1.00"
           }
         ],
-        "eligibility": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",
@@ -3580,13 +3580,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [],
-        "eligibility": [
-          {
-            "eligibilityType": "OTHER",
-            "additionalInfo": "Grow your balance every month "
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -3603,6 +3596,13 @@
           {
             "featureType": "DIGITAL_BANKING",
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
+          }
+        ],
+        "constraints": [],
+        "eligibility": [
+          {
+            "eligibilityType": "OTHER",
+            "additionalInfo": "Grow your balance every month "
           }
         ],
         "fees": [],
@@ -4282,6 +4282,7 @@
             "featureType": "NPP_ENABLED"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "MAX_AGE",
@@ -4289,7 +4290,6 @@
             "additionalInfo": "Available to children under 12 years. Account must be opened in the childs names with a parent or guardian acting as a non-titled member."
           }
         ],
-        "constraints": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [

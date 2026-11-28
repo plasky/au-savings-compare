@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-11-28T22:28:50.839Z · report 2026-11-28T22:28:52.640Z
+Crawled 2026-11-28T22:35:21.979Z · report 2026-11-28T22:35:23.356Z
 
 ## Coverage
 
@@ -14,7 +14,7 @@ Crawled 2026-11-28T22:28:50.839Z · report 2026-11-28T22:28:52.640Z
 | Product details fetched | 1536 ok, 1 failed |
 | Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 753, TERM_DEPOSITS: 644 |
 | List endpoint versions (x-v) | 5: 255, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1465, 6: 38, 5: 16, 4: 13, none: 3, : 1 |
+| Detail endpoint versions (x-v) | 7: 1468, 6: 38, 5: 16, 4: 13, : 1 |
 | Browser-callable (CORS ok with x-v) | 242 / 259 |
 
 ### Endpoints that failed

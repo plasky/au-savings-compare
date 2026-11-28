@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-11-28T00:11:03.872Z · report 2026-11-28T00:11:05.038Z
+Crawled 2026-11-28T22:28:50.839Z · report 2026-11-28T22:28:52.640Z
 
 ## Coverage
 
@@ -11,10 +11,10 @@ Crawled 2026-11-28T00:11:03.872Z · report 2026-11-28T00:11:05.038Z
 | Unique product endpoints crawled | 306 |
 | Endpoints answering | 259 / 306 |
 | In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 886, TERM_DEPOSITS: 651 |
-| Product details fetched | 1535 ok, 2 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 752, TERM_DEPOSITS: 644 |
+| Product details fetched | 1536 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 753, TERM_DEPOSITS: 644 |
 | List endpoint versions (x-v) | 5: 255, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1467, 6: 38, 5: 16, 4: 13, none: 1 |
+| Detail endpoint versions (x-v) | 7: 1465, 6: 38, 5: 16, 4: 13, none: 3, : 1 |
 | Browser-callable (CORS ok with x-v) | 242 / 259 |
 
 ### Endpoints that failed
@@ -73,10 +73,10 @@ Crawled 2026-11-28T00:11:03.872Z · report 2026-11-28T00:11:05.038Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1779, BONUS: 249, FIXED: 102, INTRODUCTORY: 41, BUNDLE_BONUS: 3 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1788, BONUS: 249, FIXED: 102, INTRODUCTORY: 41, BUNDLE_BONUS: 3 |
 | TERM_DEPOSITS | FIXED: 6306, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 10, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10093, PER_TIER: 1025
+Tier application methods: WHOLE_BALANCE: 10102, PER_TIER: 1025
 
 ## Bonus conditions
 
@@ -90,19 +90,13 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 95, DEPOSIT_BALANCE_INCREASED: 5
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 165 | 162 | 10 | 3 | 3 | 0 |
-
-| Brand | Product | Headline | Why |
-| --- | --- | --- | --- |
-| Bankwest | Bankwest Easy Saver | 11.50% | bonus/intro rows |
-| IMB Bank | Reward Saver Kick Start | 6.20% | bonus/intro rows |
-| CommBank | NetBank Saver | 5.75% | bonus/intro rows |
+| 165 | 165 | 10 | 0 | 0 | 0 |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
-| DETAIL_MISSING | 2 | In-scope product whose detail request failed |
+| DETAIL_MISSING | 1 | In-scope product whose detail request failed |
 | NO_DEPOSIT_RATES | 139 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
@@ -115,12 +109,11 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 95, DEPOSIT_BALANCE_INCREASED: 5
 | OVERLAPPING_BASE_ROWS | 21 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 19 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 374 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 375 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
 - Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)
-- St.George Bank — STGTrBusFreedomBusinessAccount: http-404 (404 | Resource Not Found | Product not found)
 
 </details>
 

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T00:11:05.038Z",
+  "generatedAt": "2026-11-28T22:28:52.640Z",
   "crawl": {
-    "crawledAt": "2026-11-28T00:11:03.872Z",
+    "crawledAt": "2026-11-28T22:28:50.839Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
@@ -297,8 +297,9 @@
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1467,
-      "none": 1
+      "7": 1465,
+      "": 1,
+      "none": 3
     },
     "cors": {
       "browserReady": 242,
@@ -312,17 +313,17 @@
       "TRANS_AND_SAVINGS_ACCOUNTS": 886,
       "TERM_DEPOSITS": 651
     },
-    "detailsOk": 1535,
-    "detailsMissing": 2,
+    "detailsOk": 1536,
+    "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 752,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 753,
       "TERM_DEPOSITS": 644
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1779,
+        "VARIABLE": 1788,
         "FIXED": 102,
         "BONUS": 249,
         "INTRODUCTORY": 41,
@@ -337,7 +338,7 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10093,
+      "WHOLE_BALANCE": 10102,
       "PER_TIER": 1025
     }
   },
@@ -365,10 +366,9 @@
     {
       "code": "DETAIL_MISSING",
       "description": "In-scope product whose detail request failed",
-      "count": 2,
+      "count": 1,
       "examples": [
-        "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)",
-        "St.George Bank — STGTrBusFreedomBusinessAccount: http-404 (404 | Resource Not Found | Product not found)"
+        "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)"
       ]
     },
     {
@@ -554,7 +554,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 374,
+      "count": 375,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -976,45 +976,14 @@
   "review": {
     "stats": {
       "candidates": 165,
-      "reviewed": 162,
+      "reviewed": 165,
       "rateOnly": 10,
-      "reworded": 2,
-      "stale": 3,
-      "queued": 3,
+      "reworded": 0,
+      "stale": 0,
+      "queued": 0,
       "belowThreshold": 0,
       "threshold": 0.03
     },
-    "top": [
-      {
-        "key": "bankwest-c032c0:d10438974ab8417bab388149da5053bb",
-        "brand": "Bankwest",
-        "name": "Bankwest Easy Saver",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.115,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      },
-      {
-        "key": "imb-bank-198820:TSA-22-2",
-        "brand": "IMB Bank",
-        "name": "Reward Saver Kick Start",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.062,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      },
-      {
-        "key": "commbank-5b7d50:ad22b1f0967349e8a5d586afe7f0d845",
-        "brand": "CommBank",
-        "name": "NetBank Saver",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.0575,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      }
-    ]
+    "top": []
   }
 }

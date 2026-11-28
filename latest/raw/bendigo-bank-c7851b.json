@@ -1467,6 +1467,7 @@
         "applicationUri": "https://www.bendigobank.com.au/personal/transaction-accounts/concession-account/",
         "isTailored": false,
         "bundles": [],
+        "cardArt": [],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS"
@@ -1482,7 +1483,6 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "cardArt": [],
         "constraints": [],
         "eligibility": [
           {
@@ -3580,6 +3580,13 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
+        "eligibility": [
+          {
+            "eligibilityType": "OTHER",
+            "additionalInfo": "Grow your balance every month "
+          }
+        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -3596,13 +3603,6 @@
           {
             "featureType": "DIGITAL_BANKING",
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
-          }
-        ],
-        "constraints": [],
-        "eligibility": [
-          {
-            "eligibilityType": "OTHER",
-            "additionalInfo": "Grow your balance every month "
           }
         ],
         "fees": [],
@@ -4282,7 +4282,6 @@
             "featureType": "NPP_ENABLED"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "MAX_AGE",
@@ -4290,6 +4289,7 @@
             "additionalInfo": "Available to children under 12 years. Account must be opened in the childs names with a parent or guardian acting as a non-titled member."
           }
         ],
+        "constraints": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [

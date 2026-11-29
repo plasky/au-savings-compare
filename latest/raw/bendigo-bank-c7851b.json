@@ -537,6 +537,13 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "features": [
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "At call account denominated in a foreign currency provided you do so prior to the relevant \"cut off time\" for the applicable currency otherwise it will be the next business day.",
+            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
+          }
+        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -545,8 +552,8 @@
           }
         ],
         "eligibility": [],
-        "fees": [],
         "lendingRates": [],
+        "fees": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -555,13 +562,6 @@
             "applicationFrequency": "P1Y",
             "additionalInfo": "The rate will vary depending upon the currency pair and interest tiers involved.",
             "applicationType": "PERIODIC"
-          }
-        ],
-        "features": [
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "At call account denominated in a foreign currency provided you do so prior to the relevant \"cut off time\" for the applicable currency otherwise it will be the next business day.",
-            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
           }
         ],
         "additionalInformation": {
@@ -2226,7 +2226,6 @@
             "additionalInfo": "Existing customers only"
           }
         ],
-        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -2239,6 +2238,7 @@
             "additionalValue": "1.00"
           }
         ],
+        "eligibility": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",

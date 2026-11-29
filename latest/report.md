@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-11-28T22:35:21.979Z · report 2026-11-28T22:35:23.356Z
+Crawled 2026-11-29T22:48:49.653Z · report 2026-11-29T22:48:51.530Z
 
 ## Coverage
 
@@ -10,11 +10,11 @@ Crawled 2026-11-28T22:35:21.979Z · report 2026-11-28T22:35:23.356Z
 | Brands in scope (banking + non-bank lending) | 306 |
 | Unique product endpoints crawled | 306 |
 | Endpoints answering | 259 / 306 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 886, TERM_DEPOSITS: 651 |
-| Product details fetched | 1536 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 753, TERM_DEPOSITS: 644 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 886, TERM_DEPOSITS: 649 |
+| Product details fetched | 1533 ok, 2 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 752, TERM_DEPOSITS: 642 |
 | List endpoint versions (x-v) | 5: 255, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1468, 6: 38, 5: 16, 4: 13, : 1 |
+| Detail endpoint versions (x-v) | 7: 1465, 6: 38, 5: 16, 4: 13, none: 1 |
 | Browser-callable (CORS ok with x-v) | 242 / 259 |
 
 ### Endpoints that failed
@@ -73,30 +73,30 @@ Crawled 2026-11-28T22:35:21.979Z · report 2026-11-28T22:35:23.356Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1788, BONUS: 249, FIXED: 102, INTRODUCTORY: 41, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 6306, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 10, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1786, BONUS: 247, FIXED: 102, INTRODUCTORY: 38, BUNDLE_BONUS: 3 |
+| TERM_DEPOSITS | FIXED: 6304, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 10, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10102, PER_TIER: 1025
+Tier application methods: WHOLE_BALANCE: 10096, PER_TIER: 1025
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 262 | 165 (63%) | 0 (0%) | 53 (20%) | 44 (17%) |
+| 260 | 163 (63%) | 0 (0%) | 53 (20%) | 44 (17%) |
 
-Structured condition types: MIN_DEPOSIT_AMOUNT: 95, DEPOSIT_BALANCE_INCREASED: 55, MAX_WITHDRAWALS: 49, OTHER: 19, MIN_PURCHASES: 12, ONLINE_ONLY: 9, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
+Structured condition types: MIN_DEPOSIT_AMOUNT: 93, DEPOSIT_BALANCE_INCREASED: 55, MAX_WITHDRAWALS: 49, OTHER: 19, MIN_PURCHASES: 12, ONLINE_ONLY: 9, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
 ## Claude review queue (weekly, in chat)
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 165 | 165 | 10 | 0 | 0 | 0 |
+| 163 | 163 | 10 | 0 | 0 | 0 |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
-| DETAIL_MISSING | 1 | In-scope product whose detail request failed |
+| DETAIL_MISSING | 2 | In-scope product whose detail request failed |
 | NO_DEPOSIT_RATES | 139 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
@@ -107,12 +107,13 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 95, DEPOSIT_BALANCE_INCREASED: 5
 | BONUS_FREE_TEXT_ONLY | 53 | Bonus rate whose conditions exist only as free text |
 | HEADLINE_IMPLAUSIBLE | 9 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
 | OVERLAPPING_BASE_ROWS | 21 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
-| INTRO_MAYBE_TOTAL | 19 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
+| INTRO_MAYBE_TOTAL | 18 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 375 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 373 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
+- Bank of Melbourne — BOMSavMaxiSaver: http-404 (404 | Resource Not Found | Product not found)
 - Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)
 
 </details>
@@ -223,12 +224,12 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 95, DEPOSIT_BALANCE_INCREASED: 5
 
 <details><summary>INTRO_MAYBE_TOTAL — examples</summary>
 
-- Bank of Melbourne — Maxi Saver: base 1.25%, intro 4.15%
 - Bank of Queensland — Business WebSavings Account: base 1.50%, intro 5.00%
 - Bank of Queensland — Superannuation Savings Account: base 1.00%, intro 3.35%
 - BankSA — Maxi Saver: base 1.25%, intro 4.15%
 - bcu — Bonus Saver: base 0.05%, intro 5.80%
 - BNK Bank (Goldfields Money/BCHL) — Cash Management Account: base 4.50%, intro 5.10%
+- CommBank — NetBank Saver: base 2.50%, intro 3.25%
 
 </details>
 
@@ -280,11 +281,11 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | Summerland Bank | iSave Online | — | — | 5.95% | 5.95% | intro may be total |
 | Rabobank | PremiumSaver | 0.90% | 5.00% | — | 5.90% |  |
 | Bank First Production | Strong Start Saver | 5.90% | — | — | 5.90% |  |
-| Bank of Melbourne | Maxi Saver | 1.25% | 0.45% | 4.15% | 5.85% | intro may be total |
 | Bank of Queensland | Smart Saver Account | 0.05% | 5.80% | — | 5.85% |  |
 | BankSA | Maxi Saver | 1.25% | 0.45% | 4.15% | 5.85% | intro may be total |
 | bcu | Bonus Saver | 0.05% | — | 5.80% | 5.85% | intro may be total |
 | ME Bank | HomeME | 0.05% | 5.80% | — | 5.85% |  |
+| P&N Bank | Hi Saver Account | 0.05% | — | 5.80% | 5.85% | intro may be total |
 
 ## Top 12-month term deposits (personal AUD products)
 

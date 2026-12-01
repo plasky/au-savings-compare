@@ -20,9 +20,9 @@
     "pagesFetched": 1,
     "productCount": 48,
     "categoryCounts": {
+      "TERM_DEPOSITS": 1,
       "RESIDENTIAL_MORTGAGES": 25,
       "TRANS_AND_SAVINGS_ACCOUNTS": 9,
-      "TERM_DEPOSITS": 1,
       "PERS_LOANS": 10,
       "CRED_AND_CHRG_CARDS": 3
     }
@@ -35,7 +35,7 @@
         "productId": "CREDITUNIONSA_INV",
         "effectiveFrom": "2019-04-04T00:00:00.000+11:00",
         "effectiveTo": "2099-06-01T00:00:00.000+10:00",
-        "lastUpdated": "2026-11-04T00:00:00.000+11:00",
+        "lastUpdated": "2026-12-01T00:00:00.000+11:00",
         "productCategory": "TERM_DEPOSITS",
         "name": "Term Deposit",
         "description": "Term Deposits allow you to lock away funds and earn a fixed interest rate for a set period, so you know exactly how much money you will earn. You can start with investing as little as $1,000. Term Deposits with terms of three, six or nine months automatically have interest paid at maturity. The interest may be paid to a savings account or reinvested. For terms of 12 months or longer, you can have interest paid to your savings account as regularly as fortnightly, monthly, quarterly or annually - it’s your choice!",
@@ -96,7 +96,7 @@
         "depositRates": [
           {
             "depositRateType": "FIXED",
-            "rate": "0.053",
+            "rate": "0.03",
             "calculationFrequency": "P1D",
             "applicationType": "MATURITY",
             "applicationFrequency": "P6M",
@@ -106,7 +106,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.03",
+            "rate": "0.0555",
             "calculationFrequency": "P1D",
             "applicationType": "MATURITY",
             "applicationFrequency": "P5M",
@@ -206,7 +206,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.054",
+            "rate": "0.03",
             "calculationFrequency": "P1D",
             "applicationType": "MATURITY",
             "applicationFrequency": "P4M",
@@ -419,11 +419,6 @@
         "bundles": [],
         "features": [
           {
-            "featureType": "DIGITAL_WALLET",
-            "additionalValue": "Google Pay",
-            "additionalInfoUri": "https://www.creditunionsa.com.au/tools/digital-wallet/"
-          },
-          {
             "featureType": "CARD_ACCESS",
             "additionalValue": "Visa debit card",
             "additionalInfoUri": "https://www.creditunionsa.com.au/accounts/transaction-accounts/55-account/"
@@ -440,6 +435,11 @@
           {
             "featureType": "DIGITAL_WALLET",
             "additionalValue": "Apple Pay",
+            "additionalInfoUri": "https://www.creditunionsa.com.au/tools/digital-wallet/"
+          },
+          {
+            "featureType": "DIGITAL_WALLET",
+            "additionalValue": "Google Pay",
             "additionalInfoUri": "https://www.creditunionsa.com.au/tools/digital-wallet/"
           },
           {
@@ -1591,19 +1591,6 @@
         "eligibility": [],
         "fees": [
           {
-            "name": "Paper Statement",
-            "feeType": "PERIODIC",
-            "currency": "AUD",
-            "additionalValue": "Paper Statement Fee",
-            "additionalInfo": "If you have not opted in for eStatements and we send a paper statements to your nominated postal address we have on record. Note: An electronic statement can be requested at any time with no fee payable.",
-            "additionalInfoUri": "https://www.creditunionsa.com.au/fees/other-fees/",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "2.00"
-            },
-            "discounts": []
-          },
-          {
             "name": "Deposit Periodic",
             "feeType": "PERIODIC",
             "currency": "AUD",
@@ -1669,6 +1656,19 @@
                 "feeMinimum": "0.01",
                 "feeMaximum": "9999999.99"
               }
+            },
+            "discounts": []
+          },
+          {
+            "name": "Paper Statement",
+            "feeType": "PERIODIC",
+            "currency": "AUD",
+            "additionalValue": "Paper Statement Fee",
+            "additionalInfo": "If you have not opted in for eStatements and we send a paper statements to your nominated postal address we have on record. Note: An electronic statement can be requested at any time with no fee payable.",
+            "additionalInfoUri": "https://www.creditunionsa.com.au/fees/other-fees/",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "2.00"
             },
             "discounts": []
           },

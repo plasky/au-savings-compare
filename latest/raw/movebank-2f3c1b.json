@@ -20,10 +20,10 @@
     "pagesFetched": 1,
     "productCount": 17,
     "categoryCounts": {
+      "TRANS_AND_SAVINGS_ACCOUNTS": 6,
       "RESIDENTIAL_MORTGAGES": 8,
       "CRED_AND_CHRG_CARDS": 1,
-      "PERS_LOANS": 2,
-      "TRANS_AND_SAVINGS_ACCOUNTS": 6
+      "PERS_LOANS": 2
     }
   },
   "products": [
@@ -47,16 +47,32 @@
         ],
         "depositRates": [
           {
-            "additionalInfo": "Rate for a 3 month term, interest paid at maturity.",
-            "additionalValue": "P3M",
+            "additionalInfo": "Rate for a 6 month term, interest paid at maturity.",
+            "additionalValue": "P6M",
             "applicationType": "MATURITY",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
-            "rate": "0.05",
+            "rate": "0.0525",
             "tiers": [
               {
-                "minimumValue": "3",
-                "name": "3 month term",
+                "minimumValue": "6",
+                "name": "6 month term",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "MONTH"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "Rate for a 4 month term, interest paid at maturity.",
+            "additionalValue": "P4M",
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.051",
+            "tiers": [
+              {
+                "minimumValue": "4",
+                "name": "4 month term",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "MONTH"
               }
@@ -80,18 +96,64 @@
             ]
           },
           {
-            "additionalInfo": "Rate for a 13 - 24 month term, interest paid monthly.",
-            "additionalValue": "P24M",
+            "additionalValue": "P9M",
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.053",
+            "tiers": [
+              {
+                "minimumValue": "9",
+                "name": "9 month term",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "MONTH"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "Rate for a 10 month term, interest paid at maturity.",
+            "additionalValue": "P10M",
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.053",
+            "tiers": [
+              {
+                "minimumValue": "10",
+                "name": "10 month term",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "MONTH"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "Rate for a 12 month term, interest paid monthly",
+            "additionalValue": "P12M",
             "applicationFrequency": "P1M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
-            "rate": "0.0515",
+            "rate": "0.0525",
             "tiers": [
               {
-                "maximumValue": "24",
-                "minimumValue": "13",
-                "name": "13 - 24 month term, monthly interest",
+                "minimumValue": "12",
+                "name": "12 month term, monthly interest",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "MONTH"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "Rate for a 8 month term, interest paid at maturity.",
+            "additionalValue": "P8M",
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.053",
+            "tiers": [
+              {
+                "minimumValue": "8",
+                "name": "8 month term",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "MONTH"
               }
@@ -116,48 +178,16 @@
             ]
           },
           {
-            "additionalInfo": "Rate for a 6 month term, interest paid at maturity.",
-            "additionalValue": "P6M",
+            "additionalInfo": "Rate for a 3 month term, interest paid at maturity.",
+            "additionalValue": "P3M",
             "applicationType": "MATURITY",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
-            "rate": "0.0525",
+            "rate": "0.05",
             "tiers": [
               {
-                "minimumValue": "6",
-                "name": "6 month term",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "MONTH"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "Rate for a 7 month term, interest paid at maturity.",
-            "additionalValue": "P7M",
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0535",
-            "tiers": [
-              {
-                "minimumValue": "7",
-                "name": "7 month term",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "MONTH"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "Rate for a 10 month term, interest paid at maturity.",
-            "additionalValue": "P10M",
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.053",
-            "tiers": [
-              {
-                "minimumValue": "10",
-                "name": "10 month term",
+                "minimumValue": "3",
+                "name": "3 month term",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "MONTH"
               }
@@ -180,15 +210,34 @@
             ]
           },
           {
-            "additionalValue": "P9M",
+            "additionalInfo": "Rate for a 7 month term, interest paid at maturity.",
+            "additionalValue": "P7M",
             "applicationType": "MATURITY",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
-            "rate": "0.053",
+            "rate": "0.0535",
             "tiers": [
               {
-                "minimumValue": "9",
-                "name": "9 month term",
+                "minimumValue": "7",
+                "name": "7 month term",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "MONTH"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "Rate for a 13 - 24 month term, interest paid monthly.",
+            "additionalValue": "P24M",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0515",
+            "tiers": [
+              {
+                "maximumValue": "24",
+                "minimumValue": "13",
+                "name": "13 - 24 month term, monthly interest",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "MONTH"
               }
@@ -205,55 +254,6 @@
               {
                 "minimumValue": "5",
                 "name": "5 month term",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "MONTH"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "Rate for a 8 month term, interest paid at maturity.",
-            "additionalValue": "P8M",
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.053",
-            "tiers": [
-              {
-                "minimumValue": "8",
-                "name": "8 month term",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "MONTH"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "Rate for a 12 month term, interest paid monthly",
-            "additionalValue": "P12M",
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0525",
-            "tiers": [
-              {
-                "minimumValue": "12",
-                "name": "12 month term, monthly interest",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "MONTH"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "Rate for a 4 month term, interest paid at maturity.",
-            "additionalValue": "P4M",
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.051",
-            "tiers": [
-              {
-                "minimumValue": "4",
-                "name": "4 month term",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "MONTH"
               }
@@ -300,31 +300,24 @@
         ],
         "depositRates": [
           {
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "VARIABLE",
-            "rate": "0.001"
-          },
-          {
             "additionalInfo": "Bonus rate payable for a calendar month when the eligibility criteria below are met, in addition to the base rate.",
             "additionalValue": "Monthly deposit and no-withdrawal bonus",
             "applicabilityConditions": [
               {
+                "additionalInfo": "No withdrawals from the account during the calendar month.",
+                "rateApplicabilityType": "OTHER"
+              },
+              {
                 "additionalInfo": "Minimum $200 in deposits (credits) to the account during the calendar month.",
                 "additionalValue": "200.00",
                 "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT"
-              },
-              {
-                "additionalInfo": "No withdrawals from the account during the calendar month.",
-                "rateApplicabilityType": "OTHER"
               }
             ],
             "applicationFrequency": "P1M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "BONUS",
-            "rate": "0.0535",
+            "rate": "0.054",
             "tiers": [
               {
                 "maximumValue": "250000.00",
@@ -334,6 +327,13 @@
                 "unitOfMeasure": "DOLLAR"
               }
             ]
+          },
+          {
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.001"
           }
         ],
         "description": "Bonus Saver",
@@ -353,7 +353,7 @@
           }
         ],
         "isTailored": false,
-        "lastUpdated": "2026-11-01T00:17:18.904461Z",
+        "lastUpdated": "2026-12-01T06:26:43.143377Z",
         "name": "Bonus Saver",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "4bb8798f-6059-4dea-89f9-db5015a30c89"
@@ -374,8 +374,8 @@
             "constraintType": "MAX_LIMIT"
           },
           {
-            "additionalInfo": "Default daily payment limit is $5,000; customers can self-serve raise this up to $20,000 per day via the app.",
-            "additionalValue": "20000.00",
+            "additionalInfo": "Maximum cash withdrawal per day via ATM, POS cash-out, or Bank@Post.",
+            "additionalValue": "2010.00",
             "constraintType": "MAX_LIMIT"
           },
           {
@@ -384,8 +384,8 @@
             "constraintType": "MAX_LIMIT"
           },
           {
-            "additionalInfo": "Maximum cash withdrawal per day via ATM, POS cash-out, or Bank@Post.",
-            "additionalValue": "2010.00",
+            "additionalInfo": "Default daily payment limit is $5,000; customers can self-serve raise this up to $20,000 per day via the app.",
+            "additionalValue": "20000.00",
             "constraintType": "MAX_LIMIT"
           }
         ],
@@ -400,16 +400,16 @@
         ],
         "features": [
           {
+            "additionalValue": " Apple Pay, Google Pay",
+            "featureType": "DIGITAL_WALLET"
+          },
+          {
             "additionalValue": "Visa Debit",
             "featureType": "CARD_ACCESS"
           },
           {
             "additionalInfo": "Multiple cards can be held against a single account of this product.",
             "featureType": "ADDITIONAL_CARDS"
-          },
-          {
-            "additionalValue": " Apple Pay, Google Pay",
-            "featureType": "DIGITAL_WALLET"
           },
           {
             "additionalInfo": "You can receive notifications about activity on this account via email, mobile, and in-app for selected events",
@@ -428,6 +428,16 @@
             "name": "International ATM Withdrawal Fee"
           },
           {
+            "additionalInfo": "Charged per payment dishonour",
+            "currency": "AUD",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DISHONOUR",
+            "fixedAmount": {
+              "amount": "15.00"
+            },
+            "name": "Payment Dishonour Fee"
+          },
+          {
             "additionalInfo": "Charged on international card transactions",
             "currency": "AUD",
             "feeMethodUType": "rateBased",
@@ -437,16 +447,6 @@
               "rate": "0.02",
               "rateType": "TRANSACTION"
             }
-          },
-          {
-            "additionalInfo": "Charged per payment dishonour",
-            "currency": "AUD",
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
-            "fixedAmount": {
-              "amount": "15.00"
-            },
-            "name": "Payment Dishonour Fee"
           }
         ],
         "isTailored": false,
@@ -535,7 +535,7 @@
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "VARIABLE",
-            "rate": "0.048"
+            "rate": "0.049"
           }
         ],
         "description": "Online Saver",
@@ -555,7 +555,7 @@
           }
         ],
         "isTailored": false,
-        "lastUpdated": "2026-10-14T03:43:08.379585Z",
+        "lastUpdated": "2026-12-01T04:12:37.802912Z",
         "name": "Online Saver",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "f6e39d0c-39bc-48ef-82e0-53bb6d495ea7"
@@ -602,7 +602,7 @@
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "BONUS",
-            "rate": "0.0565",
+            "rate": "0.057",
             "tiers": [
               {
                 "maximumValue": "25000.00",
@@ -631,7 +631,7 @@
           }
         ],
         "isTailored": false,
-        "lastUpdated": "2026-11-01T00:12:21.175254Z",
+        "lastUpdated": "2026-12-01T06:26:05.19802Z",
         "name": "Growth Saver",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "ff2bc097-6390-4e1d-b97a-a3ebc42df30c"

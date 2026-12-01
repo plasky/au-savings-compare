@@ -3097,7 +3097,7 @@
         "brand": "Bank First",
         "description": "Savings Account",
         "isTailored": false,
-        "lastUpdated": "2026-11-01T20:34:24.244221Z",
+        "lastUpdated": "2026-11-30T20:03:50.324777Z",
         "name": "First Home Bonus Saver Account",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "6512a9e8-baef-49b8-b8b2-ee2ee97ee50e",
@@ -3144,7 +3144,7 @@
           },
           {
             "depositRateType": "BONUS",
-            "rate": "0.0525",
+            "rate": "0.055",
             "additionalInfo": null,
             "additionalInfoUri": null,
             "additionalValue": "Bonus interest additional to the base rate is earned when deposits totalling a minimum of $100 and no withdrawals are made in the calendar month",
@@ -3643,7 +3643,7 @@
         "brand": "Bank First",
         "description": "Savings Account",
         "isTailored": false,
-        "lastUpdated": "2026-11-24T02:12:35.671695Z",
+        "lastUpdated": "2026-11-30T20:03:56.517825Z",
         "name": "Bonus Saver Account",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "7001a0c9-b435-4dae-b386-f1cabd79229f",
@@ -3668,6 +3668,40 @@
         "bundles": [],
         "constraints": [],
         "depositRates": [
+          {
+            "depositRateType": "BONUS",
+            "rate": "0.0545",
+            "additionalInfo": null,
+            "additionalInfoUri": null,
+            "additionalValue": "Bonus interest additional to the base rate applies when you make at least one deposit of a minimum of $1.00 and no withdrawals in the calendar month",
+            "applicationFrequency": "P1M",
+            "calculationFrequency": "P1D",
+            "tiers": [
+              {
+                "name": "Bonus Saver Account_Tier_1",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "0.00",
+                "maximumValue": "149999.99",
+                "rateApplicationMethod": "PER_TIER",
+                "applicabilityConditions": []
+              }
+            ],
+            "applicationType": "PERIODIC",
+            "applicabilityConditions": [
+              {
+                "additionalInfo": "Bonus interest additional to the base rate is earned when at least one deposit of a minimum of $1.00 and no withdrawals are made in the month.",
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/k77y1/0EZVG/original/tc_part_a",
+                "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+                "additionalValue": "1.00"
+              },
+              {
+                "additionalInfo": "Bonus interest additional to the base rate is earned when at least one deposit of a minimum of $1.00 and no withdrawals are made in the month.",
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/k77y1/0EZVG/original/tc_part_a",
+                "rateApplicabilityType": "MAX_WITHDRAWAL_AMOUNT",
+                "additionalValue": "0.00"
+              }
+            ]
+          },
           {
             "depositRateType": "VARIABLE",
             "rate": "0.0005",
@@ -3718,41 +3752,7 @@
           },
           {
             "depositRateType": "BONUS",
-            "rate": "0.052",
-            "additionalInfo": null,
-            "additionalInfoUri": null,
-            "additionalValue": "Bonus interest additional to the base rate applies when you make at least one deposit of a minimum of $1.00 and no withdrawals in the calendar month",
-            "applicationFrequency": "P1M",
-            "calculationFrequency": "P1D",
-            "tiers": [
-              {
-                "name": "Bonus Saver Account_Tier_1",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "0.00",
-                "maximumValue": "149999.99",
-                "rateApplicationMethod": "PER_TIER",
-                "applicabilityConditions": []
-              }
-            ],
-            "applicationType": "PERIODIC",
-            "applicabilityConditions": [
-              {
-                "additionalInfo": "Bonus interest additional to the base rate is earned when at least one deposit of a minimum of $1.00 and no withdrawals are made in the month.",
-                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/k77y1/0EZVG/original/tc_part_a",
-                "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
-                "additionalValue": "1.00"
-              },
-              {
-                "additionalInfo": "Bonus interest additional to the base rate is earned when at least one deposit of a minimum of $1.00 and no withdrawals are made in the month.",
-                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/k77y1/0EZVG/original/tc_part_a",
-                "rateApplicabilityType": "MAX_WITHDRAWAL_AMOUNT",
-                "additionalValue": "0.00"
-              }
-            ]
-          },
-          {
-            "depositRateType": "BONUS",
-            "rate": "0.052",
+            "rate": "0.0545",
             "additionalInfo": null,
             "additionalInfoUri": null,
             "additionalValue": "Bonus interest additional to the base rate applies when you make at least one deposit of a minimum of $1.00 and no withdrawals in the calendar month",

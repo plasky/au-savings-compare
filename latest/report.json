@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T22:48:51.530Z",
+  "generatedAt": "2026-12-01T07:10:00.414Z",
   "crawl": {
-    "crawledAt": "2026-11-29T22:48:49.653Z",
+    "crawledAt": "2026-12-01T07:09:58.316Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
     "endpoints": 306,
-    "endpointsOk": 259,
+    "endpointsOk": 258,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -133,6 +133,11 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "IMB Bank",
+        "status": 502,
+        "error": "http-502"
       },
       {
         "brands": "Infinity Group",
@@ -291,45 +296,45 @@
     "listVersions": {
       "3": 2,
       "4": 2,
-      "5": 255
+      "5": 254
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1465,
-      "none": 1
+      "7": 1449,
+      "none": 2
     },
     "cors": {
-      "browserReady": 242,
-      "preflightOk": 244,
+      "browserReady": 241,
+      "preflightOk": 243,
       "exposesXv": 108,
-      "checked": 259
+      "checked": 258
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 886,
-      "TERM_DEPOSITS": 649
+      "TRANS_AND_SAVINGS_ACCOUNTS": 872,
+      "TERM_DEPOSITS": 647
     },
-    "detailsOk": 1533,
-    "detailsMissing": 2,
+    "detailsOk": 1518,
+    "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 752,
-      "TERM_DEPOSITS": 642
+      "TRANS_AND_SAVINGS_ACCOUNTS": 738,
+      "TERM_DEPOSITS": 641
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1786,
+        "VARIABLE": 1760,
         "FIXED": 102,
-        "BONUS": 247,
-        "INTRODUCTORY": 38,
+        "BONUS": 240,
+        "INTRODUCTORY": 37,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6304,
+        "FIXED": 6274,
         "BONUS": 10,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -337,23 +342,23 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10096,
-      "PER_TIER": 1025
+      "WHOLE_BALANCE": 10035,
+      "PER_TIER": 1009
     }
   },
   "bonus": {
-    "rows": 260,
-    "withStructured": 163,
-    "freeTextOnly": 53,
+    "rows": 253,
+    "withStructured": 160,
+    "freeTextOnly": 52,
     "structuredOnly": 0,
-    "neither": 44,
+    "neither": 41,
     "conditionTypes": {
-      "MAX_WITHDRAWALS": 49,
-      "MIN_DEPOSIT_AMOUNT": 93,
-      "DEPOSIT_BALANCE_INCREASED": 55,
+      "MAX_WITHDRAWALS": 45,
+      "MIN_DEPOSIT_AMOUNT": 90,
+      "DEPOSIT_BALANCE_INCREASED": 54,
       "MAX_WITHDRAWAL_AMOUNT": 7,
       "ONLINE_ONLY": 9,
-      "MIN_PURCHASES": 12,
+      "MIN_PURCHASES": 11,
       "EXISTING_CUST": 8,
       "NEW_ACCOUNTS": 4,
       "NEW_CUSTOMER": 5,
@@ -365,9 +370,8 @@
     {
       "code": "DETAIL_MISSING",
       "description": "In-scope product whose detail request failed",
-      "count": 2,
+      "count": 1,
       "examples": [
-        "Bank of Melbourne — BOMSavMaxiSaver: http-404 (404 | Resource Not Found | Product not found)",
         "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)"
       ]
     },
@@ -424,11 +428,10 @@
     {
       "code": "SAVINGS_WITHOUT_BASE",
       "description": "Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate",
-      "count": 6,
+      "count": 5,
       "examples": [
         "Dnister — My Community Saver",
         "Dnister — iSaver",
-        "IMB Bank — Christmas Club Account",
         "My State PM Production — Bonus Saver",
         "Summerland Bank — Bonus Saver",
         "Ubank — Save account"
@@ -489,7 +492,7 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 53,
+      "count": 52,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
@@ -528,14 +531,14 @@
     {
       "code": "INTRO_MAYBE_TOTAL",
       "description": "Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base",
-      "count": 18,
+      "count": 19,
       "examples": [
+        "Bank of Melbourne — Maxi Saver: base 1.25%, intro 4.15%",
         "Bank of Queensland — Business WebSavings Account: base 1.50%, intro 5.00%",
         "Bank of Queensland — Superannuation Savings Account: base 1.00%, intro 3.35%",
         "BankSA — Maxi Saver: base 1.25%, intro 4.15%",
         "bcu — Bonus Saver: base 0.05%, intro 5.80%",
-        "BNK Bank (Goldfields Money/BCHL) — Cash Management Account: base 4.50%, intro 5.10%",
-        "CommBank — NetBank Saver: base 2.50%, intro 3.25%"
+        "BNK Bank (Goldfields Money/BCHL) — Cash Management Account: base 4.50%, intro 5.10%"
       ]
     },
     {
@@ -554,7 +557,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 373,
+      "count": 367,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -687,16 +690,6 @@
       "note": ""
     },
     {
-      "brand": "IMB Bank",
-      "product": "Reward Saver Kick Start",
-      "productId": "TSA-22-2",
-      "base": 0,
-      "bonus": 0.062,
-      "intro": null,
-      "headline": 0.062,
-      "note": "2 bonuses stacked"
-    },
-    {
       "brand": "Westpac",
       "product": "Westpac Life",
       "productId": "SavLife",
@@ -727,13 +720,13 @@
       "note": ""
     },
     {
-      "brand": "ING BANK (Australia) Ltd",
-      "product": "Savings Maximiser",
-      "productId": "b7bb9da4-3913-484c-8d2d-3fc99b9b4a72",
-      "base": 0.0001,
-      "bonus": 0.0599,
-      "intro": null,
-      "headline": 0.060000000000000005,
+      "brand": "Regional Australia Bank",
+      "product": "Savings Account",
+      "productId": "8fa9fb51-9f4d-4d3f-b586-f9b48c25287d",
+      "base": 0.0375,
+      "bonus": null,
+      "intro": 0.022,
+      "headline": 0.0595,
       "note": ""
     },
     {
@@ -765,6 +758,16 @@
       "intro": null,
       "headline": 0.059,
       "note": ""
+    },
+    {
+      "brand": "Bank of Melbourne",
+      "product": "Maxi Saver",
+      "productId": "BOMSavMaxiSaver",
+      "base": 0.0125,
+      "bonus": 0.0045,
+      "intro": 0.0415,
+      "headline": 0.0585,
+      "note": "intro may be total"
     },
     {
       "brand": "Bank of Queensland",
@@ -859,6 +862,16 @@
       "note": "at maturity; TERM DEPOSIT_Tier: $5,000–$20,000,000 (WHOLE_BALANCE); TERM DEPOSIT_Tier: 12 month–12 month (WHOLE_BALANCE)"
     },
     {
+      "brand": "QBANK",
+      "product": "Term Deposit 12 Month",
+      "productId": "I12_Term_12",
+      "base": 0.0565,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.0565,
+      "note": "at maturity; Term Deposit 12 Month_Tier_3: $250,000–$9,999,999 (WHOLE_BALANCE); Term Deposit 12 Month_Tier_3: 12 month–12 month (WHOLE_BALANCE)"
+    },
+    {
       "brand": "Heartland Bank",
       "product": "Term Deposit",
       "productId": "TD01.1",
@@ -907,16 +920,6 @@
       "intro": null,
       "headline": 0.056,
       "note": "at maturity; FIXED TERM DEPOSITS_Tier: $200,000–$500,000 (WHOLE_BALANCE); FIXED TERM DEPOSITS_Tier: 12 month–12 month (WHOLE_BALANCE)"
-    },
-    {
-      "brand": "QBANK",
-      "product": "Term Deposit 12 Month",
-      "productId": "I12_Term_12",
-      "base": 0.056,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.056,
-      "note": "at maturity; Term Deposit 12 Month_Tier_3: $250,000–$9,999,999 (WHOLE_BALANCE); Term Deposit 12 Month_Tier_3: 12 month–12 month (WHOLE_BALANCE)"
     },
     {
       "brand": "RSL Money Prod",
@@ -970,20 +973,31 @@
     }
   ],
   "td12Coverage": {
-    "products": 451,
-    "with12m": 139
+    "products": 450,
+    "with12m": 138
   },
   "review": {
     "stats": {
-      "candidates": 163,
-      "reviewed": 163,
-      "rateOnly": 10,
-      "reworded": 0,
-      "stale": 0,
-      "queued": 0,
+      "candidates": 160,
+      "reviewed": 159,
+      "rateOnly": 55,
+      "reworded": 1,
+      "stale": 1,
+      "queued": 1,
       "belowThreshold": 0,
       "threshold": 0.03
     },
-    "top": []
+    "top": [
+      {
+        "key": "commbank-5b7d50:ad22b1f0967349e8a5d586afe7f0d845",
+        "brand": "CommBank",
+        "name": "NetBank Saver",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.0575,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      }
+    ]
   }
 }

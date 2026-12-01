@@ -47,18 +47,33 @@
         "brandName": "Tyro Banking",
         "constraints": [
           {
+            "additionalInfo": "Maximum cumulative value of transactions is $100,000 per day.",
+            "additionalValue": "100000.00",
+            "constraintType": "MAX_LIMIT"
+          },
+          {
             "additionalInfo": "Single cash ATM/POS withdrawal limit of $2,009.99.",
             "additionalValue": "2009.99",
             "constraintType": "MAX_LIMIT"
           },
           {
-            "additionalInfo": "Minimum single transaction limit of $0.01.",
-            "additionalValue": "0.01",
-            "constraintType": "MIN_LIMIT"
+            "additionalInfo": "Maximum single transaction limit of $20,000.",
+            "additionalValue": "20000.00",
+            "constraintType": "MAX_LIMIT"
           },
           {
             "additionalInfo": "Daily domestic single card transaction limit of $20,000.",
             "additionalValue": "20000.00",
+            "constraintType": "MAX_LIMIT"
+          },
+          {
+            "additionalInfo": "You can only hold a maximum of 1 card per person, per account for this product.",
+            "additionalValue": "1.00",
+            "constraintType": "MAX_LIMIT"
+          },
+          {
+            "additionalInfo": "Maximum number of transactions per day is 50.",
+            "additionalValue": "50.00",
             "constraintType": "MAX_LIMIT"
           },
           {
@@ -72,28 +87,13 @@
             "constraintType": "MAX_LIMIT"
           },
           {
+            "additionalInfo": "Minimum single transaction limit of $0.01.",
+            "additionalValue": "0.01",
+            "constraintType": "MIN_LIMIT"
+          },
+          {
             "additionalInfo": "Offline transaction limit of $250.",
             "additionalValue": "250.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "You can only hold a maximum of 1 card per person, per account for this product.",
-            "additionalValue": "1.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "Maximum cumulative value of transactions is $100,000 per day.",
-            "additionalValue": "100000.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "Maximum single transaction limit of $20,000.",
-            "additionalValue": "20000.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "Maximum number of transactions per day is 50.",
-            "additionalValue": "50.00",
             "constraintType": "MAX_LIMIT"
           }
         ],
@@ -112,6 +112,10 @@
         ],
         "features": [
           {
+            "additionalInfo": "You can access your accounts on your mobile for all your online banking.",
+            "featureType": "DIGITAL_BANKING"
+          },
+          {
             "additionalInfo": "The product includes fraud protection functionality.",
             "featureType": "FRAUD_PROTECTION"
           },
@@ -122,10 +126,6 @@
           {
             "additionalInfo": "Make transfers and send payments in real time.",
             "featureType": "NPP_ENABLED"
-          },
-          {
-            "additionalInfo": "You can access your accounts on your mobile for all your online banking.",
-            "featureType": "DIGITAL_BANKING"
           },
           {
             "additionalInfo": "Use this account to make and received PayID payments.",

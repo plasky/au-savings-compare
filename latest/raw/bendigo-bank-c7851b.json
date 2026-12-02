@@ -20,13 +20,13 @@
     "pagesFetched": 1,
     "productCount": 50,
     "categoryCounts": {
+      "RESIDENTIAL_MORTGAGES": 9,
+      "PERS_LOANS": 6,
       "TERM_DEPOSITS": 5,
       "CRED_AND_CHRG_CARDS": 6,
       "TRANS_AND_SAVINGS_ACCOUNTS": 13,
-      "RESIDENTIAL_MORTGAGES": 9,
       "BUSINESS_LOANS": 5,
       "REGULATED_TRUST_ACCOUNTS": 4,
-      "PERS_LOANS": 6,
       "OVERDRAFTS": 1,
       "LEASES": 1
     }
@@ -934,39 +934,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "features": [
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "Designed for primary producers who’ve earned a taxable non-farm income of $100,000 or less over a financial year."
-          },
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "You can have more than one Farm Management Deposit, up to a combined value of $800,000 per farmer."
-          },
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "No monthly account service fees or transaction fees apply to Bendigo Bank Farm Management Deposit accounts."
-          },
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "At call, no early withdrawal notice required."
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1000.00"
-          },
-          {
-            "constraintType": "MAX_BALANCE",
-            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.",
-            "additionalValue": "800000.00"
-          },
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1000.00"
-          }
-        ],
         "eligibility": [
           {
             "eligibilityType": "OTHER",
@@ -984,6 +951,39 @@
           {
             "eligibilityType": "OTHER",
             "additionalInfo": "Subject to farm management deposit scheme eligibility guidelines."
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1000.00"
+          },
+          {
+            "constraintType": "MAX_BALANCE",
+            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.",
+            "additionalValue": "800000.00"
+          },
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1000.00"
+          }
+        ],
+        "features": [
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Designed for primary producers who’ve earned a taxable non-farm income of $100,000 or less over a financial year."
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "You can have more than one Farm Management Deposit, up to a combined value of $800,000 per farmer."
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "No monthly account service fees or transaction fees apply to Bendigo Bank Farm Management Deposit accounts."
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "At call, no early withdrawal notice required."
           }
         ],
         "fees": [
@@ -1658,11 +1658,6 @@
         "isTailored": true,
         "bundles": [],
         "cardArt": [],
-        "features": [
-          {
-            "featureType": "DIGITAL_BANKING"
-          }
-        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -1692,6 +1687,11 @@
           }
         ],
         "lendingRates": [],
+        "features": [
+          {
+            "featureType": "DIGITAL_BANKING"
+          }
+        ],
         "depositRates": [
           {
             "depositRateType": "FIXED",
@@ -2226,6 +2226,7 @@
             "additionalInfo": "Existing customers only"
           }
         ],
+        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -2238,7 +2239,6 @@
             "additionalValue": "1.00"
           }
         ],
-        "eligibility": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",

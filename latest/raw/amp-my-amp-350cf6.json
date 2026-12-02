@@ -20,8 +20,8 @@
     "pagesFetched": 1,
     "productCount": 9,
     "categoryCounts": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 2,
       "RESIDENTIAL_MORTGAGES": 6,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 2,
       "BUSINESS_LOANS": 1
     }
   },
@@ -258,25 +258,25 @@
       "productId": "AMP_OFFSET_ACCOUNT",
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
-        "productId": "AMP_OFFSET_ACCOUNT",
+        "productId": "AMP_CASH_MANAGER",
         "lastUpdated": "2026-06-24T16:00:00.000Z",
-        "name": "AMP Offset Deposit Account",
-        "description": "Reduce the term and interest repayments on your home loan",
+        "name": "AMP Cash Manager",
+        "description": "Benefit from a competitive tiered variable interest rate with no minimum deposit required.",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "brand": "AMP – My AMP",
         "brandName": "Lending and bank accounts, both associated with BSB number 939 200",
-        "applicationUri": "https://secure.amp.com.au/ddc/public/ui/offset-account",
+        "applicationUri": "https://secure.amp.com.au/ddc/public/ui/cash-manager/",
         "isTailored": false,
         "fees": [
           {
-            "name": "Monthly Account Management Fee - Basic Home Loan offset",
+            "name": "Monthly Account Management Fee",
             "feeType": "PERIODIC",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "6.00"
+              "amount": "0.00"
             },
             "additionalValue": "P1M",
-            "additionalInfo": "Only payable when your offset account is attached to a Basic Variable Home Loan. Fee is not applicable to offset accounts attached to any other loan type.",
+            "additionalInfo": "Refer to the banks fees and charges guides for information relevant to your product",
             "additionalInfoUri": "https://www.amp.com.au/personal-banking/bank-terms-and-conditions"
           },
           {
@@ -410,8 +410,71 @@
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
-            "additionalInfoUri": "https://www.amp.com.au/personal-banking/interest-rates-fees",
-            "additionalInfo": "100% interest offset against attached loan account"
+            "tiers": [
+              {
+                "name": "Tiered Interest rate for balances $0 to $10000",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "0.00",
+                "maximumValue": "10000.00",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "additionalInfoUri": "https://www.amp.com.au/personal-banking/interest-rates-fees"
+              }
+            ],
+            "additionalInfoUri": "https://www.amp.com.au/personal-banking/interest-rates-fees"
+          },
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.0450",
+            "calculationFrequency": "P1D",
+            "applicationType": "PERIODIC",
+            "applicationFrequency": "P1M",
+            "tiers": [
+              {
+                "name": "Tiered Interest rate for balances $10000.01 to $250000",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "10000.01",
+                "maximumValue": "250000.00",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "additionalInfoUri": "https://www.amp.com.au/personal-banking/interest-rates-fees"
+              }
+            ],
+            "additionalInfoUri": "https://www.amp.com.au/personal-banking/interest-rates-fees"
+          },
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.0385",
+            "calculationFrequency": "P1D",
+            "applicationType": "PERIODIC",
+            "applicationFrequency": "P1M",
+            "tiers": [
+              {
+                "name": "Tiered Interest rate for balances $250000.01 to $5000000",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "250000.01",
+                "maximumValue": "5000000.00",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "additionalInfoUri": "https://www.amp.com.au/personal-banking/interest-rates-fees"
+              }
+            ],
+            "additionalInfoUri": "https://www.amp.com.au/personal-banking/interest-rates-fees"
+          },
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.0200",
+            "calculationFrequency": "P1D",
+            "applicationType": "PERIODIC",
+            "applicationFrequency": "P1M",
+            "tiers": [
+              {
+                "name": "Tiered Interest rate for balances $5000000.01 and over",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "5000000.01",
+                "maximumValue": "999999999999.99",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "additionalInfoUri": "https://www.amp.com.au/personal-banking/interest-rates-fees"
+              }
+            ],
+            "additionalInfoUri": "https://www.amp.com.au/personal-banking/interest-rates-fees"
           }
         ],
         "additionalInformation": {}

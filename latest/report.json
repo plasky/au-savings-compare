@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T07:10:00.414Z",
+  "generatedAt": "2026-12-02T14:02:29.335Z",
   "crawl": {
-    "crawledAt": "2026-12-01T07:09:58.316Z",
+    "crawledAt": "2026-12-02T14:02:27.444Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
     "endpoints": 306,
-    "endpointsOk": 258,
+    "endpointsOk": 257,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -55,6 +55,16 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "Bank Australia",
+        "status": 0,
+        "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+      },
+      {
+        "brands": "Bank of China",
+        "status": 404,
+        "error": "http-404"
       },
       {
         "brands": "Better Mortgage Management",
@@ -133,11 +143,6 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
-      },
-      {
-        "brands": "IMB Bank",
-        "status": 502,
-        "error": "http-502"
       },
       {
         "brands": "Infinity Group",
@@ -296,68 +301,68 @@
     "listVersions": {
       "3": 2,
       "4": 2,
-      "5": 254
+      "5": 253
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1449,
+      "7": 1381,
       "none": 2
     },
     "cors": {
       "browserReady": 241,
-      "preflightOk": 243,
-      "exposesXv": 108,
-      "checked": 258
+      "preflightOk": 242,
+      "exposesXv": 107,
+      "checked": 257
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 872,
-      "TERM_DEPOSITS": 647
+      "TRANS_AND_SAVINGS_ACCOUNTS": 858,
+      "TERM_DEPOSITS": 593
     },
-    "detailsOk": 1518,
+    "detailsOk": 1450,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 738,
-      "TERM_DEPOSITS": 641
+      "TRANS_AND_SAVINGS_ACCOUNTS": 726,
+      "TERM_DEPOSITS": 587
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1760,
-        "FIXED": 102,
-        "BONUS": 240,
-        "INTRODUCTORY": 37,
+        "VARIABLE": 1767,
+        "FIXED": 80,
+        "BONUS": 242,
+        "INTRODUCTORY": 39,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6274,
-        "BONUS": 10,
+        "FIXED": 6242,
+        "BONUS": 14,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
         "VARIABLE": 60
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10035,
-      "PER_TIER": 1009
+      "WHOLE_BALANCE": 10058,
+      "PER_TIER": 1023
     }
   },
   "bonus": {
-    "rows": 253,
-    "withStructured": 160,
-    "freeTextOnly": 52,
+    "rows": 259,
+    "withStructured": 165,
+    "freeTextOnly": 50,
     "structuredOnly": 0,
-    "neither": 41,
+    "neither": 44,
     "conditionTypes": {
-      "MAX_WITHDRAWALS": 45,
-      "MIN_DEPOSIT_AMOUNT": 90,
+      "MAX_WITHDRAWALS": 44,
+      "MIN_DEPOSIT_AMOUNT": 89,
       "DEPOSIT_BALANCE_INCREASED": 54,
       "MAX_WITHDRAWAL_AMOUNT": 7,
-      "ONLINE_ONLY": 9,
+      "ONLINE_ONLY": 15,
       "MIN_PURCHASES": 11,
       "EXISTING_CUST": 8,
       "NEW_ACCOUNTS": 4,
@@ -378,7 +383,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 139,
+      "count": 137,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -428,10 +433,11 @@
     {
       "code": "SAVINGS_WITHOUT_BASE",
       "description": "Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate",
-      "count": 5,
+      "count": 6,
       "examples": [
         "Dnister — My Community Saver",
         "Dnister — iSaver",
+        "IMB Bank — Christmas Club Account",
         "My State PM Production — Bonus Saver",
         "Summerland Bank — Bonus Saver",
         "Ubank — Save account"
@@ -446,9 +452,8 @@
     {
       "code": "TD_RATE_WITHOUT_TERM",
       "description": "Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers)",
-      "count": 3,
+      "count": 2,
       "examples": [
-        "Bank of China — Term Deposit XXX: FIXED 0.00% term deposit master account",
         "Corporate and Institutional Banking — Term Deposit Account: FIXED 3.79% Rate is subject to change dependent on tenor and external interest rate environ…",
         "Traditional Credit Union — Term Deposit: FIXED 0.00% Early withdrawal of a Term Deposit may incur an interest rate penalty. Daily ma…"
       ]
@@ -492,14 +497,14 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 52,
+      "count": 50,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
         "A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
         "A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
-        "Bank of China — Term Deposit AUD 1M: Term Deposit AUD 1M,Rollover Bonus Rate, when your 1 month term deposit auto rollover to the new term."
+        "Bank of Queensland — Simple Saver Account: For newly opened accounts, 0.55% will be applied to the account for the first 4 months."
       ]
     },
     {
@@ -518,14 +523,14 @@
     {
       "code": "OVERLAPPING_BASE_ROWS",
       "description": "Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating",
-      "count": 21,
+      "count": 15,
       "examples": [
         "ANZ — Farm Management Deposit Fixed Term: 5 base rates at $10k",
-        "Bank of China — PassbookSaving AUD Statement : 2 base rates at $10k",
-        "Bank of China — PassbookSaving AUD: 2 base rates at $10k",
-        "Bank of China — Overseas Student Statement : 2 base rates at $10k",
-        "Bank of China — Overseas Student: 2 base rates at $10k",
-        "Bank of China — Online Saver Statement: 2 base rates at $10k"
+        "Bank of Melbourne — Retirement Access Account: 2 base rates at $10k",
+        "BankSA — Retirement Access Account: 2 base rates at $10k",
+        "CommBank — CommSec Notice Investor: 7 base rates at $10k",
+        "CommBank — Capital Growth Account: 4 base rates at $10k",
+        "CommBank — Commonwealth Direct Investment Account: 2 base rates at $10k"
       ]
     },
     {
@@ -544,7 +549,7 @@
     {
       "code": "NON_AUD_PRODUCT",
       "description": "Foreign-currency product (to exclude)",
-      "count": 41,
+      "count": 17,
       "examples": [
         "Arab Bank Australia Ltd Prod — Swiss Francs/CHF Term Deposit (Monthly)",
         "Arab Bank Australia Ltd Prod — EURO Term Deposit (Monthly)",
@@ -557,7 +562,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 367,
+      "count": 357,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -650,6 +655,16 @@
       "note": ""
     },
     {
+      "brand": "Defence Bank Limited",
+      "product": "iSaver",
+      "productId": "117",
+      "base": 0.005,
+      "bonus": 0.0585,
+      "intro": null,
+      "headline": 0.0635,
+      "note": ""
+    },
+    {
       "brand": "Virgin Money Australia",
       "product": "Virgin Money Boost Saver",
       "productId": "36906e88-5c03-ee11-8f6e-00224814d330",
@@ -690,6 +705,16 @@
       "note": ""
     },
     {
+      "brand": "IMB Bank",
+      "product": "Reward Saver Kick Start",
+      "productId": "TSA-22-2",
+      "base": 0,
+      "bonus": 0.062,
+      "intro": null,
+      "headline": 0.062,
+      "note": "2 bonuses stacked"
+    },
+    {
       "brand": "Westpac",
       "product": "Westpac Life",
       "productId": "SavLife",
@@ -698,26 +723,6 @@
       "intro": null,
       "headline": 0.062,
       "note": "2 bonuses stacked"
-    },
-    {
-      "brand": "Bank Australia",
-      "product": "Bonus Saver",
-      "productId": "49f8431a-85a3-4867-845f-dd620d13fd7b",
-      "base": 0.001,
-      "bonus": 0.055,
-      "intro": 0.005,
-      "headline": 0.061,
-      "note": ""
-    },
-    {
-      "brand": "Defence Bank Limited",
-      "product": "iSaver",
-      "productId": "117",
-      "base": 0.005,
-      "bonus": 0.056,
-      "intro": null,
-      "headline": 0.061,
-      "note": ""
     },
     {
       "brand": "Regional Australia Bank",
@@ -800,6 +805,16 @@
       "note": "intro may be total"
     },
     {
+      "brand": "FIRST OPTION BANK",
+      "product": "SAVINGS + BONUS",
+      "productId": "SAVINGSPLUSBONUS",
+      "base": 0.0025,
+      "bonus": 0.056,
+      "intro": null,
+      "headline": 0.0585,
+      "note": ""
+    },
+    {
       "brand": "ME Bank",
       "product": "HomeME",
       "productId": "98f3781e-102c-ee11-9966-002248e1d7d5",
@@ -808,16 +823,6 @@
       "intro": null,
       "headline": 0.0585,
       "note": ""
-    },
-    {
-      "brand": "P&N Bank",
-      "product": "Hi Saver Account",
-      "productId": "37",
-      "base": 0.0005,
-      "bonus": null,
-      "intro": 0.058,
-      "headline": 0.0585,
-      "note": "intro may be total"
     }
   ],
   "topTd12": [
@@ -830,6 +835,16 @@
       "intro": null,
       "headline": 0.058,
       "note": "at maturity; Term Deposit_Tier: $1,000–$9,999,999 (WHOLE_BALANCE); Term Deposit_Tier: 12 month–12 month (WHOLE_BALANCE)"
+    },
+    {
+      "brand": "Heartland Bank",
+      "product": "Term Deposit",
+      "productId": "TD01.1",
+      "base": 0.0575,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.0575,
+      "note": "at maturity; Term: 12 month–12 month (WHOLE_BALANCE); Amount: $5,000–∞ (WHOLE_BALANCE)"
     },
     {
       "brand": "Suncorp Bank",
@@ -872,16 +887,6 @@
       "note": "at maturity; Term Deposit 12 Month_Tier_3: $250,000–$9,999,999 (WHOLE_BALANCE); Term Deposit 12 Month_Tier_3: 12 month–12 month (WHOLE_BALANCE)"
     },
     {
-      "brand": "Heartland Bank",
-      "product": "Term Deposit",
-      "productId": "TD01.1",
-      "base": 0.0562,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.0562,
-      "note": "at maturity; Term: 12 month–12 month (WHOLE_BALANCE); Amount: $5,000–∞ (WHOLE_BALANCE)"
-    },
-    {
       "brand": "AMB Bank Product ",
       "product": "Teen Plus",
       "productId": "4f86dc3e-4af2-40a4-adcf-210d341f538f",
@@ -922,6 +927,16 @@
       "note": "at maturity; FIXED TERM DEPOSITS_Tier: $200,000–$500,000 (WHOLE_BALANCE); FIXED TERM DEPOSITS_Tier: 12 month–12 month (WHOLE_BALANCE)"
     },
     {
+      "brand": "Heartland Bank",
+      "product": "Broker Term Deposit",
+      "productId": "TD03.1",
+      "base": 0.056,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.056,
+      "note": "at maturity; Term: 12 month–12 month (WHOLE_BALANCE); Amount: $10,000–$2,000,000 (WHOLE_BALANCE)"
+    },
+    {
       "brand": "RSL Money Prod",
       "product": "RSL Sub-Branch Investment Plus",
       "productId": "0cf9e8d4-3a9d-4bbb-9b7c-3065f1a52a65",
@@ -960,30 +975,20 @@
       "intro": null,
       "headline": 0.056,
       "note": "P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
-    },
-    {
-      "brand": "Bank First Production",
-      "product": "Preschool Long Service Leave 1 Year Term Deposit",
-      "productId": "01b75f79-4873-4db3-9773-d79095a3426d",
-      "base": 0.0555,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.0555,
-      "note": "at maturity"
     }
   ],
   "td12Coverage": {
-    "products": 450,
-    "with12m": 138
+    "products": 427,
+    "with12m": 137
   },
   "review": {
     "stats": {
-      "candidates": 160,
-      "reviewed": 159,
-      "rateOnly": 55,
+      "candidates": 152,
+      "reviewed": 148,
+      "rateOnly": 61,
       "reworded": 1,
-      "stale": 1,
-      "queued": 1,
+      "stale": 4,
+      "queued": 4,
       "belowThreshold": 0,
       "threshold": 0.03
     },
@@ -994,6 +999,36 @@
         "name": "NetBank Saver",
         "category": "TRANS_AND_SAVINGS_ACCOUNTS",
         "headline": 0.0575,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "bank-of-melbourne-1859a2:BOMTDTermDeposit",
+        "brand": "Bank of Melbourne",
+        "name": "Term Deposit",
+        "category": "TERM_DEPOSITS",
+        "headline": 0.054,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "banksa-e6aef2:BSATDTermDeposit",
+        "brand": "BankSA",
+        "name": "Term Deposit",
+        "category": "TERM_DEPOSITS",
+        "headline": 0.054,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "st-george-bank-66f3a8:STGTDTermDeposit",
+        "brand": "St.George Bank",
+        "name": "Term Deposit",
+        "category": "TERM_DEPOSITS",
+        "headline": 0.054,
         "reasons": [
           "bonus/intro rows"
         ]

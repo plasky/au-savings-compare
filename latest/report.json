@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T14:02:29.335Z",
+  "generatedAt": "2026-12-03T18:23:27.820Z",
   "crawl": {
-    "crawledAt": "2026-12-02T14:02:27.444Z",
+    "crawledAt": "2026-12-03T18:23:25.650Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
@@ -307,13 +307,13 @@
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1381,
-      "none": 2
+      "7": 1382,
+      "none": 1
     },
     "cors": {
       "browserReady": 241,
       "preflightOk": 242,
-      "exposesXv": 107,
+      "exposesXv": 103,
       "checked": 257
     }
   },
@@ -332,7 +332,7 @@
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1767,
+        "VARIABLE": 1759,
         "FIXED": 80,
         "BONUS": 242,
         "INTRODUCTORY": 39,
@@ -347,16 +347,16 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10058,
-      "PER_TIER": 1023
+      "WHOLE_BALANCE": 10049,
+      "PER_TIER": 1022
     }
   },
   "bonus": {
     "rows": 259,
     "withStructured": 165,
-    "freeTextOnly": 50,
+    "freeTextOnly": 58,
     "structuredOnly": 0,
-    "neither": 44,
+    "neither": 36,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 44,
       "MIN_DEPOSIT_AMOUNT": 89,
@@ -497,7 +497,7 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 50,
+      "count": 58,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
@@ -984,15 +984,35 @@
   "review": {
     "stats": {
       "candidates": 152,
-      "reviewed": 148,
+      "reviewed": 146,
       "rateOnly": 61,
-      "reworded": 1,
-      "stale": 4,
-      "queued": 4,
+      "reworded": 3,
+      "stale": 6,
+      "queued": 6,
       "belowThreshold": 0,
       "threshold": 0.03
     },
     "top": [
+      {
+        "key": "newcastle-permanent-8ac556:AC_smartsaveryouth",
+        "brand": "Newcastle Permanent",
+        "name": "Smart Saver Account (under 25)",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.11699999999999999,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "newcastle-permanent-8ac556:AC_smartsaver",
+        "brand": "Newcastle Permanent",
+        "name": "Smart Saver Account",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.10550000000000001,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
       {
         "key": "commbank-5b7d50:ad22b1f0967349e8a5d586afe7f0d845",
         "brand": "CommBank",

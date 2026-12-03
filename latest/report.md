@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-02T14:02:27.444Z · report 2026-12-02T14:02:29.335Z
+Crawled 2026-12-03T18:23:25.650Z · report 2026-12-03T18:23:27.820Z
 
 ## Coverage
 
@@ -14,7 +14,7 @@ Crawled 2026-12-02T14:02:27.444Z · report 2026-12-02T14:02:29.335Z
 | Product details fetched | 1450 ok, 1 failed |
 | Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 726, TERM_DEPOSITS: 587 |
 | List endpoint versions (x-v) | 5: 253, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1381, 6: 38, 5: 16, 4: 13, none: 2 |
+| Detail endpoint versions (x-v) | 7: 1382, 6: 38, 5: 16, 4: 13, none: 1 |
 | Browser-callable (CORS ok with x-v) | 241 / 257 |
 
 ### Endpoints that failed
@@ -75,16 +75,16 @@ Crawled 2026-12-02T14:02:27.444Z · report 2026-12-02T14:02:29.335Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1767, BONUS: 242, FIXED: 80, INTRODUCTORY: 39, BUNDLE_BONUS: 3 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1759, BONUS: 242, FIXED: 80, INTRODUCTORY: 39, BUNDLE_BONUS: 3 |
 | TERM_DEPOSITS | FIXED: 6242, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 14, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10058, PER_TIER: 1023
+Tier application methods: WHOLE_BALANCE: 10049, PER_TIER: 1022
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 259 | 165 (64%) | 0 (0%) | 50 (19%) | 44 (17%) |
+| 259 | 165 (64%) | 0 (0%) | 58 (22%) | 36 (14%) |
 
 Structured condition types: MIN_DEPOSIT_AMOUNT: 89, DEPOSIT_BALANCE_INCREASED: 54, MAX_WITHDRAWALS: 44, OTHER: 19, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
@@ -92,10 +92,12 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 89, DEPOSIT_BALANCE_INCREASED: 5
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 152 | 148 | 61 | 4 | 4 | 0 |
+| 152 | 146 | 61 | 6 | 6 | 0 |
 
 | Brand | Product | Headline | Why |
 | --- | --- | --- | --- |
+| Newcastle Permanent | Smart Saver Account (under 25) | 11.70% | bonus/intro rows |
+| Newcastle Permanent | Smart Saver Account | 10.55% | bonus/intro rows |
 | CommBank | NetBank Saver | 5.75% | bonus/intro rows |
 | Bank of Melbourne | Term Deposit | 5.40% | bonus/intro rows |
 | BankSA | Term Deposit | 5.40% | bonus/intro rows |
@@ -113,7 +115,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 89, DEPOSIT_BALANCE_INCREASED: 5
 | TIER_MAX_ZERO | 58 | Tier maximumValue of 0 (often meant as "no maximum") |
 | TIER_NUMERIC_VALUES | 140 | Tier min/max sent as numbers instead of strings |
 | TIER_LEGACY_CONDITIONS | 3 | Tier applicabilityConditions as a single object (pre-v6 shape) |
-| BONUS_FREE_TEXT_ONLY | 50 | Bonus rate whose conditions exist only as free text |
+| BONUS_FREE_TEXT_ONLY | 58 | Bonus rate whose conditions exist only as free text |
 | HEADLINE_IMPLAUSIBLE | 9 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
 | OVERLAPPING_BASE_ROWS | 15 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 19 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |

@@ -1179,7 +1179,7 @@
         }
       },
       "detailStatus": 200,
-      "detailVersion": null
+      "detailVersion": "7"
     },
     {
       "productId": "6MTH_TERM",
@@ -2163,7 +2163,7 @@
           },
           {
             "depositRateType": "VARIABLE",
-            "rate": "0.01",
+            "rate": "0.0075",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
@@ -2942,7 +2942,7 @@
         }
       },
       "detailStatus": 200,
-      "detailVersion": null
+      "detailVersion": "7"
     },
     {
       "productId": "MORTGAGE_OFFSET",
@@ -4933,7 +4933,7 @@
           },
           {
             "depositRateType": "VARIABLE",
-            "rate": "0.056",
+            "rate": "0.038",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
@@ -4942,33 +4942,6 @@
                 "name": "Save Account_Tier_2",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "2000.01",
-                "maximumValue": "250000.00",
-                "rateApplicationMethod": "PER_TIER"
-              }
-            ],
-            "applicabilityConditions": [
-              {
-                "rateApplicabilityType": "NEW_CUSTOMER",
-                "additionalInfoUri": "https://www.firstoptionbank.com.au/deposit-rates/"
-              },
-              {
-                "rateApplicabilityType": "EXISTING_CUST",
-                "additionalInfoUri": "https://www.firstoptionbank.com.au/deposit-rates/"
-              }
-            ],
-            "additionalInfoUri": "https://www.firstoptionbank.com.au/deposit-rates/"
-          },
-          {
-            "depositRateType": "VARIABLE",
-            "rate": "0.05",
-            "calculationFrequency": "P1D",
-            "applicationType": "PERIODIC",
-            "applicationFrequency": "P1M",
-            "tiers": [
-              {
-                "name": "Save Account_Tier_3",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "250000.01",
                 "maximumValue": "2000000.00",
                 "rateApplicationMethod": "PER_TIER"
               }
@@ -4987,13 +4960,13 @@
           },
           {
             "depositRateType": "VARIABLE",
-            "rate": "0.0005",
+            "rate": "0.0",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
             "tiers": [
               {
-                "name": "Save Account_Tier_4",
+                "name": "Save Account_Tier_3",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "2000000.01",
                 "rateApplicationMethod": "PER_TIER"

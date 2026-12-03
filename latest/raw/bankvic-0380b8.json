@@ -18,13 +18,13 @@
     "version": "5",
     "totalPages": 1,
     "pagesFetched": 1,
-    "productCount": 61,
+    "productCount": 51,
     "categoryCounts": {
+      "RESIDENTIAL_MORTGAGES": 25,
       "TRANS_AND_SAVINGS_ACCOUNTS": 6,
-      "RESIDENTIAL_MORTGAGES": 35,
-      "TERM_DEPOSITS": 16,
+      "PERS_LOANS": 2,
       "CRED_AND_CHRG_CARDS": 2,
-      "PERS_LOANS": 2
+      "TERM_DEPOSITS": 16
     }
   },
   "products": [
@@ -1388,10 +1388,6 @@
             "additionalInfo": "May be linked to the BankVic offset variable home loan to reduce the interest charged on your mortage"
           },
           {
-            "featureType": "OTHER",
-            "additionalInfo": "checkbook available upon request"
-          },
-          {
             "featureType": "DIGITAL_WALLET",
             "additionalValue": "Apple Pay",
             "additionalInfo": "Add your BankVic Visa credit card to a compatible device and pay securely with Apple Pay* TM"
@@ -1483,45 +1479,6 @@
             "currency": "AUD"
           },
           {
-            "name": "PERSONAL_CHEQUE_BOOK_FEE",
-            "feeType": "UPFRONT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "currency": "AUD"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_UP_TO_30_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "6.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_30-90_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "7.50"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_OVER_90_DAYS_SINCE_TRANSACTIO",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
             "name": "EXPRESS_POSTAGE_FEE",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
@@ -1553,16 +1510,6 @@
             "additionalInfo": "Company search fee to open account."
           },
           {
-            "name": "MISCELLANEOUS_FEES",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "50.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "$50 per transaction and $15 per charge for services not otherwise provided in this guide. We will seek your permission before proceeding."
-          },
-          {
             "name": "RTGS",
             "feeType": "TRANSACTION",
             "feeMethodUType": "fixedAmount",
@@ -1585,7 +1532,7 @@
         ],
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "S1_Txn_Everyday",
-        "lastUpdated": "2026-10-09T15:46:55.000+11:00",
+        "lastUpdated": "2026-12-03T10:55:18.000+11:00",
         "name": "Everyday Account",
         "description": "A day to day bank account that gives you easy access to your money",
         "brand": "BankVic",
@@ -1629,10 +1576,6 @@
           {
             "featureType": "BILL_PAYMENT",
             "additionalInfo": "Pay bills using BPAY which is a fast, convenient and easy to use, enabling you to make payments to over 22,000 organisations."
-          },
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "Checkbook available upon request"
           }
         ],
         "eligibility": [
@@ -1664,55 +1607,6 @@
               "amount": "7.50"
             },
             "currency": "AUD"
-          },
-          {
-            "name": "PERSONAL_CHEQUE_BOOK_FEE",
-            "feeType": "UPFRONT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "currency": "AUD"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_UP_TO_30_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "6.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_30-90_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "7.50"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_OVER_90_DAYS_SINCE_TRANSACTIO",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "MISCELLANEOUS_FEES",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "50.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "$50 per transaction and $15 per charge for services not otherwise provided in this guide. We will seek your permission before proceeding."
           },
           {
             "name": "RTGS",
@@ -1760,7 +1654,7 @@
         ],
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "S10_Savings_Pension",
-        "lastUpdated": "2026-12-01T09:31:41.000+11:00",
+        "lastUpdated": "2026-12-03T10:55:40.000+11:00",
         "name": "Pension Plus",
         "description": "An everyday savings account tailored for retirees",
         "brand": "BankVic",
@@ -1869,10 +1763,6 @@
           {
             "featureType": "BILL_PAYMENT",
             "additionalInfo": "Direct Debit, BPAY"
-          },
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "Cheque book available on request"
           }
         ],
         "eligibility": [
@@ -1916,36 +1806,6 @@
             "currency": "AUD"
           },
           {
-            "name": "ARCHIVED_RECORDS_UP_TO_30_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "6.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_30-90_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "7.50"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_OVER_90_DAYS_SINCE_TRANSACTIO",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
             "name": "RTGS",
             "feeType": "TRANSACTION",
             "feeMethodUType": "fixedAmount",
@@ -1954,16 +1814,6 @@
             },
             "currency": "AUD",
             "additionalInfo": "RTGS (Real Time Gross Settlement)"
-          },
-          {
-            "name": "MISCELLANEOUS_FEES",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "50.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "$50 per transaction and $15 per charge for services not otherwise provided in this guide. We will seek your permission before proceeding."
           }
         ],
         "depositRates": [
@@ -2003,7 +1853,7 @@
         ],
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "S40_Savings_SMSF",
-        "lastUpdated": "2026-12-01T09:29:43.000+11:00",
+        "lastUpdated": "2026-12-03T10:55:54.000+11:00",
         "name": "SMSF Saver",
         "description": "Manage your SMSF cash and enjoy the flexibility of access to your funds",
         "brand": "BankVic",
@@ -2018,7 +1868,7 @@
         }
       },
       "detailStatus": 200,
-      "detailVersion": "7"
+      "detailVersion": null
     },
     {
       "productId": "S7_Savings_Online",
@@ -2082,36 +1932,6 @@
             "additionalInfo": "Company search fee to open account."
           },
           {
-            "name": "ARCHIVED_RECORDS_UP_TO_30_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "6.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_30-90_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "7.50"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_OVER_90_DAYS_SINCE_TRANSACTIO",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
             "name": "EXPRESS_POSTAGE_FEE",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
@@ -2168,7 +1988,7 @@
         ],
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "S7_Savings_Online",
-        "lastUpdated": "2026-12-01T09:25:09.000+11:00",
+        "lastUpdated": "2026-12-03T10:54:53.000+11:00",
         "name": "EasyInvest",
         "description": "An online savings account with access to your money when you need it",
         "brand": "BankVic",
@@ -2243,36 +2063,6 @@
             "additionalInfo": "Company search fee to open account."
           },
           {
-            "name": "ARCHIVED_RECORDS_UP_TO_30_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "6.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_30-90_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "7.50"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
-            "name": "ARCHIVED_RECORDS_30-90_DAYS_SINCE_TRANSACTION",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "7.50"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Fee applies to each record"
-          },
-          {
             "name": "EXPRESS_POSTAGE_FEE",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
@@ -2290,16 +2080,6 @@
             },
             "currency": "AUD",
             "additionalInfo": "RTGS (Real Time Gross Settlement)"
-          },
-          {
-            "name": "MISCELLANEOUS_FEES",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "50.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "$50 per transaction and $15 per charge for services not otherwise provided in this guide. We will seek your permission before proceeding."
           }
         ],
         "depositRates": [
@@ -2376,7 +2156,7 @@
         ],
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "S8_Savings_Bonus",
-        "lastUpdated": "2026-12-01T09:27:47.000+11:00",
+        "lastUpdated": "2026-12-03T10:54:30.000+11:00",
         "name": "Bonus Saver",
         "description": "Reach your savings goals faster by earning bonus interest",
         "brand": "BankVic",

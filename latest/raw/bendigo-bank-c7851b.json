@@ -20,11 +20,11 @@
     "pagesFetched": 1,
     "productCount": 50,
     "categoryCounts": {
+      "CRED_AND_CHRG_CARDS": 6,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 13,
       "RESIDENTIAL_MORTGAGES": 9,
       "PERS_LOANS": 6,
       "TERM_DEPOSITS": 5,
-      "CRED_AND_CHRG_CARDS": 6,
-      "TRANS_AND_SAVINGS_ACCOUNTS": 13,
       "BUSINESS_LOANS": 5,
       "REGULATED_TRUST_ACCOUNTS": 4,
       "OVERDRAFTS": 1,
@@ -934,23 +934,22 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "eligibility": [
+        "features": [
           {
-            "eligibilityType": "OTHER",
-            "additionalInfo": "Customer must be a primary producer with an off-farm taxable income of less than $100,000 per annum."
+            "featureType": "OTHER",
+            "additionalInfo": "Designed for primary producers who’ve earned a taxable non-farm income of $100,000 or less over a financial year."
           },
           {
-            "eligibilityType": "RESIDENCY_STATUS",
-            "additionalValue": "Australian Resident ",
-            "additionalInfo": "Only available to Australian primary producers."
+            "featureType": "OTHER",
+            "additionalInfo": "You can have more than one Farm Management Deposit, up to a combined value of $800,000 per farmer."
           },
           {
-            "eligibilityType": "OTHER",
-            "additionalInfo": "Can only be opened in the name of an individual."
+            "featureType": "OTHER",
+            "additionalInfo": "No monthly account service fees or transaction fees apply to Bendigo Bank Farm Management Deposit accounts."
           },
           {
-            "eligibilityType": "OTHER",
-            "additionalInfo": "Subject to farm management deposit scheme eligibility guidelines."
+            "featureType": "OTHER",
+            "additionalInfo": "At call, no early withdrawal notice required."
           }
         ],
         "constraints": [
@@ -968,22 +967,23 @@
             "additionalValue": "1000.00"
           }
         ],
-        "features": [
+        "eligibility": [
           {
-            "featureType": "OTHER",
-            "additionalInfo": "Designed for primary producers who’ve earned a taxable non-farm income of $100,000 or less over a financial year."
+            "eligibilityType": "OTHER",
+            "additionalInfo": "Customer must be a primary producer with an off-farm taxable income of less than $100,000 per annum."
           },
           {
-            "featureType": "OTHER",
-            "additionalInfo": "You can have more than one Farm Management Deposit, up to a combined value of $800,000 per farmer."
+            "eligibilityType": "RESIDENCY_STATUS",
+            "additionalValue": "Australian Resident ",
+            "additionalInfo": "Only available to Australian primary producers."
           },
           {
-            "featureType": "OTHER",
-            "additionalInfo": "No monthly account service fees or transaction fees apply to Bendigo Bank Farm Management Deposit accounts."
+            "eligibilityType": "OTHER",
+            "additionalInfo": "Can only be opened in the name of an individual."
           },
           {
-            "featureType": "OTHER",
-            "additionalInfo": "At call, no early withdrawal notice required."
+            "eligibilityType": "OTHER",
+            "additionalInfo": "Subject to farm management deposit scheme eligibility guidelines."
           }
         ],
         "fees": [
@@ -1201,7 +1201,7 @@
       "productId": "9f51088a-d0b5-4e29-9214-f9d262f9569e",
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
-        "lastUpdated": "2026-11-15T23:41:51.139Z",
+        "lastUpdated": "2026-12-03T01:04:35.356Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Bendigo Business Basic Account",
         "description": "Businesses requiring less frequent transactions.",
@@ -1310,7 +1310,7 @@
             }
           },
           {
-            "name": "E-Banking Pay Anyone transfer incl. Osko",
+            "name": "E-Banking Pay Anyone Transfer incl. Osko",
             "feeType": "TRANSACTION",
             "feeMethodUType": "fixedAmount",
             "currency": "AUD",
@@ -1321,7 +1321,7 @@
             }
           },
           {
-            "name": "Cash Withdrawal ",
+            "name": "Cash Withdrawal",
             "feeType": "TRANSACTION",
             "feeMethodUType": "fixedAmount",
             "currency": "AUD",
@@ -1343,7 +1343,7 @@
             }
           },
           {
-            "name": "Collection Item ",
+            "name": "Collection Item",
             "feeType": "TRANSACTION",
             "feeMethodUType": "fixedAmount",
             "currency": "AUD",
@@ -1658,6 +1658,11 @@
         "isTailored": true,
         "bundles": [],
         "cardArt": [],
+        "features": [
+          {
+            "featureType": "DIGITAL_BANKING"
+          }
+        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -1687,11 +1692,6 @@
           }
         ],
         "lendingRates": [],
-        "features": [
-          {
-            "featureType": "DIGITAL_BANKING"
-          }
-        ],
         "depositRates": [
           {
             "depositRateType": "FIXED",
@@ -2034,6 +2034,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -2047,8 +2048,17 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
         "eligibility": [],
+        "depositRates": [
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.0000000000000000",
+            "calculationFrequency": "P1D",
+            "applicationFrequency": "P6M",
+            "applicationType": "PERIODIC"
+          }
+        ],
+        "lendingRates": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -2185,16 +2195,6 @@
             }
           }
         ],
-        "lendingRates": [],
-        "depositRates": [
-          {
-            "depositRateType": "VARIABLE",
-            "rate": "0.0000000000000000",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P6M",
-            "applicationType": "PERIODIC"
-          }
-        ],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/personal/transaction-accounts/everyday-account/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -2226,7 +2226,6 @@
             "additionalInfo": "Existing customers only"
           }
         ],
-        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -2239,6 +2238,7 @@
             "additionalValue": "1.00"
           }
         ],
+        "eligibility": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",

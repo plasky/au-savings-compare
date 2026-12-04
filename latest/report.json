@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T18:23:27.820Z",
+  "generatedAt": "2026-12-04T23:25:57.418Z",
   "crawl": {
-    "crawledAt": "2026-12-03T18:23:25.650Z",
+    "crawledAt": "2026-12-04T23:25:55.250Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
     "endpoints": 306,
-    "endpointsOk": 257,
+    "endpointsOk": 259,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -55,16 +55,6 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
-      },
-      {
-        "brands": "Bank Australia",
-        "status": 0,
-        "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
-      },
-      {
-        "brands": "Bank of China",
-        "status": 404,
-        "error": "http-404"
       },
       {
         "brands": "Better Mortgage Management",
@@ -301,65 +291,65 @@
     "listVersions": {
       "3": 2,
       "4": 2,
-      "5": 253
+      "5": 255
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1382,
+      "7": 1463,
       "none": 1
     },
     "cors": {
-      "browserReady": 241,
-      "preflightOk": 242,
-      "exposesXv": 103,
-      "checked": 257
+      "browserReady": 242,
+      "preflightOk": 244,
+      "exposesXv": 104,
+      "checked": 259
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 858,
-      "TERM_DEPOSITS": 593
+      "TRANS_AND_SAVINGS_ACCOUNTS": 884,
+      "TERM_DEPOSITS": 648
     },
-    "detailsOk": 1450,
+    "detailsOk": 1531,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 726,
-      "TERM_DEPOSITS": 587
+      "TRANS_AND_SAVINGS_ACCOUNTS": 750,
+      "TERM_DEPOSITS": 641
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1759,
-        "FIXED": 80,
-        "BONUS": 242,
-        "INTRODUCTORY": 39,
+        "VARIABLE": 1780,
+        "FIXED": 102,
+        "BONUS": 248,
+        "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6242,
-        "BONUS": 14,
+        "FIXED": 6309,
+        "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
         "VARIABLE": 60
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10049,
-      "PER_TIER": 1022
+      "WHOLE_BALANCE": 10101,
+      "PER_TIER": 1023
     }
   },
   "bonus": {
-    "rows": 259,
-    "withStructured": 165,
-    "freeTextOnly": 58,
+    "rows": 267,
+    "withStructured": 170,
+    "freeTextOnly": 61,
     "structuredOnly": 0,
     "neither": 36,
     "conditionTypes": {
-      "MAX_WITHDRAWALS": 44,
-      "MIN_DEPOSIT_AMOUNT": 89,
+      "MAX_WITHDRAWALS": 49,
+      "MIN_DEPOSIT_AMOUNT": 94,
       "DEPOSIT_BALANCE_INCREASED": 54,
       "MAX_WITHDRAWAL_AMOUNT": 7,
       "ONLINE_ONLY": 15,
@@ -383,7 +373,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 137,
+      "count": 140,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -452,8 +442,9 @@
     {
       "code": "TD_RATE_WITHOUT_TERM",
       "description": "Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers)",
-      "count": 2,
+      "count": 3,
       "examples": [
+        "Bank of China — Term Deposit XXX: FIXED 0.00% term deposit master account",
         "Corporate and Institutional Banking — Term Deposit Account: FIXED 3.79% Rate is subject to change dependent on tenor and external interest rate environ…",
         "Traditional Credit Union — Term Deposit: FIXED 0.00% Early withdrawal of a Term Deposit may incur an interest rate penalty. Daily ma…"
       ]
@@ -497,14 +488,14 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 58,
+      "count": 61,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
         "A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
         "A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
-        "Bank of Queensland — Simple Saver Account: For newly opened accounts, 0.55% will be applied to the account for the first 4 months."
+        "Bank of China — Term Deposit AUD 1M: Term Deposit AUD 1M,Rollover Bonus Rate, when your 1 month term deposit auto rollover to the new term."
       ]
     },
     {
@@ -523,14 +514,14 @@
     {
       "code": "OVERLAPPING_BASE_ROWS",
       "description": "Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating",
-      "count": 15,
+      "count": 21,
       "examples": [
         "ANZ — Farm Management Deposit Fixed Term: 5 base rates at $10k",
-        "Bank of Melbourne — Retirement Access Account: 2 base rates at $10k",
-        "BankSA — Retirement Access Account: 2 base rates at $10k",
-        "CommBank — CommSec Notice Investor: 7 base rates at $10k",
-        "CommBank — Capital Growth Account: 4 base rates at $10k",
-        "CommBank — Commonwealth Direct Investment Account: 2 base rates at $10k"
+        "Bank of China — PassbookSaving AUD Statement : 2 base rates at $10k",
+        "Bank of China — PassbookSaving AUD: 2 base rates at $10k",
+        "Bank of China — Overseas Student Statement : 2 base rates at $10k",
+        "Bank of China — Overseas Student: 2 base rates at $10k",
+        "Bank of China — Online Saver Statement: 2 base rates at $10k"
       ]
     },
     {
@@ -549,7 +540,7 @@
     {
       "code": "NON_AUD_PRODUCT",
       "description": "Foreign-currency product (to exclude)",
-      "count": 17,
+      "count": 41,
       "examples": [
         "Arab Bank Australia Ltd Prod — Swiss Francs/CHF Term Deposit (Monthly)",
         "Arab Bank Australia Ltd Prod — EURO Term Deposit (Monthly)",
@@ -562,7 +553,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 357,
+      "count": 373,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -725,6 +716,16 @@
       "note": "2 bonuses stacked"
     },
     {
+      "brand": "Bank Australia",
+      "product": "Bonus Saver",
+      "productId": "49f8431a-85a3-4867-845f-dd620d13fd7b",
+      "base": 0.001,
+      "bonus": 0.055,
+      "intro": 0.005,
+      "headline": 0.061,
+      "note": ""
+    },
+    {
       "brand": "Regional Australia Bank",
       "product": "Savings Account",
       "productId": "8fa9fb51-9f4d-4d3f-b586-f9b48c25287d",
@@ -810,16 +811,6 @@
       "productId": "SAVINGSPLUSBONUS",
       "base": 0.0025,
       "bonus": 0.056,
-      "intro": null,
-      "headline": 0.0585,
-      "note": ""
-    },
-    {
-      "brand": "ME Bank",
-      "product": "HomeME",
-      "productId": "98f3781e-102c-ee11-9966-002248e1d7d5",
-      "base": 0.0005,
-      "bonus": 0.058,
       "intro": null,
       "headline": 0.0585,
       "note": ""
@@ -978,13 +969,13 @@
     }
   ],
   "td12Coverage": {
-    "products": 427,
-    "with12m": 137
+    "products": 450,
+    "with12m": 139
   },
   "review": {
     "stats": {
-      "candidates": 152,
-      "reviewed": 146,
+      "candidates": 163,
+      "reviewed": 157,
       "rateOnly": 61,
       "reworded": 3,
       "stale": 6,

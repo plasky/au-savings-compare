@@ -58,7 +58,6 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "EMPLOYMENT_STATUS",
@@ -70,6 +69,7 @@
             "additionalValue": "55"
           }
         ],
+        "constraints": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -1210,6 +1210,12 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
+          }
+        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -1251,12 +1257,6 @@
           },
           {
             "featureType": "NPP_PAYID"
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -2034,7 +2034,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -2048,17 +2047,8 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
+        "constraints": [],
         "eligibility": [],
-        "depositRates": [
-          {
-            "depositRateType": "VARIABLE",
-            "rate": "0.0000000000000000",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P6M",
-            "applicationType": "PERIODIC"
-          }
-        ],
-        "lendingRates": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -2193,6 +2183,16 @@
             "fixedAmount": {
               "amount": "2.500000"
             }
+          }
+        ],
+        "lendingRates": [],
+        "depositRates": [
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.0000000000000000",
+            "calculationFrequency": "P1D",
+            "applicationFrequency": "P6M",
+            "applicationType": "PERIODIC"
           }
         ],
         "additionalInformation": {

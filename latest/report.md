@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-05T22:29:38.779Z · report 2026-12-05T22:29:40.380Z
+Crawled 2026-12-05T22:46:45.570Z · report 2026-12-05T22:46:46.954Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-05T22:29:38.779Z · report 2026-12-05T22:29:40.380Z
 | Register brands (all industries) | 390 |
 | Brands in scope (banking + non-bank lending) | 306 |
 | Unique product endpoints crawled | 306 |
-| Endpoints answering | 259 / 306 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 884, TERM_DEPOSITS: 648 |
-| Product details fetched | 1531 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 750, TERM_DEPOSITS: 641 |
-| List endpoint versions (x-v) | 5: 255, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1462, 6: 38, 5: 16, 4: 13, none: 2 |
-| Browser-callable (CORS ok with x-v) | 242 / 259 |
+| Endpoints answering | 258 / 306 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 871, TERM_DEPOSITS: 646 |
+| Product details fetched | 1516 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 741, TERM_DEPOSITS: 639 |
+| List endpoint versions (x-v) | 5: 254, 3: 2, 4: 2 |
+| Detail endpoint versions (x-v) | 7: 1449, 6: 38, 5: 16, 4: 13 |
+| Browser-callable (CORS ok with x-v) | 241 / 258 |
 
 ### Endpoints that failed
 
@@ -29,6 +29,7 @@ Crawled 2026-12-05T22:29:38.779Z · report 2026-12-05T22:29:40.380Z
 | Australian Financial | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Sharia | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| BankSA | 406 | http-406 | 406 \| Unsupported Version \| Value 1 is invalid for the x-v header. Versions available: 5 |
 | Better Mortgage Management | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Collective Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | CSC Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -73,31 +74,31 @@ Crawled 2026-12-05T22:29:38.779Z · report 2026-12-05T22:29:40.380Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1780, BONUS: 248, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 6309, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1726, BONUS: 240, FIXED: 94, INTRODUCTORY: 38, BUNDLE_BONUS: 3 |
+| TERM_DEPOSITS | FIXED: 6237, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 12, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10101, PER_TIER: 1023
+Tier application methods: WHOLE_BALANCE: 9970, PER_TIER: 1010
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 267 | 170 (64%) | 0 (0%) | 61 (23%) | 36 (13%) |
+| 255 | 158 (62%) | 0 (0%) | 61 (24%) | 36 (14%) |
 
-Structured condition types: MIN_DEPOSIT_AMOUNT: 94, DEPOSIT_BALANCE_INCREASED: 54, MAX_WITHDRAWALS: 49, OTHER: 19, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
+Structured condition types: MIN_DEPOSIT_AMOUNT: 86, MAX_WITHDRAWALS: 49, DEPOSIT_BALANCE_INCREASED: 48, OTHER: 19, ONLINE_ONLY: 11, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
 ## Claude review queue (weekly, in chat)
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 163 | 163 | 61 | 0 | 0 | 0 |
+| 159 | 159 | 61 | 0 | 0 | 0 |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
 | DETAIL_MISSING | 1 | In-scope product whose detail request failed |
-| NO_DEPOSIT_RATES | 140 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
+| NO_DEPOSIT_RATES | 136 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
 | TD_RATE_WITHOUT_TERM | 3 | Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers) |
@@ -106,10 +107,10 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, DEPOSIT_BALANCE_INCREASED: 5
 | TIER_LEGACY_CONDITIONS | 3 | Tier applicabilityConditions as a single object (pre-v6 shape) |
 | BONUS_FREE_TEXT_ONLY | 61 | Bonus rate whose conditions exist only as free text |
 | HEADLINE_IMPLAUSIBLE | 9 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
-| OVERLAPPING_BASE_ROWS | 21 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
-| INTRO_MAYBE_TOTAL | 19 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
+| OVERLAPPING_BASE_ROWS | 20 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
+| INTRO_MAYBE_TOTAL | 18 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 373 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 367 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
@@ -226,9 +227,9 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, DEPOSIT_BALANCE_INCREASED: 5
 - Bank of Melbourne — Maxi Saver: base 1.25%, intro 4.15%
 - Bank of Queensland — Business WebSavings Account: base 1.50%, intro 5.00%
 - Bank of Queensland — Superannuation Savings Account: base 1.00%, intro 3.35%
-- BankSA — Maxi Saver: base 1.25%, intro 4.15%
 - bcu — Bonus Saver: base 0.05%, intro 5.80%
 - BNK Bank (Goldfields Money/BCHL) — Cash Management Account: base 4.50%, intro 5.10%
+- CommBank — NetBank Saver: base 2.50%, intro 3.25%
 
 </details>
 
@@ -282,13 +283,13 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | Bank First Production | Strong Start Saver | 5.90% | — | — | 5.90% |  |
 | Bank of Melbourne | Maxi Saver | 1.25% | 0.45% | 4.15% | 5.85% | intro may be total |
 | Bank of Queensland | Smart Saver Account | 0.05% | 5.80% | — | 5.85% |  |
-| BankSA | Maxi Saver | 1.25% | 0.45% | 4.15% | 5.85% | intro may be total |
 | bcu | Bonus Saver | 0.05% | — | 5.80% | 5.85% | intro may be total |
 | FIRST OPTION BANK | SAVINGS + BONUS | 0.25% | 5.60% | — | 5.85% |  |
+| ME Bank | HomeME | 0.05% | 5.80% | — | 5.85% |  |
 
 ## Top 12-month term deposits (personal AUD products)
 
-139 of 450 personal AUD term-deposit products have an identifiable 12-month rate.
+138 of 449 personal AUD term-deposit products have an identifiable 12-month rate.
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |

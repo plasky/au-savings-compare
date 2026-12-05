@@ -58,6 +58,7 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "EMPLOYMENT_STATUS",
@@ -69,7 +70,6 @@
             "additionalValue": "55"
           }
         ],
-        "constraints": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -1210,12 +1210,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -1257,6 +1251,12 @@
           },
           {
             "featureType": "NPP_PAYID"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -1432,7 +1432,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1443,6 +1442,7 @@
             "applicationType": "PERIODIC"
           }
         ],
+        "lendingRates": [],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/business/business-transaction-accounts/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -3580,6 +3580,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
         "features": [
           {
             "featureType": "OTHER",
@@ -3598,7 +3599,6 @@
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "OTHER",

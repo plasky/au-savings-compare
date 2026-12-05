@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-04T23:25:55.250Z · report 2026-12-04T23:25:57.418Z
+Crawled 2026-12-05T22:29:38.779Z · report 2026-12-05T22:29:40.380Z
 
 ## Coverage
 
@@ -14,7 +14,7 @@ Crawled 2026-12-04T23:25:55.250Z · report 2026-12-04T23:25:57.418Z
 | Product details fetched | 1531 ok, 1 failed |
 | Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 750, TERM_DEPOSITS: 641 |
 | List endpoint versions (x-v) | 5: 255, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1463, 6: 38, 5: 16, 4: 13, none: 1 |
+| Detail endpoint versions (x-v) | 7: 1462, 6: 38, 5: 16, 4: 13, none: 2 |
 | Browser-callable (CORS ok with x-v) | 242 / 259 |
 
 ### Endpoints that failed
@@ -90,16 +90,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, DEPOSIT_BALANCE_INCREASED: 5
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 163 | 157 | 61 | 6 | 6 | 0 |
-
-| Brand | Product | Headline | Why |
-| --- | --- | --- | --- |
-| Newcastle Permanent | Smart Saver Account (under 25) | 11.70% | bonus/intro rows |
-| Newcastle Permanent | Smart Saver Account | 10.55% | bonus/intro rows |
-| CommBank | NetBank Saver | 5.75% | bonus/intro rows |
-| Bank of Melbourne | Term Deposit | 5.40% | bonus/intro rows |
-| BankSA | Term Deposit | 5.40% | bonus/intro rows |
-| St.George Bank | Term Deposit | 5.40% | bonus/intro rows |
+| 163 | 163 | 61 | 0 | 0 | 0 |
 
 ## Data-quality flags
 

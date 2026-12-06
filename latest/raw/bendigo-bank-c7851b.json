@@ -738,8 +738,8 @@
             }
           }
         ],
-        "depositRates": [],
         "lendingRates": [],
+        "depositRates": [],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/business/manage-fx/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -3504,8 +3504,8 @@
             "additionalValue": "2"
           }
         ],
-        "eligibility": [],
         "constraints": [],
+        "eligibility": [],
         "fees": [
           {
             "name": "Bank Cheque Fee",
@@ -3699,6 +3699,17 @@
             "additionalInfo": "31 day withdrawal notice if need to access funds before its maturity date."
           }
         ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "5000.00"
+          },
+          {
+            "constraintType": "MAX_BALANCE",
+            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
+            "additionalValue": "800000.00"
+          }
+        ],
         "eligibility": [
           {
             "eligibilityType": "OTHER",
@@ -3716,17 +3727,6 @@
           {
             "eligibilityType": "OTHER",
             "additionalInfo": "Subject to farm management deposit scheme eligibility guidelines."
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "5000.00"
-          },
-          {
-            "constraintType": "MAX_BALANCE",
-            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
-            "additionalValue": "800000.00"
           }
         ],
         "fees": [
@@ -4271,7 +4271,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS"
@@ -4283,6 +4282,7 @@
             "featureType": "NPP_ENABLED"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "MAX_AGE",

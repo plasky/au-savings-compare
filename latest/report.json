@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T22:46:46.954Z",
+  "generatedAt": "2026-12-06T22:53:02.319Z",
   "crawl": {
-    "crawledAt": "2026-12-05T22:46:45.570Z",
+    "crawledAt": "2026-12-06T22:53:01.035Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
     "endpoints": 306,
-    "endpointsOk": 258,
+    "endpointsOk": 259,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -55,12 +55,6 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
-      },
-      {
-        "brands": "BankSA",
-        "status": 406,
-        "error": "http-406",
-        "detail": "406 | Unsupported Version | Value 1 is invalid for the x-v header. Versions available: 5"
       },
       {
         "brands": "Better Mortgage Management",
@@ -297,67 +291,68 @@
     "listVersions": {
       "3": 2,
       "4": 2,
-      "5": 254
+      "5": 255
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1449
+      "7": 1462,
+      "none": 2
     },
     "cors": {
-      "browserReady": 241,
-      "preflightOk": 243,
+      "browserReady": 242,
+      "preflightOk": 244,
       "exposesXv": 104,
-      "checked": 258
+      "checked": 259
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 871,
-      "TERM_DEPOSITS": 646
+      "TRANS_AND_SAVINGS_ACCOUNTS": 884,
+      "TERM_DEPOSITS": 648
     },
-    "detailsOk": 1516,
+    "detailsOk": 1531,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 741,
-      "TERM_DEPOSITS": 639
+      "TRANS_AND_SAVINGS_ACCOUNTS": 750,
+      "TERM_DEPOSITS": 641
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1726,
-        "FIXED": 94,
-        "BONUS": 240,
-        "INTRODUCTORY": 38,
+        "VARIABLE": 1779,
+        "FIXED": 102,
+        "BONUS": 248,
+        "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6237,
-        "BONUS": 12,
+        "FIXED": 6309,
+        "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
         "VARIABLE": 60
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 9970,
-      "PER_TIER": 1010
+      "WHOLE_BALANCE": 10101,
+      "PER_TIER": 1022
     }
   },
   "bonus": {
-    "rows": 255,
-    "withStructured": 158,
+    "rows": 267,
+    "withStructured": 170,
     "freeTextOnly": 61,
     "structuredOnly": 0,
     "neither": 36,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 49,
-      "MIN_DEPOSIT_AMOUNT": 86,
-      "DEPOSIT_BALANCE_INCREASED": 48,
+      "MIN_DEPOSIT_AMOUNT": 94,
+      "DEPOSIT_BALANCE_INCREASED": 54,
       "MAX_WITHDRAWAL_AMOUNT": 7,
-      "ONLINE_ONLY": 11,
+      "ONLINE_ONLY": 15,
       "MIN_PURCHASES": 11,
       "EXISTING_CUST": 8,
       "NEW_ACCOUNTS": 4,
@@ -378,7 +373,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 136,
+      "count": 140,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -519,7 +514,7 @@
     {
       "code": "OVERLAPPING_BASE_ROWS",
       "description": "Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating",
-      "count": 20,
+      "count": 21,
       "examples": [
         "ANZ — Farm Management Deposit Fixed Term: 5 base rates at $10k",
         "Bank of China — PassbookSaving AUD Statement : 2 base rates at $10k",
@@ -532,14 +527,14 @@
     {
       "code": "INTRO_MAYBE_TOTAL",
       "description": "Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base",
-      "count": 18,
+      "count": 19,
       "examples": [
         "Bank of Melbourne — Maxi Saver: base 1.25%, intro 4.15%",
         "Bank of Queensland — Business WebSavings Account: base 1.50%, intro 5.00%",
         "Bank of Queensland — Superannuation Savings Account: base 1.00%, intro 3.35%",
+        "BankSA — Maxi Saver: base 1.25%, intro 4.15%",
         "bcu — Bonus Saver: base 0.05%, intro 5.80%",
-        "BNK Bank (Goldfields Money/BCHL) — Cash Management Account: base 4.50%, intro 5.10%",
-        "CommBank — NetBank Saver: base 2.50%, intro 3.25%"
+        "BNK Bank (Goldfields Money/BCHL) — Cash Management Account: base 4.50%, intro 5.10%"
       ]
     },
     {
@@ -558,7 +553,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 367,
+      "count": 373,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -791,6 +786,16 @@
       "note": ""
     },
     {
+      "brand": "BankSA",
+      "product": "Maxi Saver",
+      "productId": "BSASavMaxiSaver",
+      "base": 0.0125,
+      "bonus": 0.0045,
+      "intro": 0.0415,
+      "headline": 0.0585,
+      "note": "intro may be total"
+    },
+    {
       "brand": "bcu",
       "product": "Bonus Saver",
       "productId": "278",
@@ -806,16 +811,6 @@
       "productId": "SAVINGSPLUSBONUS",
       "base": 0.0025,
       "bonus": 0.056,
-      "intro": null,
-      "headline": 0.0585,
-      "note": ""
-    },
-    {
-      "brand": "ME Bank",
-      "product": "HomeME",
-      "productId": "98f3781e-102c-ee11-9966-002248e1d7d5",
-      "base": 0.0005,
-      "bonus": 0.058,
       "intro": null,
       "headline": 0.0585,
       "note": ""
@@ -974,13 +969,13 @@
     }
   ],
   "td12Coverage": {
-    "products": 449,
-    "with12m": 138
+    "products": 450,
+    "with12m": 139
   },
   "review": {
     "stats": {
-      "candidates": 159,
-      "reviewed": 159,
+      "candidates": 163,
+      "reviewed": 163,
       "rateOnly": 61,
       "reworded": 0,
       "stale": 0,

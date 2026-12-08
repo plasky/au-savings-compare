@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T22:53:02.319Z",
+  "generatedAt": "2026-12-08T05:17:40.364Z",
   "crawl": {
-    "crawledAt": "2026-12-06T22:53:01.035Z",
+    "crawledAt": "2026-12-08T05:17:38.714Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
     "endpoints": 306,
-    "endpointsOk": 259,
+    "endpointsOk": 258,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -252,6 +252,12 @@
         "error": "ENOTFOUND"
       },
       {
+        "brands": "TMCU",
+        "status": 406,
+        "error": "http-406",
+        "detail": "urn:au-cds:error:cds-all:Header/UnsupportedVersion | Unsupported Version | Requested: 1-1 Available: 5"
+      },
+      {
         "brands": "Tradies Finance",
         "status": 400,
         "error": "http-400",
@@ -291,45 +297,45 @@
     "listVersions": {
       "3": 2,
       "4": 2,
-      "5": 255
+      "5": 254
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1462,
+      "7": 1443,
       "none": 2
     },
     "cors": {
-      "browserReady": 242,
-      "preflightOk": 244,
+      "browserReady": 241,
+      "preflightOk": 243,
       "exposesXv": 104,
-      "checked": 259
+      "checked": 258
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 884,
-      "TERM_DEPOSITS": 648
+      "TRANS_AND_SAVINGS_ACCOUNTS": 874,
+      "TERM_DEPOSITS": 639
     },
-    "detailsOk": 1531,
+    "detailsOk": 1512,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 750,
-      "TERM_DEPOSITS": 641
+      "TRANS_AND_SAVINGS_ACCOUNTS": 740,
+      "TERM_DEPOSITS": 632
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1779,
+        "VARIABLE": 1754,
         "FIXED": 102,
         "BONUS": 248,
         "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6309,
+        "FIXED": 6297,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -337,8 +343,8 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10101,
-      "PER_TIER": 1022
+      "WHOLE_BALANCE": 10060,
+      "PER_TIER": 1019
     }
   },
   "bonus": {
@@ -553,7 +559,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 373,
+      "count": 370,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -969,20 +975,31 @@
     }
   ],
   "td12Coverage": {
-    "products": 450,
+    "products": 442,
     "with12m": 139
   },
   "review": {
     "stats": {
       "candidates": 163,
-      "reviewed": 163,
-      "rateOnly": 61,
+      "reviewed": 162,
+      "rateOnly": 60,
       "reworded": 0,
-      "stale": 0,
-      "queued": 0,
+      "stale": 1,
+      "queued": 1,
       "belowThreshold": 0,
       "threshold": 0.03
     },
-    "top": []
+    "top": [
+      {
+        "key": "bank-first-79ae5f:7001a0c9-b435-4dae-b386-f1cabd79229f",
+        "brand": "Bank First Production",
+        "name": "Bonus Saver Account",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.055,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      }
+    ]
   }
 }

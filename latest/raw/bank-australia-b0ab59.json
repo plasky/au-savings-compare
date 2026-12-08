@@ -43,7 +43,7 @@
         "description": "The fixed term deposit making a positive difference to more than just your bank balance.",
         "effectiveFrom": "2022-11-20T13:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-10-27T04:27:01.446Z",
+        "lastUpdated": "2026-12-07T13:00:23.361Z",
         "name": "Monthly Term Deposit 18 months",
         "productCategory": "TERM_DEPOSITS",
         "productId": "148c18f6-fda4-4299-925d-6c6be990dcba",
@@ -67,7 +67,7 @@
               {
                 "maximumValue": "1000000.00",
                 "minimumValue": "500.00",
-                "name": "Monthly Term Deposit 18 months - $500-$1m - Balanc",
+                "name": "Monthly Term Deposit 18 months - $500-$1m - Balance",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -85,7 +85,7 @@
               {
                 "maximumValue": "3000000.00",
                 "minimumValue": "500.00",
-                "name": "Monthly Term Deposit 18 months - $500-$3m - Balanc",
+                "name": "Monthly Term Deposit 18 months - $500-$3m - Balance",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -98,12 +98,12 @@
             "eligibilityType": "BUSINESS"
           },
           {
-            "additionalInfo": "Children aged 12 years and younger requires that a parent or guardian is a signatory to the account until the child turns 13 years old. At the age of 13 years old, the parent or guardian may at the child's election, cease to be a signatory.",
+            "additionalInfo": "Children aged 12 years and younger require that a parent or guardian is a signatory to the account until the child turns 13 years old. At the age of 13 years old, the parent or guardian may at the child's election, cease to be a signatory.",
             "additionalValue": "0",
             "eligibilityType": "MIN_AGE"
           },
           {
-            "additionalInfo": "Natural Person or In trust for a Natural Person or Non-Individual entity",
+            "additionalInfo": "Natural Person or in trust for a Natural Person or Non-Individual entity",
             "eligibilityType": "NATURAL_PERSON"
           },
           {
@@ -264,7 +264,7 @@
         "description": "Business transaction account for companies, SMEs and sole traders.",
         "effectiveFrom": "2001-07-02T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-07-03T01:22:55.208Z",
+        "lastUpdated": "2026-12-07T13:00:24.159Z",
         "name": "Commercial Access",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "2c4feb40-55f1-4b95-bec4-4e78ec0d530f",
@@ -403,8 +403,9 @@
             "featureType": "DIGITAL_BANKING"
           },
           {
-            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Apple Pay.",
-            "additionalValue": "Google, Samsung and Apple Pay available",
+            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Garmin Pay/ Apple Pay.",
+            "additionalInfoUri": "https://teams.public.onecdn.static.microsoft/evergreen-assets/safelinks/2/atp-safelinks.html",
+            "additionalValue": "Google, Samsung, Garmin and Apple Pay available",
             "featureType": "DIGITAL_WALLET"
           },
           {
@@ -438,7 +439,7 @@
             "additionalInfo": "A fee charged when you need an emergency replacement card or cash delivered to you on an urgent basis to an address overseas.",
             "currency": "USD",
             "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
+            "feeType": "REPLACEMENT",
             "fixedAmount": {
               "amount": "175.00"
             },
@@ -511,7 +512,7 @@
             "fixedAmount": {
               "amount": "8.00"
             },
-            "name": "Commercial Access Monthly Account Fee"
+            "name": "Commercial Access monthly account fee"
           },
           {
             "additionalInfo": "A fee charged when you exceed the actual balance or authorised limit of your savings account, transaction account, or overdraft facility greater than $100 payable on the day the event occurs or next day.",
@@ -526,7 +527,6 @@
           {
             "additionalInfo": "Additional interest charged on overdrawn account.",
             "currency": "AUD",
-            "discounts": [],
             "feeMethodUType": "rateBased",
             "feeType": "EVENT",
             "name": "Debit interest charge rate",
@@ -676,7 +676,7 @@
         "description": "A savings account designed with the aim of helping a business or community organisation reach their savings goals faster.",
         "effectiveFrom": "2015-04-28T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-11-18T21:00:37.516Z",
+        "lastUpdated": "2026-12-07T13:00:25.181Z",
         "name": "Commercial Saver",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "3c92e6b4-a875-417d-aae7-4bccfceee2f3",
@@ -765,6 +765,27 @@
         ],
         "fees": [
           {
+            "additionalInfo": "A flat fee payable on the last day of each month.",
+            "additionalValue": "P1M",
+            "currency": "AUD",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "PERIODIC",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "name": "Monthly fee"
+          },
+          {
+            "additionalInfo": "International money transfer from overseas (other fees may be charged by participating banks involved in the transaction or settlement). The cost is per transaction.",
+            "currency": "AUD",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DEPOSIT",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "name": "Inwards payment fee"
+          },
+          {
             "additionalInfo": "When you undertake an International transaction on a Bank Australia Visa Debit Card you will be charged the fee. An International transaction is any purchase, withdrawal or credit in a currency other than Australian Dollars or where the merchant or financial institution accepting the transaction is outside of Australia or where there is a currency conversion.",
             "currency": "AUD",
             "feeMethodUType": "rateBased",
@@ -783,7 +804,7 @@
             "fixedAmount": {
               "amount": "0.00"
             },
-            "name": "Dishonour Fee"
+            "name": "Dishonour fee"
           },
           {
             "additionalInfo": "A fee charged for taking money out of your account with the assistance of a staff member, charged on the day the service is provided.",
@@ -826,6 +847,17 @@
             }
           },
           {
+            "additionalInfo": "Administration fee where account has been transferred to dormancy status. ",
+            "additionalValue": "P1Y",
+            "currency": "AUD",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "PERIODIC",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "name": "Dormancy fee"
+          },
+          {
             "additionalInfo": "When we conduct a search of the ASIC register to obtain information about the ownership of a company in administration of an account. The cost is per search.",
             "currency": "AUD",
             "feeMethodUType": "fixedAmount",
@@ -856,17 +888,6 @@
             "name": "Duplicate statement fee"
           },
           {
-            "additionalInfo": "Administration fee where account has been transferred to dormancy status. ",
-            "additionalValue": "P1Y",
-            "currency": "AUD",
-            "feeMethodUType": "fixedAmount",
-            "feeType": "PERIODIC",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "name": "Dormancy Fee"
-          },
-          {
             "additionalInfo": "When you request that we provide you with a physical Token to provide an additional layer of security when you engage in transactions that carry a higher risk. We do not charge for the virtual token.",
             "currency": "AUD",
             "feeMethodUType": "fixedAmount",
@@ -885,16 +906,6 @@
               "amount": "0.25"
             },
             "name": "SMS alert fee"
-          },
-          {
-            "additionalInfo": "International money transfer from overseas (other fees may be charged by participating banks involved in the transaction or settlement). The cost is per transaction.",
-            "currency": "AUD",
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DEPOSIT",
-            "fixedAmount": {
-              "amount": "0.00"
-            },
-            "name": "Inwards Payment fee"
           },
           {
             "additionalInfo": "This fee is for a Real Time Gross Settlement (RTGS) payment which refers to the process of transferring money from one bank to another in Australia on a real time and gross basis. The cost is per transfer.",
@@ -925,17 +936,6 @@
               "amount": "10.00"
             },
             "name": "Online international payment in foreign currency"
-          },
-          {
-            "additionalInfo": "A flat fee payable on the last day of each month.",
-            "additionalValue": "P1M",
-            "currency": "AUD",
-            "feeMethodUType": "fixedAmount",
-            "feeType": "PERIODIC",
-            "fixedAmount": {
-              "amount": "0.00"
-            },
-            "name": "Monthly Fee"
           }
         ]
       },
@@ -1746,10 +1746,17 @@
         },
         "applicationUri": "https://join.bankaust.com.au/#/welcome?productcode=101",
         "brand": "Bank Australia",
+        "cardArt": [
+          {
+            "imageUri": "https://cdn.bfldr.com/1R31Y8GR/as/8pphmmmft5cn9fxh3rtjfbnn/Visa_Debit_Card_art?auto=webp&format=png",
+            "cardScheme": "VISA",
+            "cardType": "DEBIT"
+          }
+        ],
         "description": "The full-featured, clean money transaction account for your pay or pocket money.",
         "effectiveFrom": "2001-07-02T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-07-03T01:22:55.720Z",
+        "lastUpdated": "2026-12-07T13:00:25.661Z",
         "name": "Everyday Access",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "4d9a5a0f-c608-4e31-a9fa-9e7121fbc7a4",
@@ -1824,8 +1831,9 @@
             "featureType": "DIGITAL_BANKING"
           },
           {
-            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Apple Pay.",
-            "additionalValue": "Google, Samsung and Apple Pay available",
+            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Garmin Pay/ Apple Pay.",
+            "additionalInfoUri": "https://teams.public.onecdn.static.microsoft/evergreen-assets/safelinks/2/atp-safelinks.html",
+            "additionalValue": "Google, Samsung, Garmin and Apple Pay available",
             "featureType": "DIGITAL_WALLET"
           },
           {
@@ -1938,7 +1946,6 @@
           {
             "additionalInfo": "Additional interest charged on overdrawn account.",
             "currency": "AUD",
-            "discounts": [],
             "feeMethodUType": "rateBased",
             "feeType": "EVENT",
             "name": "Debit interest charge rate",
@@ -2277,6 +2284,7 @@
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
         "additionalInformation": {
+          "eligibilityUri": "https://www.bankaust.com.au/support/mortgage-offset",
           "feesAndPricingUri": "https://cdn.bfldr.com/1R31Y8GR/as/ttcjnnjsvnsm9k5gx5qpmwbp/Fees_charges_and_transaction_limits",
           "overviewUri": "https://www.bankaust.com.au/support/mortgage-offset",
           "termsUri": "https://www.bankaust.com.au/support/disclosures"
@@ -2285,7 +2293,7 @@
         "description": "A Mortgage Offset account reduces the amount of interest you pay on your home loan. The amount within this account is offset against your home loan, meaning you only pay interest on the difference. A cap of $20,000 applies to offsetting fixed rate loan.",
         "effectiveFrom": "2022-05-26T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-06-24T05:52:04.656Z",
+        "lastUpdated": "2026-12-07T13:00:26.341Z",
         "name": "Mortgage Offset - Fixed",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "74abc113-f4ee-4bac-a973-5a2218f543a1",
@@ -2331,8 +2339,9 @@
             "featureType": "DIGITAL_BANKING"
           },
           {
-            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/Samsung Pay/Apple Pay.",
-            "additionalValue": "Google, Samsung and Apple Pay available",
+            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Garmin Pay/ Apple Pay.",
+            "additionalInfoUri": "https://teams.public.onecdn.static.microsoft/evergreen-assets/safelinks/2/atp-safelinks.html",
+            "additionalValue": "Google, Samsung, Garmin and Apple Pay available",
             "featureType": "DIGITAL_WALLET"
           },
           {
@@ -2394,7 +2403,7 @@
             "additionalInfo": "A fee charged when you need an emergency replacement card or cash delivered to you on an urgent basis to an address overseas.",
             "currency": "USD",
             "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
+            "feeType": "REPLACEMENT",
             "fixedAmount": {
               "amount": "175.00"
             },
@@ -2454,7 +2463,6 @@
           {
             "additionalInfo": "Additional interest charged on overdrawn account.",
             "currency": "AUD",
-            "discounts": [],
             "feeMethodUType": "rateBased",
             "feeType": "EVENT",
             "name": "Debit interest charge rate",
@@ -2793,6 +2801,7 @@
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
         "additionalInformation": {
+          "eligibilityUri": "https://www.bankaust.com.au/support/mortgage-offset",
           "feesAndPricingUri": "https://cdn.bfldr.com/1R31Y8GR/as/ttcjnnjsvnsm9k5gx5qpmwbp/Fees_charges_and_transaction_limits",
           "overviewUri": "https://www.bankaust.com.au/support/mortgage-offset",
           "termsUri": "https://www.bankaust.com.au/support/disclosures"
@@ -2801,7 +2810,7 @@
         "description": "A Mortgage Offset account reduces the amount of interest you pay on your home loan. The amount within this account is offset against your home loan, meaning you only pay interest on the difference.",
         "effectiveFrom": "2001-07-02T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-06-24T05:52:04.852Z",
+        "lastUpdated": "2026-12-07T13:00:26.841Z",
         "name": "Mortgage Offset",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "90eba5f9-85d1-444e-9bea-48c262661f2b",
@@ -2840,8 +2849,9 @@
             "featureType": "DIGITAL_BANKING"
           },
           {
-            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Apple Pay.",
-            "additionalValue": "Google, Samsung and Apple Pay available",
+            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Garmin Pay/  Apple Pay.",
+            "additionalInfoUri": "https://teams.public.onecdn.static.microsoft/evergreen-assets/safelinks/2/atp-safelinks.html",
+            "additionalValue": "Google, Samsung, Garmin and Apple Pay available",
             "featureType": "DIGITAL_WALLET"
           },
           {
@@ -2883,7 +2893,7 @@
             "additionalInfo": "A fee charged when you need an emergency replacement card or cash delivered to you on an urgent basis to an address overseas.",
             "currency": "USD",
             "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
+            "feeType": "REPLACEMENT",
             "fixedAmount": {
               "amount": "175.00"
             },
@@ -2963,7 +2973,6 @@
           {
             "additionalInfo": "Additional interest charged on overdrawn account.",
             "currency": "AUD",
-            "discounts": [],
             "feeMethodUType": "rateBased",
             "feeType": "EVENT",
             "name": "Debit interest charge rate",
@@ -3312,7 +3321,7 @@
         "description": "The fixed term deposit making a positive difference to more than just your bank balance.",
         "effectiveFrom": "2001-07-02T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-11-10T21:00:25.465Z",
+        "lastUpdated": "2026-12-07T13:00:27.540Z",
         "name": "Monthly Term Deposit 12 months",
         "productCategory": "TERM_DEPOSITS",
         "productId": "a134795b-69d4-4b73-b7a4-9bd1c2479350",
@@ -3336,7 +3345,7 @@
               {
                 "maximumValue": "1000000.00",
                 "minimumValue": "500.00",
-                "name": "Monthly Term Deposit 12 months - $500-$1m - Balanc",
+                "name": "Monthly Term Deposit 12 months - $500-$1m - Balance",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -3354,7 +3363,7 @@
               {
                 "maximumValue": "3000000.00",
                 "minimumValue": "500.00",
-                "name": "Monthly Term Deposit 12 months - $500-$3m - Balanc",
+                "name": "Monthly Term Deposit 12 months - $500-$3m - Balance",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -3847,7 +3856,7 @@
         "description": "The fixed term deposit making a positive difference to more than just your bank balance.",
         "effectiveFrom": "2022-11-20T13:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-11-30T21:00:25.562Z",
+        "lastUpdated": "2026-12-07T13:00:27.900Z",
         "name": "Monthly Term Deposit 24 months",
         "productCategory": "TERM_DEPOSITS",
         "productId": "a6244c88-6121-4b6d-80b1-347d8fdf42a4",
@@ -3871,7 +3880,7 @@
               {
                 "maximumValue": "1000000.00",
                 "minimumValue": "500.00",
-                "name": "Monthly Term Deposit 24 months - $500-$1m - Balanc",
+                "name": "Monthly Term Deposit 24 months - $500-$1m - Balance",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -3889,7 +3898,7 @@
               {
                 "maximumValue": "3000000.00",
                 "minimumValue": "500.00",
-                "name": "Monthly Term Deposit 24 months - $500-$3m - Balanc",
+                "name": "Monthly Term Deposit 24 months - $500-$3m - Balance",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -3902,12 +3911,12 @@
             "eligibilityType": "BUSINESS"
           },
           {
-            "additionalInfo": "Children aged 12 years and younger requires that a parent or guardian is a signatory to the account until the child turns 13 years old. At the age of 13 years old, the parent or guardian may at the child's election, cease to be a signatory.",
+            "additionalInfo": "Children aged 12 years and younger require that a parent or guardian is a signatory to the account until the child turns 13 years old. At the age of 13 years old, the parent or guardian may at the child's election, cease to be a signatory.",
             "additionalValue": "0",
             "eligibilityType": "MIN_AGE"
           },
           {
-            "additionalInfo": "Natural Person or In trust for a Natural Person or Non-Individual entity",
+            "additionalInfo": "Natural Person or in trust for a Natural Person or Non-Individual entity",
             "eligibilityType": "NATURAL_PERSON"
           },
           {
@@ -4615,10 +4624,17 @@
           "termsUri": "https://www.bankaust.com.au/banking/everyday-accounts/basic-access#tab-3"
         },
         "brand": "Bank Australia",
+        "cardArt": [
+          {
+            "imageUri": "https://cdn.bfldr.com/1R31Y8GR/as/8pphmmmft5cn9fxh3rtjfbnn/Visa_Debit_Card_art?auto=webp&format=png",
+            "cardScheme": "VISA",
+            "cardType": "DEBIT"
+          }
+        ],
         "description": "The no monthly account fees basic bank account for health care and concession card holders.",
         "effectiveFrom": "2001-07-02T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-10-27T04:29:33.564Z",
+        "lastUpdated": "2026-12-07T13:00:28.341Z",
         "name": "Basic Access",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "ac8412c5-9a3c-4e4b-8063-7c81b8aa4049",
@@ -4679,8 +4695,9 @@
             "featureType": "DIGITAL_BANKING"
           },
           {
-            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Apple Pay.",
-            "additionalValue": "Google, Samsung and Apple Pay available",
+            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Garmin Pay/ Apple Pay.",
+            "additionalInfoUri": "https://teams.public.onecdn.static.microsoft/evergreen-assets/safelinks/2/atp-safelinks.html",
+            "additionalValue": "Google, Samsung, Garmin and Apple Pay available",
             "featureType": "DIGITAL_WALLET"
           },
           {
@@ -5380,7 +5397,7 @@
         "description": "The no-monthly-fee transaction account for organisations who do good for the world",
         "effectiveFrom": "2005-01-24T13:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-11-18T21:00:39.617Z",
+        "lastUpdated": "2026-12-07T13:00:28.801Z",
         "name": "Community Access",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "bfbb617e-7440-4f9e-b71f-51d1617a1f67",
@@ -5485,8 +5502,9 @@
             "featureType": "DIGITAL_BANKING"
           },
           {
-            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Apple Pay.",
-            "additionalValue": "Google, Samsung and Apple Pay available",
+            "additionalInfo": "Leave your wallet behind and pay for the things you need with Google Pay/ Samsung Pay/ Garmin Pay/ Apple Pay.",
+            "additionalInfoUri": "https://teams.public.onecdn.static.microsoft/evergreen-assets/safelinks/2/atp-safelinks.html",
+            "additionalValue": "Google, Samsung, Garmin and Apple Pay available",
             "featureType": "DIGITAL_WALLET"
           },
           {
@@ -5910,7 +5928,7 @@
         "description": "The fixed term deposit making a positive difference to more than just your bank balance.",
         "effectiveFrom": "2001-07-02T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-11-30T21:00:27.621Z",
+        "lastUpdated": "2026-12-07T13:00:29.240Z",
         "name": "Monthly Term Deposit 36 months",
         "productCategory": "TERM_DEPOSITS",
         "productId": "ed8419b4-3cd0-4e5c-b23e-b40dcab99f81",
@@ -5934,7 +5952,7 @@
               {
                 "maximumValue": "1000000.00",
                 "minimumValue": "500.00",
-                "name": "Monthly Term Deposit 36 months - $500-$1m - Balanc",
+                "name": "Monthly Term Deposit 36 months - $500-$1m - Balance",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -5952,7 +5970,7 @@
               {
                 "maximumValue": "3000000.00",
                 "minimumValue": "500.00",
-                "name": "Monthly Term Deposit 36 months - $500-$3m - Balanc",
+                "name": "Monthly Term Deposit 36 months - $500-$3m - Balance",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -6131,7 +6149,7 @@
         "description": "The fixed term deposit making a positive difference to more than just your bank balance.",
         "effectiveFrom": "2022-11-20T13:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-11-30T21:00:28.041Z",
+        "lastUpdated": "2026-12-07T13:00:30.240Z",
         "name": "Term Deposit 24 months",
         "productCategory": "TERM_DEPOSITS",
         "productId": "f69c781b-9809-4a83-bca8-310bd16461a9",
@@ -6184,12 +6202,12 @@
             "eligibilityType": "BUSINESS"
           },
           {
-            "additionalInfo": "Children aged 12 years and younger requires that a parent or guardian is a signatory to the account until the child turns 13 years old. At the age of 13 years old, the parent or guardian may at the child's election, cease to be a signatory.",
+            "additionalInfo": "Children aged 12 years and younger require that a parent or guardian is a signatory to the account until the child turns 13 years old. At the age of 13 years old, the parent or guardian may at the child's election, cease to be a signatory.",
             "additionalValue": "0",
             "eligibilityType": "MIN_AGE"
           },
           {
-            "additionalInfo": "Natural Person or In trust for a Natural Person or Non-Individual entity",
+            "additionalInfo": "Natural Person or in trust for a Natural Person or Non-Individual entity",
             "eligibilityType": "NATURAL_PERSON"
           },
           {

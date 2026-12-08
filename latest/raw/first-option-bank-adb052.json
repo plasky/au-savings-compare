@@ -20,8 +20,8 @@
     "pagesFetched": 1,
     "productCount": 40,
     "categoryCounts": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 16,
       "RESIDENTIAL_MORTGAGES": 2,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 16,
       "PERS_LOANS": 6,
       "TERM_DEPOSITS": 12,
       "BUSINESS_LOANS": 3,
@@ -4933,7 +4933,7 @@
           },
           {
             "depositRateType": "VARIABLE",
-            "rate": "0.038",
+            "rate": "0.056",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
@@ -4942,6 +4942,33 @@
                 "name": "Save Account_Tier_2",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "2000.01",
+                "maximumValue": "250000.00",
+                "rateApplicationMethod": "PER_TIER"
+              }
+            ],
+            "applicabilityConditions": [
+              {
+                "rateApplicabilityType": "NEW_CUSTOMER",
+                "additionalInfoUri": "https://www.firstoptionbank.com.au/deposit-rates/"
+              },
+              {
+                "rateApplicabilityType": "EXISTING_CUST",
+                "additionalInfoUri": "https://www.firstoptionbank.com.au/deposit-rates/"
+              }
+            ],
+            "additionalInfoUri": "https://www.firstoptionbank.com.au/deposit-rates/"
+          },
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.05",
+            "calculationFrequency": "P1D",
+            "applicationType": "PERIODIC",
+            "applicationFrequency": "P1M",
+            "tiers": [
+              {
+                "name": "Save Account_Tier_3",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "250000.01",
                 "maximumValue": "2000000.00",
                 "rateApplicationMethod": "PER_TIER"
               }
@@ -4960,13 +4987,13 @@
           },
           {
             "depositRateType": "VARIABLE",
-            "rate": "0.0",
+            "rate": "0.0005",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
             "tiers": [
               {
-                "name": "Save Account_Tier_3",
+                "name": "Save Account_Tier_4",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "2000000.01",
                 "rateApplicationMethod": "PER_TIER"
@@ -4987,7 +5014,7 @@
         ],
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "SAVE_ACCOUNT",
-        "lastUpdated": "2026-12-07T09:20:27.000+11:00",
+        "lastUpdated": "2026-12-07T12:52:40.000+11:00",
         "name": "Save Account",
         "description": "SAVE ACCOUNT",
         "brand": "FIRST OPTION BANK LTD",
@@ -5211,7 +5238,7 @@
         ],
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "SAVINGSPLUSBONUS",
-        "lastUpdated": "2026-12-02T14:45:02.000+11:00",
+        "lastUpdated": "2026-12-07T12:20:00.000+11:00",
         "name": "SAVINGS + BONUS",
         "description": "Earn Bonus interest on your savings account when you deposit $100 per month with no withdrawals",
         "brand": "FIRST OPTION BANK LTD",
@@ -6459,7 +6486,7 @@
         }
       },
       "detailStatus": 200,
-      "detailVersion": null
+      "detailVersion": "7"
     }
   ]
 }

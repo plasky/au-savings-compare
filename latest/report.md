@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-06T22:53:01.035Z · report 2026-12-06T22:53:02.319Z
+Crawled 2026-12-08T05:17:38.714Z · report 2026-12-08T05:17:40.364Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-06T22:53:01.035Z · report 2026-12-06T22:53:02.319Z
 | Register brands (all industries) | 390 |
 | Brands in scope (banking + non-bank lending) | 306 |
 | Unique product endpoints crawled | 306 |
-| Endpoints answering | 259 / 306 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 884, TERM_DEPOSITS: 648 |
-| Product details fetched | 1531 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 750, TERM_DEPOSITS: 641 |
-| List endpoint versions (x-v) | 5: 255, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1462, 6: 38, 5: 16, 4: 13, none: 2 |
-| Browser-callable (CORS ok with x-v) | 242 / 259 |
+| Endpoints answering | 258 / 306 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 874, TERM_DEPOSITS: 639 |
+| Product details fetched | 1512 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 740, TERM_DEPOSITS: 632 |
+| List endpoint versions (x-v) | 5: 254, 3: 2, 4: 2 |
+| Detail endpoint versions (x-v) | 7: 1443, 6: 38, 5: 16, 4: 13, none: 2 |
+| Browser-callable (CORS ok with x-v) | 241 / 258 |
 
 ### Endpoints that failed
 
@@ -62,6 +62,7 @@ Crawled 2026-12-06T22:53:01.035Z · report 2026-12-06T22:53:02.319Z
 | Synergy Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | The Sydney Home Loan Centre | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Thriday | 0 | ENOTFOUND |  |
+| TMCU | 406 | http-406 | urn:au-cds:error:cds-all:Header/UnsupportedVersion \| Unsupported Version \| Requested: 1-1 Available: 5 |
 | Tradies Finance | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | WFG | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Xin Financial Pty Ltd | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -73,10 +74,10 @@ Crawled 2026-12-06T22:53:01.035Z · report 2026-12-06T22:53:02.319Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1779, BONUS: 248, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 6309, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1754, BONUS: 248, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TERM_DEPOSITS | FIXED: 6297, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10101, PER_TIER: 1022
+Tier application methods: WHOLE_BALANCE: 10060, PER_TIER: 1019
 
 ## Bonus conditions
 
@@ -90,7 +91,11 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, DEPOSIT_BALANCE_INCREASED: 5
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 163 | 163 | 61 | 0 | 0 | 0 |
+| 163 | 162 | 60 | 1 | 1 | 0 |
+
+| Brand | Product | Headline | Why |
+| --- | --- | --- | --- |
+| Bank First Production | Bonus Saver Account | 5.50% | bonus/intro rows |
 
 ## Data-quality flags
 
@@ -109,7 +114,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, DEPOSIT_BALANCE_INCREASED: 5
 | OVERLAPPING_BASE_ROWS | 21 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 19 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 373 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 370 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
@@ -288,7 +293,7 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 
 ## Top 12-month term deposits (personal AUD products)
 
-139 of 450 personal AUD term-deposit products have an identifiable 12-month rate.
+139 of 442 personal AUD term-deposit products have an identifiable 12-month rate.
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T05:17:40.364Z",
+  "generatedAt": "2026-12-09T02:01:02.434Z",
   "crawl": {
-    "crawledAt": "2026-12-08T05:17:38.714Z",
+    "crawledAt": "2026-12-09T02:01:00.840Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
     "endpoints": 306,
-    "endpointsOk": 258,
+    "endpointsOk": 259,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -16,9 +16,8 @@
       },
       {
         "brands": "Afterpay",
-        "status": 406,
-        "error": "http-406",
-        "detail": "NOT_ACCEPTABLE | No supported version found between x-min-v and x-v. This endpoint supports v7 and above."
+        "status": 404,
+        "error": "http-404"
       },
       {
         "brands": "Allstate Home Loans",
@@ -252,12 +251,6 @@
         "error": "ENOTFOUND"
       },
       {
-        "brands": "TMCU",
-        "status": 406,
-        "error": "http-406",
-        "detail": "urn:au-cds:error:cds-all:Header/UnsupportedVersion | Unsupported Version | Requested: 1-1 Available: 5"
-      },
-      {
         "brands": "Tradies Finance",
         "status": 400,
         "error": "http-400",
@@ -297,45 +290,45 @@
     "listVersions": {
       "3": 2,
       "4": 2,
-      "5": 254
+      "5": 255
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1443,
-      "none": 2
+      "7": 1461,
+      "none": 3
     },
     "cors": {
-      "browserReady": 241,
-      "preflightOk": 243,
+      "browserReady": 242,
+      "preflightOk": 244,
       "exposesXv": 104,
-      "checked": 258
+      "checked": 259
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 874,
-      "TERM_DEPOSITS": 639
+      "TRANS_AND_SAVINGS_ACCOUNTS": 884,
+      "TERM_DEPOSITS": 648
     },
-    "detailsOk": 1512,
+    "detailsOk": 1531,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 740,
-      "TERM_DEPOSITS": 632
+      "TRANS_AND_SAVINGS_ACCOUNTS": 750,
+      "TERM_DEPOSITS": 641
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1754,
+        "VARIABLE": 1783,
         "FIXED": 102,
         "BONUS": 248,
         "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6297,
+        "FIXED": 6309,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -343,8 +336,8 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10060,
-      "PER_TIER": 1019
+      "WHOLE_BALANCE": 10105,
+      "PER_TIER": 1023
     }
   },
   "bonus": {
@@ -559,7 +552,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 370,
+      "count": 373,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -975,7 +968,7 @@
     }
   ],
   "td12Coverage": {
-    "products": 442,
+    "products": 450,
     "with12m": 139
   },
   "review": {

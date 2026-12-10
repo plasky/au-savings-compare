@@ -699,18 +699,18 @@
             "additionalInfo": "Maximum period of 12 months of of Investment Term, and interest is calculated on daily basis. The interest rate paid varies based on the prevailing foreign currency market interest rate for the relevant foreign currency."
           }
         ],
+        "eligibility": [
+          {
+            "eligibilityType": "OTHER",
+            "additionalInfo": "This product is only available to retail clients who meet the anti-money laundering and counter terrorism financing legislation requirements and hold an existing Australian dollar account in the same name / title."
+          }
+        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
             "additionalInfo": "Cut off time for various currencies on offer",
             "additionalValue": "10000.00",
             "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-term-deposit-account.pdf"
-          }
-        ],
-        "eligibility": [
-          {
-            "eligibilityType": "OTHER",
-            "additionalInfo": "This product is only available to retail clients who meet the anti-money laundering and counter terrorism financing legislation requirements and hold an existing Australian dollar account in the same name / title."
           }
         ],
         "fees": [
@@ -763,56 +763,6 @@
         "brandName": "Bendigo Bank",
         "isTailored": false,
         "bundles": [],
-        "cardArt": [],
-        "features": [
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "Phone Banking (Age restrictions apply. Available subject to approval)"
-          },
-          {
-            "featureType": "DIGITAL_BANKING",
-            "additionalInfo": "E-Banking *Age restrictions apply. Available subject to approval "
-          },
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "Bulk Payments(Age restrictions apply. Available subject to approval)"
-          },
-          {
-            "featureType": "BILL_PAYMENT",
-            "additionalInfo": "*BPAY View are only available if you have access to Bendigo E-Banking.",
-            "additionalValue": "BPAY & BPAY View*"
-          },
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "Pay Anyone Service (Pay Anyone is only available if you have access to Bendigo E-Banking)"
-          },
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "Automatic Payments "
-          },
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "Telegraphic Transfers"
-          },
-          {
-            "featureType": "CARD_ACCESS",
-            "additionalInfo": "Age restrictions apply. Subject to approval",
-            "additionalValue": "Debit Card Availble"
-          },
-          {
-            "featureType": "OVERDRAFT",
-            "additionalInfo": "*Age restrictions apply. Available subject to approval."
-          },
-          {
-            "featureType": "NPP_PAYID"
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "eligibility": [
           {
             "eligibilityType": "BUSINESS"
@@ -899,6 +849,56 @@
           }
         ],
         "lendingRates": [],
+        "cardArt": [],
+        "features": [
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Phone Banking (Age restrictions apply. Available subject to approval)"
+          },
+          {
+            "featureType": "DIGITAL_BANKING",
+            "additionalInfo": "E-Banking *Age restrictions apply. Available subject to approval "
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Bulk Payments(Age restrictions apply. Available subject to approval)"
+          },
+          {
+            "featureType": "BILL_PAYMENT",
+            "additionalInfo": "*BPAY View are only available if you have access to Bendigo E-Banking.",
+            "additionalValue": "BPAY & BPAY View*"
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Pay Anyone Service (Pay Anyone is only available if you have access to Bendigo E-Banking)"
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Automatic Payments "
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Telegraphic Transfers"
+          },
+          {
+            "featureType": "CARD_ACCESS",
+            "additionalInfo": "Age restrictions apply. Subject to approval",
+            "additionalValue": "Debit Card Availble"
+          },
+          {
+            "featureType": "OVERDRAFT",
+            "additionalInfo": "*Age restrictions apply. Available subject to approval."
+          },
+          {
+            "featureType": "NPP_PAYID"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
+          }
+        ],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1658,15 +1658,15 @@
         "isTailored": true,
         "bundles": [],
         "cardArt": [],
-        "features": [
-          {
-            "featureType": "DIGITAL_BANKING"
-          }
-        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
             "additionalValue": "5000.00"
+          }
+        ],
+        "features": [
+          {
+            "featureType": "DIGITAL_BANKING"
           }
         ],
         "eligibility": [],
@@ -2047,8 +2047,8 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
         "eligibility": [],
+        "constraints": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -3505,7 +3505,6 @@
           }
         ],
         "constraints": [],
-        "eligibility": [],
         "fees": [
           {
             "name": "Bank Cheque Fee",
@@ -3545,6 +3544,7 @@
             }
           }
         ],
+        "eligibility": [],
         "lendingRates": [],
         "depositRates": [
           {
@@ -3580,6 +3580,8 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "lendingRates": [],
+        "constraints": [],
         "features": [
           {
             "featureType": "OTHER",
@@ -3598,7 +3600,6 @@
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "OTHER",
@@ -3606,7 +3607,6 @@
           }
         ],
         "fees": [],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",

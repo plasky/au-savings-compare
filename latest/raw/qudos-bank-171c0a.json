@@ -18,13 +18,14 @@
     "version": "5",
     "totalPages": 1,
     "pagesFetched": 1,
-    "productCount": 16,
+    "productCount": 23,
     "categoryCounts": {
       "TERM_DEPOSITS": 1,
-      "RESIDENTIAL_MORTGAGES": 4,
-      "TRANS_AND_SAVINGS_ACCOUNTS": 6,
-      "CRED_AND_CHRG_CARDS": 3,
-      "PERS_LOANS": 2
+      "OVERDRAFTS": 1,
+      "PERS_LOANS": 3,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 7,
+      "RESIDENTIAL_MORTGAGES": 8,
+      "CRED_AND_CHRG_CARDS": 3
     }
   },
   "products": [
@@ -266,7 +267,7 @@
         "description": "Boost your savings when you make no withdrawals in a calendar month. Start building a strong financial future with no minimum deposit.",
         "effectiveFrom": "2009-09-22T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-11-18T21:00:23.437Z",
+        "lastUpdated": "2026-12-10T05:00:27.237Z",
         "name": "Bonus Saver",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "3f147739-6090-4a17-9690-05284e62a820",
@@ -294,6 +295,11 @@
                 "additionalInfo": "Bonus interest when you make no withdrawals in a calendar month.",
                 "additionalValue": "0.00",
                 "rateApplicabilityType": "MAX_WITHDRAWAL_AMOUNT"
+              },
+              {
+                "additionalInfo": "Earn this bonus rate by depositing at least $100 and making no withdrawals in a calendar month",
+                "additionalValue": "0",
+                "rateApplicabilityType": "MAX_WITHDRAWALS"
               }
             ],
             "applicationFrequency": "P1M",
@@ -324,6 +330,11 @@
                 "additionalInfo": "Bonus interest when you make no withdrawals in a calendar month.",
                 "additionalValue": "0.00",
                 "rateApplicabilityType": "MAX_WITHDRAWAL_AMOUNT"
+              },
+              {
+                "additionalInfo": "Earn this bonus rate by depositing at least $100 and making no withdrawals in a calendar month",
+                "additionalValue": "0",
+                "rateApplicabilityType": "MAX_WITHDRAWALS"
               }
             ],
             "applicationFrequency": "P1M",
@@ -354,6 +365,11 @@
                 "additionalInfo": "Bonus interest when you make no withdrawals in a calendar month.",
                 "additionalValue": "0.00",
                 "rateApplicabilityType": "MAX_WITHDRAWAL_AMOUNT"
+              },
+              {
+                "additionalInfo": "Earn this bonus rate by depositing at least $100 and making no withdrawals in a calendar month",
+                "additionalValue": "0",
+                "rateApplicabilityType": "MAX_WITHDRAWALS"
               }
             ],
             "applicationFrequency": "P1M",
@@ -807,7 +823,7 @@
         "description": "Give your Self-Managed Super Fund a boost.\nSecure a great rate with our DIY Super Saver account.\nEnjoy easy access to manage your DIY Super Saver online when you need it, or simply park your investment and watch it grow.\n\nYou must have a Self Managed Super Fund (SMSF) in order to acquire this product.",
         "effectiveFrom": "2011-08-15T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-11-18T21:00:24.116Z",
+        "lastUpdated": "2026-12-10T05:00:29.859Z",
         "name": "DIY Super",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "a2261eee-2403-47b8-ad65-09f6f81d03a0",
@@ -823,6 +839,13 @@
           {
             "additionalInfoUri": "https://www.qudosbank.com.au/products/super-investing/diy-super-saver",
             "additionalValue": "Bonus Rate applied if no withdrawals are made during the month.",
+            "applicabilityConditions": [
+              {
+                "additionalInfo": "Earn this bonus rate by depositing at least $100 and making no withdrawals in a calendar month",
+                "additionalValue": "0",
+                "rateApplicabilityType": "MAX_WITHDRAWALS"
+              }
+            ],
             "applicationFrequency": "P1M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
@@ -843,7 +866,8 @@
             "applicabilityConditions": [
               {
                 "additionalInfo": "Bonus interest when you make no withdrawals in a calendar month",
-                "rateApplicabilityType": "OTHER"
+                "additionalValue": "0",
+                "rateApplicabilityType": "MAX_WITHDRAWALS"
               }
             ],
             "applicationFrequency": "P1M",
@@ -1393,6 +1417,372 @@
       "detailVersion": "7"
     },
     {
+      "productId": "e161e7d5-cb52-4481-b4b8-9b31724bfd4c",
+      "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+      "detail": {
+        "additionalInformation": {
+          "feesAndPricingUri": "https://www.qudosbank.com.au/products/super-investing/retirement-savings-account",
+          "overviewUri": "https://www.qudosbank.com.au/products/super-investing/retirement-savings-account",
+          "termsUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA"
+        },
+        "brand": "Qudos Bank",
+        "brandName": "Qudos Bank",
+        "description": "The Qudos Bank RSA is a superannuation savings facility that accepts contributions and rollovers and a pension facility providing an account based pension. Qudos Bank RSAs are for individuals who are looking for security with some flexibility.",
+        "isTailored": false,
+        "lastUpdated": "2026-12-10T05:00:31.379Z",
+        "name": "Retirement Savings Account",
+        "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "productId": "e161e7d5-cb52-4481-b4b8-9b31724bfd4c",
+        "constraints": [
+          {
+            "additionalInfo": "Refer to PDS for details (Accumulation and Pension)",
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "additionalValue": "Minimum Age",
+            "constraintType": "OTHER"
+          },
+          {
+            "additionalInfo": "Refer to PDS for details",
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "additionalValue": "1.00",
+            "constraintType": "MIN_BALANCE"
+          }
+        ],
+        "depositRates": [
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0495",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "minimumValue": "1000000.00",
+                "name": "Rate Before Tax",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.042075",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "minimumValue": "1000000.00",
+                "name": "Rate After Tax",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0495",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "minimumValue": "1000000.00",
+                "name": "Account based pension",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0495",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "999999.99",
+                "minimumValue": "500000.00",
+                "name": "Rate Before Tax",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.042075",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "999999.99",
+                "minimumValue": "500000.00",
+                "name": "Rate After Tax",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0495",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "999999.99",
+                "minimumValue": "500000.00",
+                "name": "Account based pension",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.047",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "499999.99",
+                "minimumValue": "250000.00",
+                "name": "Rate Before Tax",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.03995",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "499999.99",
+                "minimumValue": "250000.00",
+                "name": "Rate After Tax",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.047",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "249999.99",
+                "minimumValue": "50000.00",
+                "name": "Rate Before Tax",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.03995",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "249999.99",
+                "minimumValue": "50000.00",
+                "name": "Rate After Tax",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0405",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "49999.99",
+                "minimumValue": "0.01",
+                "name": "Rate Before Tax",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.034425",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "49999.99",
+                "minimumValue": "0.01",
+                "name": "Rate After Tax",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.047",
+            "tiers": [
+              {
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/2G9VZ/original/Qudos0078_06_RSA_eBrochure_24_FA",
+                "maximumValue": "499999.99",
+                "minimumValue": "0.00",
+                "name": "Account based pension",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          }
+        ],
+        "eligibility": [
+          {
+            "additionalInfo": "You must be a Qudos Bank Member in order to open a Qudos Bank RSA.",
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "eligibilityType": "OTHER"
+          }
+        ],
+        "features": [
+          {
+            "additionalInfo": "Benefits payable either as a lump sum or as an account-based pension income stream",
+            "additionalInfoUri": "https://www.qudosbank.com.au/products/super-investing/retirement-savings-account",
+            "featureType": "OTHER"
+          },
+          {
+            "additionalInfo": "No negative returns",
+            "additionalInfoUri": "https://www.qudosbank.com.au/products/super-investing/retirement-savings-account",
+            "featureType": "OTHER"
+          },
+          {
+            "additionalInfo": "Protected by the capital guarantee - high degree of security for the monies invested",
+            "additionalInfoUri": "https://www.qudosbank.com.au/products/super-investing/retirement-savings-account",
+            "featureType": "OTHER"
+          },
+          {
+            "additionalInfo": "Rollover options from other super accounts",
+            "additionalInfoUri": "https://www.qudosbank.com.au/products/super-investing/retirement-savings-account",
+            "featureType": "OTHER"
+          }
+        ],
+        "fees": [
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "UPFRONT",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "name": "Establisment Fee"
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "name": "Constribution fee"
+          },
+          {
+            "additionalInfo": "Qudos Bank RSA Holders may make up to four approved withdrawals from each account in any financial year (1 July to 30 June) without incurring any withdrawal fees. (Note: Each pension payment counts as a withdrawal.) Each additional withdrawal will incur a $62 fee.",
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "62.00"
+            },
+            "name": "Withdrawal Fee"
+          },
+          {
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EXIT",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "name": "Termination Fee"
+          },
+          {
+            "additionalInfo": "We may charge reasonable fees to cover the costs of flagging or splitting your RSA benefit or to cover any legal costs incurred by us in responding to matters arising from the flagging and/or splitting of your Qudos RSA benefit.",
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "62.00"
+            },
+            "name": "Splitting/Flagging Fee"
+          },
+          {
+            "additionalInfo": "You may also be charged a fee for Qudos providing information requested by you, which will not exceed the reasonable cost to us of giving the information, including all reasonable related costs such as searching for, obtaining and collating the information. These fees may be deducted from your Qudos RSA account, where applicable.",
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "name": "Providing Information"
+          },
+          {
+            "additionalInfo": "Qudos Bank does not currently levy an administration fee on your Qudos Bank RSA.",
+            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+            "additionalValue": "P1Y",
+            "feeMethodUType": "fixedAmount",
+            "feeType": "PERIODIC",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "name": "Administration Fee"
+          }
+        ]
+      },
+      "detailStatus": 200,
+      "detailVersion": "7"
+    },
+    {
       "productId": "f435abef-eaed-4d9f-a535-5c2925645472",
       "productCategory": "TERM_DEPOSITS",
       "detail": {
@@ -1407,7 +1797,7 @@
         "description": "Choose from some of our most popular interest rates below, or call our team to discuss term deposit options up to 36 months. Once you have selected your term, your funds are invested for the time you have chosen.",
         "effectiveFrom": "2001-07-02T14:30:00.000Z",
         "isTailored": false,
-        "lastUpdated": "2026-11-30T21:00:28.600Z",
+        "lastUpdated": "2026-12-10T05:00:33.257Z",
         "name": "Term Deposits",
         "productCategory": "TERM_DEPOSITS",
         "productId": "f435abef-eaed-4d9f-a535-5c2925645472",
@@ -1432,7 +1822,6 @@
           {
             "additionalInfo": "Interest paid at Maturity. Interest rates expressed as annual percentage rates. The interest rates shown are for an amount of $500 to $3,000,000 for personal customers. For commercial customers the interest rates shown are for an amount of $500 to $1,000,000.",
             "additionalValue": "P3M",
-            "applicationFrequency": "P3M",
             "applicationType": "MATURITY",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
@@ -1455,7 +1844,6 @@
           {
             "additionalInfo": "Interest Paid At Maturity. Interest rates expressed as annual percentage rates. The interest rates shown are for an amount of $500 to $3,000,000 for personal customers. For commercial customers the interest rates shown are for an amount of $500 to $1,000,000.",
             "additionalValue": "P6M",
-            "applicationFrequency": "P6M",
             "applicationType": "MATURITY",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
@@ -1501,7 +1889,6 @@
           {
             "additionalInfo": "9 Months Interest Paid At Maturity.  Interest rates expressed as annual percentage rates. The interest rates shown are for an amount of $500 to $3,000,000 for personal customers. For commercial customers the interest rates shown are for an amount of $500 to $1,000,000.",
             "additionalValue": "P9M",
-            "applicationFrequency": "P9M",
             "applicationType": "MATURITY",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
@@ -1524,7 +1911,6 @@
           {
             "additionalInfo": "12 Months Interest Paid At Maturity.  Interest rates expressed as annual percentage rates. The interest rates shown are for an amount of $500 to $3,000,000 for personal customers. For commercial customers the interest rates shown are for an amount of $500 to $1,000,000.",
             "additionalValue": "P1Y",
-            "applicationFrequency": "P1Y",
             "applicationType": "MATURITY",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",

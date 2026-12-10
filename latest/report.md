@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-09T02:01:00.840Z · report 2026-12-09T02:01:02.434Z
+Crawled 2026-12-10T06:22:27.377Z · report 2026-12-10T06:22:28.958Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-09T02:01:00.840Z · report 2026-12-09T02:01:02.434Z
 | Register brands (all industries) | 390 |
 | Brands in scope (banking + non-bank lending) | 306 |
 | Unique product endpoints crawled | 306 |
-| Endpoints answering | 259 / 306 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 884, TERM_DEPOSITS: 648 |
-| Product details fetched | 1531 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 750, TERM_DEPOSITS: 641 |
-| List endpoint versions (x-v) | 5: 255, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1461, 6: 38, 5: 16, 4: 13, none: 3 |
-| Browser-callable (CORS ok with x-v) | 242 / 259 |
+| Endpoints answering | 258 / 306 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 874, TERM_DEPOSITS: 629 |
+| Product details fetched | 1502 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 742, TERM_DEPOSITS: 622 |
+| List endpoint versions (x-v) | 5: 254, 3: 2, 4: 2 |
+| Detail endpoint versions (x-v) | 7: 1433, 6: 38, 5: 16, 4: 13, none: 2 |
+| Browser-callable (CORS ok with x-v) | 241 / 258 |
 
 ### Endpoints that failed
 
@@ -40,6 +40,7 @@ Crawled 2026-12-09T02:01:00.840Z · report 2026-12-09T02:01:02.434Z
 | FreedomLend | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Greenhouse Mortgages | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Greenline Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Hume Bank | 0 | timeout |  |
 | Ijarah Finance | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Ikhlas Finance Australia | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Infinity Group | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -73,47 +74,51 @@ Crawled 2026-12-09T02:01:00.840Z · report 2026-12-09T02:01:02.434Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1783, BONUS: 248, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 6309, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1781, BONUS: 246, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TERM_DEPOSITS | FIXED: 6289, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10105, PER_TIER: 1023
+Tier application methods: WHOLE_BALANCE: 10059, PER_TIER: 1032
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 267 | 170 (64%) | 0 (0%) | 61 (23%) | 36 (13%) |
+| 265 | 169 (64%) | 0 (0%) | 60 (23%) | 36 (14%) |
 
-Structured condition types: MIN_DEPOSIT_AMOUNT: 94, DEPOSIT_BALANCE_INCREASED: 54, MAX_WITHDRAWALS: 49, OTHER: 19, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
+Structured condition types: MIN_DEPOSIT_AMOUNT: 92, MAX_WITHDRAWALS: 54, DEPOSIT_BALANCE_INCREASED: 54, OTHER: 18, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
 ## Claude review queue (weekly, in chat)
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 163 | 162 | 60 | 1 | 1 | 0 |
+| 162 | 157 | 59 | 4 | 5 | 0 |
 
 | Brand | Product | Headline | Why |
 | --- | --- | --- | --- |
+| Westpac | Westpac eSaver | 6.30% | bonus/intro rows |
+| Westpac | Westpac Life | 6.20% | bonus/intro rows |
+| Qudos Bank | Bonus Saver | 5.60% | bonus/intro rows |
 | Bank First Production | Bonus Saver Account | 5.50% | bonus/intro rows |
+| Qudos Bank | Retirement Savings Account | 4.95% | overlapping base rows |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
 | DETAIL_MISSING | 1 | In-scope product whose detail request failed |
-| NO_DEPOSIT_RATES | 140 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
+| NO_DEPOSIT_RATES | 138 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
 | TD_RATE_WITHOUT_TERM | 3 | Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers) |
 | TIER_MAX_ZERO | 58 | Tier maximumValue of 0 (often meant as "no maximum") |
 | TIER_NUMERIC_VALUES | 140 | Tier min/max sent as numbers instead of strings |
 | TIER_LEGACY_CONDITIONS | 3 | Tier applicabilityConditions as a single object (pre-v6 shape) |
-| BONUS_FREE_TEXT_ONLY | 61 | Bonus rate whose conditions exist only as free text |
+| BONUS_FREE_TEXT_ONLY | 60 | Bonus rate whose conditions exist only as free text |
 | HEADLINE_IMPLAUSIBLE | 9 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
-| OVERLAPPING_BASE_ROWS | 21 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
-| INTRO_MAYBE_TOTAL | 19 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
+| OVERLAPPING_BASE_ROWS | 22 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
+| INTRO_MAYBE_TOTAL | 15 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 373 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 349 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
@@ -266,11 +271,11 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | --- | --- | --- | --- | --- | --- | --- |
 | Revolut | Revolut Instant Access Savings | 5.55% | — | 6.50% | 12.05% | 4 base alternatives; intro may be total |
 | My State PM Production | Bonus Saver | — | 10.95% | — | 10.95% | 2 bonuses stacked |
-| Rabobank | High Interest Savings Account | 4.30% | — | 6.40% | 10.70% | intro may be total |
 | Bendigo Bank | Bendigo Reward Saver | 0.10% | 10.30% | — | 10.40% | 2 bonuses stacked |
 | Defence Bank Limited | Salute Account | 4.25% | 6.00% | — | 10.25% |  |
 | ING BANK (Australia) Ltd | Savings Booster | 2.75% | 3.15% | 0.60% | 6.50% |  |
 | Ubank | Save account | — | 5.60% | 0.90% | 6.50% |  |
+| Rabobank | High Interest Savings Account | 4.30% | — | 2.10% | 6.40% |  |
 | Bankwest | Bankwest Easy Saver | 5.50% | 0.10% | 0.75% | 6.35% |  |
 | Defence Bank Limited | iSaver | 0.50% | 5.85% | — | 6.35% |  |
 | Virgin Money Australia | Virgin Money Boost Saver | 0.05% | 6.25% | — | 6.30% | 2 bonuses stacked |
@@ -296,6 +301,7 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |
+| Heritage | Term Deposit | 5.85% | at maturity; $1,000 or more : $1,000–∞ (WHOLE_BALANCE) |
 | UNITY BANK | Term Deposit | 5.80% | at maturity; Term Deposit_Tier: $1,000–$9,999,999 (WHOLE_BALANCE); Term Deposit_Tier: 12 … |
 | Heartland Bank | Term Deposit | 5.75% | at maturity; Term: 12 month–12 month (WHOLE_BALANCE); Amount: $5,000–∞ (WHOLE_BALANCE) |
 | Suncorp Bank | Term Deposit | 5.75% | at maturity; $5,000 to $99,999: $5,000–$99,999 (WHOLE_BALANCE) |
@@ -310,4 +316,3 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | RSL Money Prod | RSL Sub-Branch Investment Plus | 5.60% | at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE) |
 | RSL Money Prod | RSL Sub-Branch Income Plus | 5.60% | P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE) |
 | RSL Money Prod | RSL Member Investment Plus | 5.60% | at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE) |
-| RSL Money Prod | RSL Member Income Plus | 5.60% | P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE) |

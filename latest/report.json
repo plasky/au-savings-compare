@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T02:01:02.434Z",
+  "generatedAt": "2026-12-10T06:22:28.958Z",
   "crawl": {
-    "crawledAt": "2026-12-09T02:01:00.840Z",
+    "crawledAt": "2026-12-10T06:22:27.377Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
     "endpoints": 306,
-    "endpointsOk": 259,
+    "endpointsOk": 258,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -120,6 +120,11 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "Hume Bank",
+        "status": 0,
+        "error": "timeout"
       },
       {
         "brands": "Ijarah Finance",
@@ -290,45 +295,45 @@
     "listVersions": {
       "3": 2,
       "4": 2,
-      "5": 255
+      "5": 254
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1461,
-      "none": 3
+      "7": 1433,
+      "none": 2
     },
     "cors": {
-      "browserReady": 242,
-      "preflightOk": 244,
+      "browserReady": 241,
+      "preflightOk": 243,
       "exposesXv": 104,
-      "checked": 259
+      "checked": 258
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 884,
-      "TERM_DEPOSITS": 648
+      "TRANS_AND_SAVINGS_ACCOUNTS": 874,
+      "TERM_DEPOSITS": 629
     },
-    "detailsOk": 1531,
+    "detailsOk": 1502,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 750,
-      "TERM_DEPOSITS": 641
+      "TRANS_AND_SAVINGS_ACCOUNTS": 742,
+      "TERM_DEPOSITS": 622
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1783,
+        "VARIABLE": 1781,
         "FIXED": 102,
-        "BONUS": 248,
+        "BONUS": 246,
         "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6309,
+        "FIXED": 6289,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -336,19 +341,19 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10105,
-      "PER_TIER": 1023
+      "WHOLE_BALANCE": 10059,
+      "PER_TIER": 1032
     }
   },
   "bonus": {
-    "rows": 267,
-    "withStructured": 170,
-    "freeTextOnly": 61,
+    "rows": 265,
+    "withStructured": 169,
+    "freeTextOnly": 60,
     "structuredOnly": 0,
     "neither": 36,
     "conditionTypes": {
-      "MAX_WITHDRAWALS": 49,
-      "MIN_DEPOSIT_AMOUNT": 94,
+      "MAX_WITHDRAWALS": 54,
+      "MIN_DEPOSIT_AMOUNT": 92,
       "DEPOSIT_BALANCE_INCREASED": 54,
       "MAX_WITHDRAWAL_AMOUNT": 7,
       "ONLINE_ONLY": 15,
@@ -356,7 +361,7 @@
       "EXISTING_CUST": 8,
       "NEW_ACCOUNTS": 4,
       "NEW_CUSTOMER": 5,
-      "OTHER": 19,
+      "OTHER": 18,
       "MIN_DEPOSITS": 9
     }
   },
@@ -372,7 +377,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 140,
+      "count": 138,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -487,7 +492,7 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 61,
+      "count": 60,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
@@ -513,7 +518,7 @@
     {
       "code": "OVERLAPPING_BASE_ROWS",
       "description": "Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating",
-      "count": 21,
+      "count": 22,
       "examples": [
         "ANZ — Farm Management Deposit Fixed Term: 5 base rates at $10k",
         "Bank of China — PassbookSaving AUD Statement : 2 base rates at $10k",
@@ -526,7 +531,7 @@
     {
       "code": "INTRO_MAYBE_TOTAL",
       "description": "Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base",
-      "count": 19,
+      "count": 15,
       "examples": [
         "Bank of Melbourne — Maxi Saver: base 1.25%, intro 4.15%",
         "Bank of Queensland — Business WebSavings Account: base 1.50%, intro 5.00%",
@@ -552,7 +557,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 373,
+      "count": 349,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -583,16 +588,6 @@
       "intro": null,
       "headline": 0.1095,
       "note": "2 bonuses stacked"
-    },
-    {
-      "brand": "Rabobank",
-      "product": "High Interest Savings Account",
-      "productId": "c84e2ce6-f927-4783-aa0d-84073bc090f7",
-      "base": 0.043,
-      "bonus": null,
-      "intro": 0.064,
-      "headline": 0.107,
-      "note": "intro may be total"
     },
     {
       "brand": "Bendigo Bank",
@@ -632,6 +627,16 @@
       "bonus": 0.056,
       "intro": 0.009,
       "headline": 0.065,
+      "note": ""
+    },
+    {
+      "brand": "Rabobank",
+      "product": "High Interest Savings Account",
+      "productId": "c84e2ce6-f927-4783-aa0d-84073bc090f7",
+      "base": 0.043,
+      "bonus": null,
+      "intro": 0.021,
+      "headline": 0.064,
       "note": ""
     },
     {
@@ -817,6 +822,16 @@
   ],
   "topTd12": [
     {
+      "brand": "Heritage",
+      "product": "Term Deposit",
+      "productId": "8f46d7ad-ed48-49a5-a13f-783d3f1102a5",
+      "base": 0.0585,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.0585,
+      "note": "at maturity; $1,000 or more : $1,000–∞ (WHOLE_BALANCE)"
+    },
+    {
       "brand": "UNITY BANK",
       "product": "Term Deposit",
       "productId": "I30_ALL_TERMS",
@@ -955,16 +970,6 @@
       "intro": null,
       "headline": 0.056,
       "note": "at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
-    },
-    {
-      "brand": "RSL Money Prod",
-      "product": "RSL Member Income Plus",
-      "productId": "TRPMT",
-      "base": 0.056,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.056,
-      "note": "P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
     }
   ],
   "td12Coverage": {
@@ -973,16 +978,46 @@
   },
   "review": {
     "stats": {
-      "candidates": 163,
-      "reviewed": 162,
-      "rateOnly": 60,
-      "reworded": 0,
-      "stale": 1,
-      "queued": 1,
+      "candidates": 162,
+      "reviewed": 157,
+      "rateOnly": 59,
+      "reworded": 2,
+      "stale": 4,
+      "queued": 5,
       "belowThreshold": 0,
       "threshold": 0.03
     },
     "top": [
+      {
+        "key": "westpac-1ef9e7:SavESaver",
+        "brand": "Westpac",
+        "name": "Westpac eSaver",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.063,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "westpac-1ef9e7:SavLife",
+        "brand": "Westpac",
+        "name": "Westpac Life",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.062,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "qudos-bank-171c0a:3f147739-6090-4a17-9690-05284e62a820",
+        "brand": "Qudos Bank",
+        "name": "Bonus Saver",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.056,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
       {
         "key": "bank-first-79ae5f:7001a0c9-b435-4dae-b386-f1cabd79229f",
         "brand": "Bank First Production",
@@ -991,6 +1026,16 @@
         "headline": 0.055,
         "reasons": [
           "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "qudos-bank-171c0a:e161e7d5-cb52-4481-b4b8-9b31724bfd4c",
+        "brand": "Qudos Bank",
+        "name": "Retirement Savings Account",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.0495,
+        "reasons": [
+          "overlapping base rows"
         ]
       }
     ]

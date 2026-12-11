@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-10T06:22:27.377Z · report 2026-12-10T06:22:28.958Z
+Crawled 2026-12-11T08:10:59.827Z · report 2026-12-11T08:11:01.858Z
 
 ## Coverage
 
@@ -10,11 +10,11 @@ Crawled 2026-12-10T06:22:27.377Z · report 2026-12-10T06:22:28.958Z
 | Brands in scope (banking + non-bank lending) | 306 |
 | Unique product endpoints crawled | 306 |
 | Endpoints answering | 258 / 306 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 874, TERM_DEPOSITS: 629 |
-| Product details fetched | 1502 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 742, TERM_DEPOSITS: 622 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 873, TERM_DEPOSITS: 622 |
+| Product details fetched | 1494 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 741, TERM_DEPOSITS: 615 |
 | List endpoint versions (x-v) | 5: 254, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1433, 6: 38, 5: 16, 4: 13, none: 2 |
+| Detail endpoint versions (x-v) | 7: 1424, 6: 38, 5: 16, 4: 13, none: 3 |
 | Browser-callable (CORS ok with x-v) | 241 / 258 |
 
 ### Endpoints that failed
@@ -30,6 +30,7 @@ Crawled 2026-12-10T06:22:27.377Z · report 2026-12-10T06:22:28.958Z
 | Axis Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Sharia | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Better Mortgage Management | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Central Murray Bank | 404 | http-404 |  |
 | Collective Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | CSC Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Direct Credit Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -40,7 +41,6 @@ Crawled 2026-12-10T06:22:27.377Z · report 2026-12-10T06:22:28.958Z
 | FreedomLend | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Greenhouse Mortgages | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Greenline Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
-| Hume Bank | 0 | timeout |  |
 | Ijarah Finance | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Ikhlas Finance Australia | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Infinity Group | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -74,24 +74,24 @@ Crawled 2026-12-10T06:22:27.377Z · report 2026-12-10T06:22:28.958Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1781, BONUS: 246, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 6289, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1756, BONUS: 248, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TERM_DEPOSITS | FIXED: 6183, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10059, PER_TIER: 1032
+Tier application methods: WHOLE_BALANCE: 9849, PER_TIER: 1001
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 265 | 169 (64%) | 0 (0%) | 60 (23%) | 36 (14%) |
+| 267 | 171 (64%) | 0 (0%) | 60 (22%) | 36 (13%) |
 
-Structured condition types: MIN_DEPOSIT_AMOUNT: 92, MAX_WITHDRAWALS: 54, DEPOSIT_BALANCE_INCREASED: 54, OTHER: 18, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
+Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT_BALANCE_INCREASED: 54, OTHER: 18, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
 ## Claude review queue (weekly, in chat)
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 162 | 157 | 59 | 4 | 5 | 0 |
+| 164 | 159 | 61 | 4 | 5 | 0 |
 
 | Brand | Product | Headline | Why |
 | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 92, MAX_WITHDRAWALS: 54, DEPOSIT
 | OVERLAPPING_BASE_ROWS | 22 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 15 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 349 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 368 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
@@ -297,7 +297,7 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 
 ## Top 12-month term deposits (personal AUD products)
 
-139 of 450 personal AUD term-deposit products have an identifiable 12-month rate.
+135 of 426 personal AUD term-deposit products have an identifiable 12-month rate.
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |

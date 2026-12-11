@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T06:22:28.958Z",
+  "generatedAt": "2026-12-11T08:11:01.858Z",
   "crawl": {
-    "crawledAt": "2026-12-10T06:22:27.377Z",
+    "crawledAt": "2026-12-11T08:10:59.827Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
@@ -62,6 +62,11 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "Central Murray Bank",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
         "brands": "Collective Lending",
         "status": 400,
         "error": "http-400",
@@ -120,11 +125,6 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
-      },
-      {
-        "brands": "Hume Bank",
-        "status": 0,
-        "error": "timeout"
       },
       {
         "brands": "Ijarah Finance",
@@ -301,8 +301,8 @@
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1433,
-      "none": 2
+      "7": 1424,
+      "none": 3
     },
     "cors": {
       "browserReady": 241,
@@ -313,27 +313,27 @@
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 874,
-      "TERM_DEPOSITS": 629
+      "TRANS_AND_SAVINGS_ACCOUNTS": 873,
+      "TERM_DEPOSITS": 622
     },
-    "detailsOk": 1502,
+    "detailsOk": 1494,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 742,
-      "TERM_DEPOSITS": 622
+      "TRANS_AND_SAVINGS_ACCOUNTS": 741,
+      "TERM_DEPOSITS": 615
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1781,
+        "VARIABLE": 1756,
         "FIXED": 102,
-        "BONUS": 246,
+        "BONUS": 248,
         "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6289,
+        "FIXED": 6183,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -341,19 +341,19 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10059,
-      "PER_TIER": 1032
+      "WHOLE_BALANCE": 9849,
+      "PER_TIER": 1001
     }
   },
   "bonus": {
-    "rows": 265,
-    "withStructured": 169,
+    "rows": 267,
+    "withStructured": 171,
     "freeTextOnly": 60,
     "structuredOnly": 0,
     "neither": 36,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 54,
-      "MIN_DEPOSIT_AMOUNT": 92,
+      "MIN_DEPOSIT_AMOUNT": 94,
       "DEPOSIT_BALANCE_INCREASED": 54,
       "MAX_WITHDRAWAL_AMOUNT": 7,
       "ONLINE_ONLY": 15,
@@ -557,7 +557,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 349,
+      "count": 368,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -973,14 +973,14 @@
     }
   ],
   "td12Coverage": {
-    "products": 450,
-    "with12m": 139
+    "products": 426,
+    "with12m": 135
   },
   "review": {
     "stats": {
-      "candidates": 162,
-      "reviewed": 157,
-      "rateOnly": 59,
+      "candidates": 164,
+      "reviewed": 159,
+      "rateOnly": 61,
       "reworded": 2,
       "stale": 4,
       "queued": 5,

@@ -1739,17 +1739,31 @@
       ]
     },
     "westpac-1ef9e7:SavESaver": {
-      "reviewKey": "c34ea6e1efbc4f3e4280ee2271355dd271bf477c30f0449618e9c4915a3111ed",
-      "reviewedAt": "2026-11-21T22:55:33.516Z",
+      "reviewKey": "d0e53b4244b2286d5e75683f89e7f6c4dd7a8c5f87b619a09a0ec5b9f5e76d40",
+      "reviewedAt": "2026-12-12T22:24:23.558Z",
       "rowSignatures": [
         "047ebac51ea2336b",
         "f1b104d07e5ca923",
-        "3b104895eb1ed96a",
+        "e258008c4e691726",
         "af268c2018bd99e8"
       ],
+      "rowShapes": [
+        "e02f6352bd8b5291",
+        "98e82a12d54bbea5",
+        "35d4c3e9e6deff1e",
+        "d5fc4993df652c36"
+      ],
+      "rowCores": [
+        "c532c33ee36c4d2d",
+        "df876238e0ec3bc5",
+        "59a5087b6f9f14c5",
+        "aaa5f505815d6fc5"
+      ],
+      "shapeKey": "9ded43be2fdbfb38",
       "review": {
         "key": "westpac-1ef9e7:SavESaver",
-        "reviewKey": "c34ea6e1efbc4f3e4280ee2271355dd271bf477c30f0449618e9c4915a3111ed",
+        "reviewKey": "d0e53b4244b2286d5e75683f89e7f6c4dd7a8c5f87b619a09a0ec5b9f5e76d40",
+        "defaultRole": null,
         "rows": [
           {
             "index": 0,
@@ -1777,7 +1791,7 @@
                 "maxAge": null,
                 "period": "ONCE",
                 "externalOnly": null,
-                "description": "New eSaver accounts"
+                "description": "First eSaver account"
               }
             ],
             "introMonths": 5,
@@ -1799,7 +1813,17 @@
                 "maxAge": null,
                 "period": "ONCE",
                 "externalOnly": null,
-                "description": "Account opened online"
+                "description": "Opened online"
+              },
+              {
+                "type": "SOLE_HOLDER_ONLY",
+                "amount": null,
+                "count": null,
+                "minAge": null,
+                "maxAge": null,
+                "period": "NONE",
+                "externalOnly": null,
+                "description": "Sole applicants only"
               }
             ],
             "introMonths": 5,
@@ -1824,25 +1848,12 @@
           "newCustomersOnly": null,
           "jointAllowed": null,
           "restrictedTo": null,
-          "notes": "Requires a Westpac everyday account."
+          "notes": "Requires a Westpac everyday account; intro only for your first eSaver."
         },
         "statedHeadline": null,
-        "confidence": "low",
-        "notes": "Treated the 4.05% intro as additive per the standard (1.25 + 4.05 + 0.45 = 5.75% for 5 months); the text doesn't say whether it is a total."
-      },
-      "rowShapes": [
-        "e02f6352bd8b5291",
-        "98e82a12d54bbea5",
-        "6d7d5505beee3415",
-        "d5fc4993df652c36"
-      ],
-      "shapeKey": "9ded43be2fdbfb38",
-      "rowCores": [
-        "c532c33ee36c4d2d",
-        "df876238e0ec3bc5",
-        "59a5087b6f9f14c5",
-        "aaa5f505815d6fc5"
-      ]
+        "confidence": "high",
+        "notes": "Westpac's rates page confirms the intro is additive: 1.25 + 4.05 + 0.45 = 5.75% for 5 months when opened online by a sole applicant (5.30% for joint or in-branch), then 1.25%."
+      }
     },
     "bank-of-queensland-limited-1f8da9:1c906e88-5c03-ee11-8f6e-00224814d330": {
       "reviewKey": "7de7bf7d7cc5ac8c27c98633d5a513a8ac1236e2c1cc05634b94790d8a29fd73",
@@ -1957,16 +1968,28 @@
       ]
     },
     "westpac-1ef9e7:SavLife": {
-      "reviewKey": "1ac8bd54042d644549e2f840c689d2e85aa80c1fc70bac4307c8a57df2c6f4b4",
-      "reviewedAt": "2026-11-21T22:55:33.516Z",
+      "reviewKey": "664fe6b81044b37af4de972ca6d5012ab88c4ba4a0f3db93d3f406e88adc15b2",
+      "reviewedAt": "2026-12-12T22:24:23.558Z",
       "rowSignatures": [
         "b2082e84020b1ff8",
         "f704a9703d13c5f9",
-        "23bd0e4a6a1e9317"
+        "e52416ff0a3058c2"
       ],
+      "rowShapes": [
+        "c85d3518822f9140",
+        "b328b22a9d93cd68",
+        "01b58250ebfec3e3"
+      ],
+      "rowCores": [
+        "c532c33ee36c4d2d",
+        "604259a721e67efa",
+        "fdce568d815ebe0c"
+      ],
+      "shapeKey": "33f7bf3baa105792",
       "review": {
         "key": "westpac-1ef9e7:SavLife",
-        "reviewKey": "1ac8bd54042d644549e2f840c689d2e85aa80c1fc70bac4307c8a57df2c6f4b4",
+        "reviewKey": "664fe6b81044b37af4de972ca6d5012ab88c4ba4a0f3db93d3f406e88adc15b2",
+        "defaultRole": null,
         "rows": [
           {
             "index": 0,
@@ -1994,7 +2017,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "At least one deposit"
               },
               {
                 "type": "DEPOSIT_BALANCE_INCREASED",
@@ -2004,7 +2027,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "Balance grows over the month"
               },
               {
                 "type": "OTHER",
@@ -2046,7 +2069,7 @@
                 "maxAge": 40,
                 "period": "NONE",
                 "externalOnly": null,
-                "description": ""
+                "description": "Aged 18-40"
               },
               {
                 "type": "SOLE_HOLDER_ONLY",
@@ -2056,7 +2079,7 @@
                 "maxAge": null,
                 "period": "NONE",
                 "externalOnly": null,
-                "description": ""
+                "description": "Not on joint accounts"
               },
               {
                 "type": "LINKED_ACCOUNT",
@@ -2084,19 +2107,8 @@
         },
         "statedHeadline": null,
         "confidence": "high",
-        "notes": "Bonuses stack to 6.20%, but the 0.70% Spend&Save bonus is age 18–40 and not available on joint accounts, so 5.50% applies for a joint account."
-      },
-      "rowShapes": [
-        "c85d3518822f9140",
-        "b328b22a9d93cd68",
-        "73adada6bdaf5ae6"
-      ],
-      "shapeKey": "33f7bf3baa105792",
-      "rowCores": [
-        "c532c33ee36c4d2d",
-        "604259a721e67efa",
-        "fdce568d815ebe0c"
-      ]
+        "notes": "Only wording changed (eligibility continues through the month you turn 41). Bonuses stack to 6.20%; the 0.70% Spend&Save bonus is 18-40 and sole-holder only, so 5.50% otherwise."
+      }
     },
     "bank-australia-b0ab59:49f8431a-85a3-4867-845f-dd620d13fd7b": {
       "reviewKey": "27b5755b91650a5c607ff2b102f68a2a768b535177ee8a2254d861fbc06628ac",
@@ -6268,17 +6280,31 @@
       ]
     },
     "qudos-bank-171c0a:3f147739-6090-4a17-9690-05284e62a820": {
-      "reviewKey": "9a47f7fd1582193ef90f25a463cd64e431351f4b10ed02bba3f3aeb07478cd95",
-      "reviewedAt": "2026-11-21T22:57:35.499Z",
+      "reviewKey": "3258d64e4bc915e11a40a33128b0a59f6364f48809cb96cd7dccb4af6bf26a39",
+      "reviewedAt": "2026-12-12T22:24:23.558Z",
       "rowSignatures": [
         "2874afa4329a2f6a",
-        "da7c03212cbaa41c",
-        "2a860d608fbdf785",
-        "413dc13bbbf675ed"
+        "e4c887fdba41a627",
+        "415cf653d7ccbc59",
+        "7adedde94453b553"
       ],
+      "rowShapes": [
+        "32a67fdc62043943",
+        "9fdbfdf586c731ce",
+        "30c1818dd14ae8aa",
+        "b158051fe1741870"
+      ],
+      "rowCores": [
+        "cbb5eec49428b9ff",
+        "2f27a4a00526fe2b",
+        "7f990f1c5f6159ee",
+        "c5f401f4d5311cca"
+      ],
+      "shapeKey": "705566210bc83ded",
       "review": {
         "key": "qudos-bank-171c0a:3f147739-6090-4a17-9690-05284e62a820",
-        "reviewKey": "9a47f7fd1582193ef90f25a463cd64e431351f4b10ed02bba3f3aeb07478cd95",
+        "reviewKey": "3258d64e4bc915e11a40a33128b0a59f6364f48809cb96cd7dccb4af6bf26a39",
+        "defaultRole": null,
         "rows": [
           {
             "index": 0,
@@ -6306,7 +6332,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "Deposit at least $100"
               },
               {
                 "type": "MAX_WITHDRAWALS",
@@ -6316,7 +6342,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "No withdrawals"
               }
             ],
             "introMonths": null,
@@ -6338,7 +6364,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "Deposit at least $100"
               },
               {
                 "type": "MAX_WITHDRAWALS",
@@ -6348,7 +6374,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "No withdrawals"
               }
             ],
             "introMonths": null,
@@ -6370,7 +6396,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "Deposit at least $100"
               },
               {
                 "type": "MAX_WITHDRAWALS",
@@ -6380,7 +6406,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "No withdrawals"
               }
             ],
             "introMonths": null,
@@ -6398,21 +6424,8 @@
         },
         "statedHeadline": null,
         "confidence": "high",
-        "notes": ""
-      },
-      "rowShapes": [
-        "32a67fdc62043943",
-        "0744fbb0ea5307cf",
-        "bdc52e90d5965019",
-        "a2fc9a6d02a8ccb4"
-      ],
-      "shapeKey": "705566210bc83ded",
-      "rowCores": [
-        "cbb5eec49428b9ff",
-        "541b20c77a91b8df",
-        "c4ac900a0920724a",
-        "df58f70ad1b5ebcd"
-      ]
+        "notes": "Only the condition list changed (no-withdrawals now also published as MAX_WITHDRAWALS). 0.10 + 5.50 = 5.60% on the first $100k with a $100 deposit and no withdrawals."
+      }
     },
     "suncorp-bank-58debb:GS": {
       "reviewKey": "b85a6925fac46b187911d790e3414c8dbe75a7c7b0f81b858bb8720211fdca01",
@@ -12530,26 +12543,60 @@
       ]
     },
     "bank-first-79ae5f:7001a0c9-b435-4dae-b386-f1cabd79229f": {
-      "reviewKey": "713d3729f12b4615f019f93ca9b41776f4dda997e23725dc1c90d864b674d8f5",
-      "reviewedAt": "2026-11-21T23:01:39.778Z",
+      "reviewKey": "128c82cf2413e2f07787bc4f8b20d0b07704c797805e96ff605634b1fe108861",
+      "reviewedAt": "2026-12-12T22:24:23.558Z",
       "rowSignatures": [
-        "30ad4c1d518afe5d",
+        "67ba993a8e0505fb",
+        "4cf7af1ec7415629",
         "e46c0000bc33968d",
-        "c617079e824f6b15",
-        "ba8ee4790b8ec276"
+        "b73571dfac0cc834"
       ],
+      "rowShapes": [
+        "864c14c1e61d3aa6",
+        "b54fec2f693d944a",
+        "484ff8ff8b7f285f",
+        "6061cade8663d3eb"
+      ],
+      "rowCores": [
+        "337897de82bc6b24",
+        "8af80ce776ab9fe4",
+        "0fea3a33f49ca4e3",
+        "e7a2526e95bc0c7a"
+      ],
+      "shapeKey": "2970914496f436b1",
       "review": {
         "key": "bank-first-79ae5f:7001a0c9-b435-4dae-b386-f1cabd79229f",
-        "reviewKey": "713d3729f12b4615f019f93ca9b41776f4dda997e23725dc1c90d864b674d8f5",
+        "reviewKey": "128c82cf2413e2f07787bc4f8b20d0b07704c797805e96ff605634b1fe108861",
         "defaultRole": null,
         "rows": [
           {
             "index": 0,
-            "role": "BASE",
+            "role": "BONUS",
             "combine": "ADD_TO_BASE",
             "alternativeSet": null,
             "option": null,
-            "conditions": [],
+            "conditions": [
+              {
+                "type": "MIN_DEPOSIT_AMOUNT",
+                "amount": 1,
+                "count": null,
+                "minAge": null,
+                "maxAge": null,
+                "period": "MONTH",
+                "externalOnly": null,
+                "description": "At least one deposit of $1 or more"
+              },
+              {
+                "type": "MAX_WITHDRAWALS",
+                "amount": null,
+                "count": 0,
+                "minAge": null,
+                "maxAge": null,
+                "period": "MONTH",
+                "externalOnly": null,
+                "description": "No withdrawals"
+              }
+            ],
             "introMonths": null,
             "termMonths": null,
             "excludeReason": null
@@ -12567,32 +12614,11 @@
           },
           {
             "index": 2,
-            "role": "BONUS",
+            "role": "BASE",
             "combine": "ADD_TO_BASE",
             "alternativeSet": null,
             "option": null,
-            "conditions": [
-              {
-                "type": "MIN_DEPOSIT_AMOUNT",
-                "amount": 1,
-                "count": null,
-                "minAge": null,
-                "maxAge": null,
-                "period": "MONTH",
-                "externalOnly": null,
-                "description": ""
-              },
-              {
-                "type": "MAX_WITHDRAWALS",
-                "amount": null,
-                "count": 0,
-                "minAge": null,
-                "maxAge": null,
-                "period": "MONTH",
-                "externalOnly": null,
-                "description": ""
-              }
-            ],
+            "conditions": [],
             "introMonths": null,
             "termMonths": null,
             "excludeReason": null
@@ -12612,7 +12638,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "At least one deposit of $1 or more"
               },
               {
                 "type": "MAX_WITHDRAWALS",
@@ -12622,7 +12648,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "No withdrawals"
               }
             ],
             "introMonths": null,
@@ -12640,21 +12666,8 @@
         },
         "statedHeadline": null,
         "confidence": "high",
-        "notes": ""
-      },
-      "rowShapes": [
-        "13935e15f7fb996f",
-        "484ff8ff8b7f285f",
-        "6061cade8663d3eb",
-        "864c14c1e61d3aa6"
-      ],
-      "shapeKey": "2970914496f436b1",
-      "rowCores": [
-        "80aad93358ac7aa4",
-        "0fea3a33f49ca4e3",
-        "e7a2526e95bc0c7a",
-        "337897de82bc6b24"
-      ]
+        "notes": "Only a placeholder condition was added to a base tier. 0.05 + 5.45 = 5.50% with one deposit and no withdrawals."
+      }
     },
     "first-option-bank-adb052:SAVINGSPLUSBONUS": {
       "reviewKey": "a0a491ee72eaf6fce737d28463c0b066e7e07fa6ac4c2fe1c953845c985b2804",
@@ -20078,6 +20091,217 @@
       "rowCores": [
         "891b5ccd394e0ab5"
       ]
+    },
+    "qudos-bank-171c0a:e161e7d5-cb52-4481-b4b8-9b31724bfd4c": {
+      "reviewKey": "6c09fb804010feab734782286ca2c5f73aad223fa0d20334953cc3c179344400",
+      "reviewedAt": "2026-12-12T22:24:23.558Z",
+      "rowSignatures": [
+        "3bbd0aac67f0c1a5",
+        "9080c1b5d3c2bb50",
+        "d1c1ce3272dce0b0",
+        "a89e36d3c39393e7",
+        "1f182a471ecd1763",
+        "5ef1675a85e3a936",
+        "202ebf3b77e76053",
+        "094e83bdcaa98a92",
+        "c9314fb259c3500c",
+        "093240e1fe7c950e",
+        "75d6f834fd0511de",
+        "2b6785e643dbcb1b",
+        "5deaf33ea43e99f5"
+      ],
+      "rowShapes": [
+        "6419b70bd436860e",
+        "5550b7f8e5ee6ab0",
+        "30f0aee66188e7a8",
+        "63ba415724725a4b",
+        "8f2154773ca0d32e",
+        "42736eeb0b326564",
+        "dd7e7d5d4fbebb7f",
+        "1658bda578229433",
+        "2c639092ef40a628",
+        "77c9b72e6ca70c8e",
+        "c16de85bac5907b5",
+        "5de6f5defa34c145",
+        "4ed9ab68759c9eb7"
+      ],
+      "rowCores": [
+        "829787b702d1bcb9",
+        "829787b702d1bcb9",
+        "829787b702d1bcb9",
+        "318cd5d963af32ca",
+        "318cd5d963af32ca",
+        "318cd5d963af32ca",
+        "388d8f5fc6651594",
+        "566ec5e49e9cebc8",
+        "5de2c08f42ef9851",
+        "5de2c08f42ef9851",
+        "5712e6430991541c",
+        "5712e6430991541c",
+        "4bc03b16486c1c57"
+      ],
+      "shapeKey": "39a6b8ed32d75a3d",
+      "review": {
+        "key": "qudos-bank-171c0a:e161e7d5-cb52-4481-b4b8-9b31724bfd4c",
+        "reviewKey": "6c09fb804010feab734782286ca2c5f73aad223fa0d20334953cc3c179344400",
+        "defaultRole": null,
+        "rows": [
+          {
+            "index": 0,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 1,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 2,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 3,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 4,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 5,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 6,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 7,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 8,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 9,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 10,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 11,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          },
+          {
+            "index": 12,
+            "role": "EXCLUDE",
+            "combine": "ADD_TO_BASE",
+            "alternativeSet": null,
+            "option": null,
+            "conditions": [],
+            "introMonths": null,
+            "termMonths": null,
+            "excludeReason": "Superannuation RSA: money is preserved until retirement, so it isn't a savings account"
+          }
+        ],
+        "eligibility": {
+          "minAge": null,
+          "maxAge": null,
+          "newCustomersOnly": null,
+          "jointAllowed": null,
+          "restrictedTo": "Superannuation (RSA)",
+          "notes": "Retirement Savings Account: contributions and rollovers are preserved until retirement."
+        },
+        "statedHeadline": null,
+        "confidence": "high",
+        "notes": "New in the data: a superannuation Retirement Savings Account, not a savings account, so every row is left out."
+      }
     }
   }
 }

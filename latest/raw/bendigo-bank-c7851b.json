@@ -303,7 +303,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -317,6 +316,7 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "STUDENT",
@@ -537,7 +537,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "lendingRates": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -554,6 +553,7 @@
         ],
         "eligibility": [],
         "fees": [],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -589,6 +589,12 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "features": [
+          {
+            "featureType": "DIGITAL_BANKING",
+            "additionalInfo": "*Existing customers only "
+          }
+        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -599,12 +605,6 @@
             "constraintType": "MIN_BALANCE",
             "additionalInfo": "*Minimum Balance to Maintain",
             "additionalValue": "1.00"
-          }
-        ],
-        "features": [
-          {
-            "featureType": "DIGITAL_BANKING",
-            "additionalInfo": "*Existing customers only "
           }
         ],
         "eligibility": [],
@@ -1253,15 +1253,15 @@
             "featureType": "NPP_PAYID"
           }
         ],
-        "eligibility": [
-          {
-            "eligibilityType": "BUSINESS"
-          }
-        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
             "additionalValue": "1.00"
+          }
+        ],
+        "eligibility": [
+          {
+            "eligibilityType": "BUSINESS"
           }
         ],
         "fees": [
@@ -1432,6 +1432,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1442,7 +1443,6 @@
             "applicationType": "PERIODIC"
           }
         ],
-        "lendingRates": [],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/business/business-transaction-accounts/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -1468,6 +1468,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS"
@@ -1483,7 +1484,6 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "PENSION_RECIPIENT",
@@ -1500,6 +1500,7 @@
             "additionalValue": "You need to be an Australian citizen or resident"
           }
         ],
+        "lendingRates": [],
         "fees": [
           {
             "name": "International ATM Withdrawal",
@@ -1623,7 +1624,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -4119,7 +4119,6 @@
           }
         ],
         "eligibility": [],
-        "lendingRates": [],
         "fees": [
           {
             "name": "Cash Withdrawal (in branch)",
@@ -4242,6 +4241,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -4290,8 +4290,8 @@
             "additionalInfo": "Available to children under 12 years. Account must be opened in the childs names with a parent or guardian acting as a non-titled member."
           }
         ],
-        "lendingRates": [],
         "fees": [],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",

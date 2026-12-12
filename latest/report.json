@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T08:21:59.726Z",
+  "generatedAt": "2026-12-12T22:29:00.274Z",
   "crawl": {
-    "crawledAt": "2026-12-12T08:21:58.062Z",
+    "crawledAt": "2026-12-12T22:28:58.908Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
     "endpoints": 306,
-    "endpointsOk": 254,
+    "endpointsOk": 253,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -30,6 +30,12 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "AMP - My AMP",
+        "status": 503,
+        "error": "http-503",
+        "detail": "urn:au-cds:error:cds-all:Service/Unavailable | Service Unavailable | AU.AMP.OB.BANKING.ERROR.MI.CONN.101504.Send timeout"
       },
       {
         "brands": "Aussie Home Loans",
@@ -315,38 +321,37 @@
     "listVersions": {
       "3": 2,
       "4": 2,
-      "5": 250
+      "5": 249
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1316,
-      "none": 1
+      "7": 1315
     },
     "cors": {
-      "browserReady": 238,
-      "preflightOk": 239,
+      "browserReady": 237,
+      "preflightOk": 238,
       "exposesXv": 104,
-      "checked": 254
+      "checked": 253
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 827,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 825,
       "TERM_DEPOSITS": 558
     },
-    "detailsOk": 1384,
+    "detailsOk": 1382,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 695,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 693,
       "TERM_DEPOSITS": 551
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1686,
+        "VARIABLE": 1681,
         "FIXED": 80,
         "BONUS": 244,
         "INTRODUCTORY": 40,
@@ -361,7 +366,7 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 9582,
+      "WHOLE_BALANCE": 9578,
       "PER_TIER": 977
     }
   },
@@ -998,65 +1003,14 @@
   "review": {
     "stats": {
       "candidates": 153,
-      "reviewed": 148,
+      "reviewed": 153,
       "rateOnly": 60,
-      "reworded": 2,
-      "stale": 4,
-      "queued": 5,
+      "reworded": 0,
+      "stale": 0,
+      "queued": 0,
       "belowThreshold": 0,
       "threshold": 0.03
     },
-    "top": [
-      {
-        "key": "westpac-1ef9e7:SavESaver",
-        "brand": "Westpac",
-        "name": "Westpac eSaver",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.063,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      },
-      {
-        "key": "westpac-1ef9e7:SavLife",
-        "brand": "Westpac",
-        "name": "Westpac Life",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.062,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      },
-      {
-        "key": "qudos-bank-171c0a:3f147739-6090-4a17-9690-05284e62a820",
-        "brand": "Qudos Bank",
-        "name": "Bonus Saver",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.056,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      },
-      {
-        "key": "bank-first-79ae5f:7001a0c9-b435-4dae-b386-f1cabd79229f",
-        "brand": "Bank First Production",
-        "name": "Bonus Saver Account",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.055,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      },
-      {
-        "key": "qudos-bank-171c0a:e161e7d5-cb52-4481-b4b8-9b31724bfd4c",
-        "brand": "Qudos Bank",
-        "name": "Retirement Savings Account",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.0495,
-        "reasons": [
-          "overlapping base rows"
-        ]
-      }
-    ]
+    "top": []
   }
 }

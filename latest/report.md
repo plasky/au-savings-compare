@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-12T08:21:58.062Z · report 2026-12-12T08:21:59.726Z
+Crawled 2026-12-12T22:28:58.908Z · report 2026-12-12T22:29:00.274Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-12T08:21:58.062Z · report 2026-12-12T08:21:59.726Z
 | Register brands (all industries) | 390 |
 | Brands in scope (banking + non-bank lending) | 306 |
 | Unique product endpoints crawled | 306 |
-| Endpoints answering | 254 / 306 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 827, TERM_DEPOSITS: 558 |
-| Product details fetched | 1384 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 695, TERM_DEPOSITS: 551 |
-| List endpoint versions (x-v) | 5: 250, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1316, 6: 38, 5: 16, 4: 13, none: 1 |
-| Browser-callable (CORS ok with x-v) | 238 / 254 |
+| Endpoints answering | 253 / 306 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 825, TERM_DEPOSITS: 558 |
+| Product details fetched | 1382 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 693, TERM_DEPOSITS: 551 |
+| List endpoint versions (x-v) | 5: 249, 3: 2, 4: 2 |
+| Detail endpoint versions (x-v) | 7: 1315, 6: 38, 5: 16, 4: 13 |
+| Browser-callable (CORS ok with x-v) | 237 / 253 |
 
 ### Endpoints that failed
 
@@ -25,6 +25,7 @@ Crawled 2026-12-12T08:21:58.062Z · report 2026-12-12T08:21:59.726Z
 | Afterpay | 404 | http-404 |  |
 | Allstate Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | AMO | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| AMP - My AMP | 503 | http-503 | urn:au-cds:error:cds-all:Service/Unavailable \| Service Unavailable \| AU.AMP.OB.BANKING.ERROR.MI.CONN.101504.Send timeout |
 | Aussie Home Loans | 404 | http-404 | 404 \| Not found \| Resource not found |
 | Australian Financial | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -78,10 +79,10 @@ Crawled 2026-12-12T08:21:58.062Z · report 2026-12-12T08:21:59.726Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1686, BONUS: 244, FIXED: 80, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1681, BONUS: 244, FIXED: 80, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
 | TERM_DEPOSITS | FIXED: 6027, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 14, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 9582, PER_TIER: 977
+Tier application methods: WHOLE_BALANCE: 9578, PER_TIER: 977
 
 ## Bonus conditions
 
@@ -95,15 +96,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 153 | 148 | 60 | 4 | 5 | 0 |
-
-| Brand | Product | Headline | Why |
-| --- | --- | --- | --- |
-| Westpac | Westpac eSaver | 6.30% | bonus/intro rows |
-| Westpac | Westpac Life | 6.20% | bonus/intro rows |
-| Qudos Bank | Bonus Saver | 5.60% | bonus/intro rows |
-| Bank First Production | Bonus Saver Account | 5.50% | bonus/intro rows |
-| Qudos Bank | Retirement Savings Account | 4.95% | overlapping base rows |
+| 153 | 153 | 60 | 0 | 0 | 0 |
 
 ## Data-quality flags
 

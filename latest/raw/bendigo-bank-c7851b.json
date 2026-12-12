@@ -303,6 +303,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -316,7 +317,6 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "STUDENT",
@@ -537,13 +537,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "features": [
-          {
-            "featureType": "OTHER",
-            "additionalInfo": "At call account denominated in a foreign currency provided you do so prior to the relevant \"cut off time\" for the applicable currency otherwise it will be the next business day.",
-            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
-          }
-        ],
+        "lendingRates": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -551,9 +545,15 @@
             "additionalValue": "10000.00"
           }
         ],
+        "features": [
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "At call account denominated in a foreign currency provided you do so prior to the relevant \"cut off time\" for the applicable currency otherwise it will be the next business day.",
+            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
+          }
+        ],
         "eligibility": [],
         "fees": [],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -589,12 +589,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "features": [
-          {
-            "featureType": "DIGITAL_BANKING",
-            "additionalInfo": "*Existing customers only "
-          }
-        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -605,6 +599,12 @@
             "constraintType": "MIN_BALANCE",
             "additionalInfo": "*Minimum Balance to Maintain",
             "additionalValue": "1.00"
+          }
+        ],
+        "features": [
+          {
+            "featureType": "DIGITAL_BANKING",
+            "additionalInfo": "*Existing customers only "
           }
         ],
         "eligibility": [],
@@ -1253,15 +1253,15 @@
             "featureType": "NPP_PAYID"
           }
         ],
+        "eligibility": [
+          {
+            "eligibilityType": "BUSINESS"
+          }
+        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
             "additionalValue": "1.00"
-          }
-        ],
-        "eligibility": [
-          {
-            "eligibilityType": "BUSINESS"
           }
         ],
         "fees": [
@@ -1432,7 +1432,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1443,6 +1442,7 @@
             "applicationType": "PERIODIC"
           }
         ],
+        "lendingRates": [],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/business/business-transaction-accounts/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -3579,6 +3579,7 @@
         "brandName": "Bendigo Bank",
         "isTailored": false,
         "bundles": [],
+        "cardArt": [],
         "features": [
           {
             "featureType": "OTHER",
@@ -3597,14 +3598,13 @@
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
           }
         ],
-        "cardArt": [],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "OTHER",
             "additionalInfo": "Grow your balance every month "
           }
         ],
+        "constraints": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [
@@ -4099,12 +4099,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1000.00"
-          }
-        ],
         "features": [
           {
             "featureType": "BILL_PAYMENT",
@@ -4118,7 +4112,14 @@
             "featureType": "DIGITAL_BANKING"
           }
         ],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1000.00"
+          }
+        ],
         "eligibility": [],
+        "lendingRates": [],
         "fees": [
           {
             "name": "Cash Withdrawal (in branch)",
@@ -4241,7 +4242,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -4290,8 +4290,8 @@
             "additionalInfo": "Available to children under 12 years. Account must be opened in the childs names with a parent or guardian acting as a non-titled member."
           }
         ],
-        "fees": [],
         "lendingRates": [],
+        "fees": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",

@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-11T08:10:59.827Z · report 2026-12-11T08:11:01.858Z
+Crawled 2026-12-12T08:21:58.062Z · report 2026-12-12T08:21:59.726Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-11T08:10:59.827Z · report 2026-12-11T08:11:01.858Z
 | Register brands (all industries) | 390 |
 | Brands in scope (banking + non-bank lending) | 306 |
 | Unique product endpoints crawled | 306 |
-| Endpoints answering | 258 / 306 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 873, TERM_DEPOSITS: 622 |
-| Product details fetched | 1494 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 741, TERM_DEPOSITS: 615 |
-| List endpoint versions (x-v) | 5: 254, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1424, 6: 38, 5: 16, 4: 13, none: 3 |
-| Browser-callable (CORS ok with x-v) | 241 / 258 |
+| Endpoints answering | 254 / 306 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 827, TERM_DEPOSITS: 558 |
+| Product details fetched | 1384 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 695, TERM_DEPOSITS: 551 |
+| List endpoint versions (x-v) | 5: 250, 3: 2, 4: 2 |
+| Detail endpoint versions (x-v) | 7: 1316, 6: 38, 5: 16, 4: 13, none: 1 |
+| Browser-callable (CORS ok with x-v) | 238 / 254 |
 
 ### Endpoints that failed
 
@@ -29,8 +29,10 @@ Crawled 2026-12-11T08:10:59.827Z · report 2026-12-11T08:11:01.858Z
 | Australian Financial | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Sharia | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Bank of China | 502 | http-502 |  |
 | Better Mortgage Management | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Central Murray Bank | 404 | http-404 |  |
+| Central West CUL | 502 | http-502 |  |
 | Collective Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | CSC Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Direct Credit Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -49,10 +51,12 @@ Crawled 2026-12-11T08:10:59.827Z · report 2026-12-11T08:11:01.858Z
 | Mortgage Direct | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Mortgage Street | 200 | invalid-json |  |
 | Mortgageway | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| ORANGE CREDIT UNION LTD | 404 | http-404 |  |
 | Origin Mortgage Management Services | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Oxygen | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Premium Capital Finance | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Prime Mortgage Group | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| QBANK | 502 | http-502 |  |
 | Rate Money | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Reduce Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | RHG Mortgages | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -74,16 +78,16 @@ Crawled 2026-12-11T08:10:59.827Z · report 2026-12-11T08:11:01.858Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1756, BONUS: 248, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 6183, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1686, BONUS: 244, FIXED: 80, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TERM_DEPOSITS | FIXED: 6027, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 14, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 9849, PER_TIER: 1001
+Tier application methods: WHOLE_BALANCE: 9582, PER_TIER: 977
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 267 | 171 (64%) | 0 (0%) | 60 (22%) | 36 (13%) |
+| 261 | 171 (66%) | 0 (0%) | 57 (22%) | 33 (13%) |
 
 Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT_BALANCE_INCREASED: 54, OTHER: 18, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
@@ -91,7 +95,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 164 | 159 | 61 | 4 | 5 | 0 |
+| 153 | 148 | 60 | 4 | 5 | 0 |
 
 | Brand | Product | Headline | Why |
 | --- | --- | --- | --- |
@@ -109,16 +113,16 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 | NO_DEPOSIT_RATES | 138 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
-| TD_RATE_WITHOUT_TERM | 3 | Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers) |
+| TD_RATE_WITHOUT_TERM | 2 | Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers) |
 | TIER_MAX_ZERO | 58 | Tier maximumValue of 0 (often meant as "no maximum") |
 | TIER_NUMERIC_VALUES | 140 | Tier min/max sent as numbers instead of strings |
 | TIER_LEGACY_CONDITIONS | 3 | Tier applicabilityConditions as a single object (pre-v6 shape) |
-| BONUS_FREE_TEXT_ONLY | 60 | Bonus rate whose conditions exist only as free text |
+| BONUS_FREE_TEXT_ONLY | 57 | Bonus rate whose conditions exist only as free text |
 | HEADLINE_IMPLAUSIBLE | 9 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
-| OVERLAPPING_BASE_ROWS | 22 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
+| OVERLAPPING_BASE_ROWS | 16 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 15 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
-| NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 368 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_AUD_PRODUCT | 17 | Foreign-currency product (to exclude) |
+| NON_PERSONAL_PRODUCT | 363 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
@@ -161,7 +165,6 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 <details><summary>TD_RATE_WITHOUT_TERM — examples</summary>
 
-- Bank of China — Term Deposit XXX: FIXED 0.00% term deposit master account
 - Corporate and Institutional Banking — Term Deposit Account: FIXED 3.79% Rate is subject to change dependent on tenor and external interest rate environ…
 - Traditional Credit Union — Term Deposit: FIXED 0.00% Early withdrawal of a Term Deposit may incur an interest rate penalty. Daily ma…
 
@@ -204,7 +207,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 - A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…
 - A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…
 - A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…
-- Bank of China — Term Deposit AUD 1M: Term Deposit AUD 1M,Rollover Bonus Rate, when your 1 month term deposit auto rollover to the new term.
+- Bank of Queensland — Simple Saver Account: For newly opened accounts, 0.55% will be applied to the account for the first 4 months.
 
 </details>
 
@@ -222,11 +225,11 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 <details><summary>OVERLAPPING_BASE_ROWS — examples</summary>
 
 - ANZ — Farm Management Deposit Fixed Term: 5 base rates at $10k
-- Bank of China — PassbookSaving AUD Statement : 2 base rates at $10k
-- Bank of China — PassbookSaving AUD: 2 base rates at $10k
-- Bank of China — Overseas Student Statement : 2 base rates at $10k
-- Bank of China — Overseas Student: 2 base rates at $10k
-- Bank of China — Online Saver Statement: 2 base rates at $10k
+- Bank of Melbourne — Retirement Access Account: 2 base rates at $10k
+- BankSA — Retirement Access Account: 2 base rates at $10k
+- CommBank — CommSec Notice Investor: 7 base rates at $10k
+- CommBank — Capital Growth Account: 4 base rates at $10k
+- CommBank — Commonwealth Direct Investment Account: 2 base rates at $10k
 
 </details>
 
@@ -297,7 +300,7 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 
 ## Top 12-month term deposits (personal AUD products)
 
-135 of 426 personal AUD term-deposit products have an identifiable 12-month rate.
+128 of 380 personal AUD term-deposit products have an identifiable 12-month rate.
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |
@@ -307,7 +310,6 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | Suncorp Bank | Term Deposit | 5.75% | at maturity; $5,000 to $99,999: $5,000–$99,999 (WHOLE_BALANCE) |
 | AMP Bank GO | AMP Bank GO 12 Month Term Deposit | 5.70% | at maturity |
 | SCCU | TERM DEPOSIT | 5.70% | at maturity; TERM DEPOSIT_Tier: $5,000–$20,000,000 (WHOLE_BALANCE); TERM DEPOSIT_Tier: 12… |
-| QBANK | Term Deposit 12 Month | 5.65% | at maturity; Term Deposit 12 Month_Tier_3: $250,000–$9,999,999 (WHOLE_BALANCE); Term Depo… |
 | AMB Bank Product  | Teen Plus | 5.60% | at maturity; Tier 1: $500–∞ (WHOLE_BALANCE) |
 | AMB Bank Product  | Investment Plus | 5.60% | at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE) |
 | Community First Credit Union | 12 Month Term Deposit Special | 5.60% | P12M; 12 Month Term Deposit Special_Tier: $10,000–$2,000,000 (WHOLE_BALANCE); 12 Month Te… |
@@ -316,3 +318,4 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | RSL Money Prod | RSL Sub-Branch Investment Plus | 5.60% | at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE) |
 | RSL Money Prod | RSL Sub-Branch Income Plus | 5.60% | P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE) |
 | RSL Money Prod | RSL Member Investment Plus | 5.60% | at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE) |
+| RSL Money Prod | RSL Member Income Plus | 5.60% | P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE) |

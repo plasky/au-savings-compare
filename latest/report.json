@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T22:29:00.274Z",
+  "generatedAt": "2026-12-13T06:35:51.206Z",
   "crawl": {
-    "crawledAt": "2026-12-12T22:28:58.908Z",
+    "crawledAt": "2026-12-13T06:35:49.635Z",
     "registerOk": true,
     "brandsTotal": 390,
     "brandsInScope": 306,
     "endpoints": 306,
-    "endpointsOk": 253,
+    "endpointsOk": 254,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -30,12 +30,6 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
-      },
-      {
-        "brands": "AMP - My AMP",
-        "status": 503,
-        "error": "http-503",
-        "detail": "urn:au-cds:error:cds-all:Service/Unavailable | Service Unavailable | AU.AMP.OB.BANKING.ERROR.MI.CONN.101504.Send timeout"
       },
       {
         "brands": "Aussie Home Loans",
@@ -321,37 +315,39 @@
     "listVersions": {
       "3": 2,
       "4": 2,
-      "5": 249
+      "5": 250
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1315
+      "7": 1314,
+      "none": 2,
+      "": 1
     },
     "cors": {
-      "browserReady": 237,
-      "preflightOk": 238,
+      "browserReady": 236,
+      "preflightOk": 237,
       "exposesXv": 104,
-      "checked": 253
+      "checked": 254
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 825,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 827,
       "TERM_DEPOSITS": 558
     },
-    "detailsOk": 1382,
+    "detailsOk": 1384,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 693,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 695,
       "TERM_DEPOSITS": 551
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1681,
+        "VARIABLE": 1686,
         "FIXED": 80,
         "BONUS": 244,
         "INTRODUCTORY": 40,
@@ -366,7 +362,7 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 9578,
+      "WHOLE_BALANCE": 9582,
       "PER_TIER": 977
     }
   },

@@ -537,18 +537,18 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalInfo": "A Foreign Currency Account can only be maintained if an existing Australian dollar  account is held in the same name / title.",
-            "additionalValue": "10000.00"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
             "additionalInfo": "At call account denominated in a foreign currency provided you do so prior to the relevant \"cut off time\" for the applicable currency otherwise it will be the next business day.",
             "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalInfo": "A Foreign Currency Account can only be maintained if an existing Australian dollar  account is held in the same name / title.",
+            "additionalValue": "10000.00"
           }
         ],
         "eligibility": [],
@@ -588,25 +588,13 @@
         "applicationUri": "https://www.bendigobank.com.au/personal/term-deposits/term-deposit-enquiry/",
         "isTailored": false,
         "bundles": [],
-        "cardArt": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
             "additionalInfo": "*Existing customers only "
           }
         ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalInfo": "*Minimum to Open",
-            "additionalValue": "2000.00"
-          },
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalInfo": "*Minimum Balance to Maintain",
-            "additionalValue": "1.00"
-          }
-        ],
+        "cardArt": [],
         "eligibility": [],
         "fees": [
           {
@@ -629,6 +617,18 @@
           }
         ],
         "lendingRates": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalInfo": "*Minimum to Open",
+            "additionalValue": "2000.00"
+          },
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalInfo": "*Minimum Balance to Maintain",
+            "additionalValue": "1.00"
+          }
+        ],
         "depositRates": [
           {
             "depositRateType": "FIXED",
@@ -986,6 +986,7 @@
             "additionalInfo": "Subject to farm management deposit scheme eligibility guidelines."
           }
         ],
+        "lendingRates": [],
         "fees": [
           {
             "name": "Bank Cheque Fee",
@@ -998,7 +999,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1072,6 +1072,13 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "lendingRates": [],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1.00"
+          }
+        ],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS",
@@ -1102,12 +1109,6 @@
           },
           {
             "featureType": "NPP_PAYID"
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -1176,7 +1177,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1468,7 +1468,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS"
@@ -1484,6 +1483,7 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "PENSION_RECIPIENT",
@@ -1500,7 +1500,6 @@
             "additionalValue": "You need to be an Australian citizen or resident"
           }
         ],
-        "lendingRates": [],
         "fees": [
           {
             "name": "International ATM Withdrawal",
@@ -1624,6 +1623,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -2049,6 +2049,7 @@
         ],
         "constraints": [],
         "eligibility": [],
+        "lendingRates": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -2185,7 +2186,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -3486,6 +3486,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
         "features": [
           {
             "featureType": "NPP_ENABLED"
@@ -3504,7 +3505,6 @@
             "additionalValue": "2"
           }
         ],
-        "constraints": [],
         "eligibility": [],
         "fees": [
           {
@@ -3598,13 +3598,13 @@
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "OTHER",
             "additionalInfo": "Grow your balance every month "
           }
         ],
-        "constraints": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [
@@ -4282,7 +4282,6 @@
             "featureType": "NPP_ENABLED"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "MAX_AGE",
@@ -4290,6 +4289,7 @@
             "additionalInfo": "Available to children under 12 years. Account must be opened in the childs names with a parent or guardian acting as a non-titled member."
           }
         ],
+        "constraints": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [

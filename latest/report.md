@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-12T22:28:58.908Z · report 2026-12-12T22:29:00.274Z
+Crawled 2026-12-13T06:35:49.635Z · report 2026-12-13T06:35:51.206Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-12T22:28:58.908Z · report 2026-12-12T22:29:00.274Z
 | Register brands (all industries) | 390 |
 | Brands in scope (banking + non-bank lending) | 306 |
 | Unique product endpoints crawled | 306 |
-| Endpoints answering | 253 / 306 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 825, TERM_DEPOSITS: 558 |
-| Product details fetched | 1382 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 693, TERM_DEPOSITS: 551 |
-| List endpoint versions (x-v) | 5: 249, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1315, 6: 38, 5: 16, 4: 13 |
-| Browser-callable (CORS ok with x-v) | 237 / 253 |
+| Endpoints answering | 254 / 306 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 827, TERM_DEPOSITS: 558 |
+| Product details fetched | 1384 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 695, TERM_DEPOSITS: 551 |
+| List endpoint versions (x-v) | 5: 250, 3: 2, 4: 2 |
+| Detail endpoint versions (x-v) | 7: 1314, 6: 38, 5: 16, 4: 13, none: 2, : 1 |
+| Browser-callable (CORS ok with x-v) | 236 / 254 |
 
 ### Endpoints that failed
 
@@ -25,7 +25,6 @@ Crawled 2026-12-12T22:28:58.908Z · report 2026-12-12T22:29:00.274Z
 | Afterpay | 404 | http-404 |  |
 | Allstate Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | AMO | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
-| AMP - My AMP | 503 | http-503 | urn:au-cds:error:cds-all:Service/Unavailable \| Service Unavailable \| AU.AMP.OB.BANKING.ERROR.MI.CONN.101504.Send timeout |
 | Aussie Home Loans | 404 | http-404 | 404 \| Not found \| Resource not found |
 | Australian Financial | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -79,10 +78,10 @@ Crawled 2026-12-12T22:28:58.908Z · report 2026-12-12T22:29:00.274Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1681, BONUS: 244, FIXED: 80, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1686, BONUS: 244, FIXED: 80, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
 | TERM_DEPOSITS | FIXED: 6027, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 14, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 9578, PER_TIER: 977
+Tier application methods: WHOLE_BALANCE: 9582, PER_TIER: 977
 
 ## Bonus conditions
 

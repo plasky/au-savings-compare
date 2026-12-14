@@ -20,9 +20,9 @@
     "pagesFetched": 1,
     "productCount": 50,
     "categoryCounts": {
+      "RESIDENTIAL_MORTGAGES": 9,
       "CRED_AND_CHRG_CARDS": 6,
       "TRANS_AND_SAVINGS_ACCOUNTS": 13,
-      "RESIDENTIAL_MORTGAGES": 9,
       "PERS_LOANS": 6,
       "TERM_DEPOSITS": 5,
       "BUSINESS_LOANS": 5,
@@ -588,13 +588,25 @@
         "applicationUri": "https://www.bendigobank.com.au/personal/term-deposits/term-deposit-enquiry/",
         "isTailored": false,
         "bundles": [],
+        "cardArt": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
             "additionalInfo": "*Existing customers only "
           }
         ],
-        "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalInfo": "*Minimum to Open",
+            "additionalValue": "2000.00"
+          },
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalInfo": "*Minimum Balance to Maintain",
+            "additionalValue": "1.00"
+          }
+        ],
         "eligibility": [],
         "fees": [
           {
@@ -617,18 +629,6 @@
           }
         ],
         "lendingRates": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalInfo": "*Minimum to Open",
-            "additionalValue": "2000.00"
-          },
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalInfo": "*Minimum Balance to Maintain",
-            "additionalValue": "1.00"
-          }
-        ],
         "depositRates": [
           {
             "depositRateType": "FIXED",
@@ -986,7 +986,6 @@
             "additionalInfo": "Subject to farm management deposit scheme eligibility guidelines."
           }
         ],
-        "lendingRates": [],
         "fees": [
           {
             "name": "Bank Cheque Fee",
@@ -999,6 +998,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1072,13 +1072,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "lendingRates": [],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS",
@@ -1109,6 +1102,12 @@
           },
           {
             "featureType": "NPP_PAYID"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -1177,6 +1176,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1264,6 +1264,7 @@
             "eligibilityType": "BUSINESS"
           }
         ],
+        "lendingRates": [],
         "fees": [
           {
             "name": "Business Debit Mastercard Fee",
@@ -1432,7 +1433,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1623,7 +1623,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1633,6 +1632,7 @@
             "applicationType": "PERIODIC"
           }
         ],
+        "lendingRates": [],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/personal/transaction-accounts/concession-account/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -2049,7 +2049,6 @@
         ],
         "constraints": [],
         "eligibility": [],
-        "lendingRates": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -2186,6 +2185,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -3486,7 +3486,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [],
         "features": [
           {
             "featureType": "NPP_ENABLED"
@@ -3505,6 +3504,7 @@
             "additionalValue": "2"
           }
         ],
+        "constraints": [],
         "eligibility": [],
         "fees": [
           {
@@ -3580,6 +3580,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
         "features": [
           {
             "featureType": "OTHER",
@@ -3598,7 +3599,6 @@
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "OTHER",
@@ -4282,6 +4282,7 @@
             "featureType": "NPP_ENABLED"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "MAX_AGE",
@@ -4289,7 +4290,6 @@
             "additionalInfo": "Available to children under 12 years. Account must be opened in the childs names with a parent or guardian acting as a non-titled member."
           }
         ],
-        "constraints": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [

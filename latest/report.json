@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T06:35:51.206Z",
+  "generatedAt": "2026-12-14T06:38:34.636Z",
   "crawl": {
-    "crawledAt": "2026-12-13T06:35:49.635Z",
+    "crawledAt": "2026-12-14T06:38:32.491Z",
     "registerOk": true,
-    "brandsTotal": 390,
-    "brandsInScope": 306,
-    "endpoints": 306,
+    "brandsTotal": 389,
+    "brandsInScope": 305,
+    "endpoints": 305,
     "endpointsOk": 254,
     "endpointsFailed": [
       {
@@ -54,11 +54,6 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
-      },
-      {
-        "brands": "Bank of China",
-        "status": 502,
-        "error": "http-502"
       },
       {
         "brands": "Better Mortgage Management",
@@ -321,41 +316,41 @@
       "4": 13,
       "5": 16,
       "6": 38,
-      "7": 1314,
-      "none": 2,
-      "": 1
+      "7": 1371,
+      "none": 1,
+      "": 2
     },
     "cors": {
-      "browserReady": 236,
-      "preflightOk": 237,
-      "exposesXv": 104,
+      "browserReady": 237,
+      "preflightOk": 239,
+      "exposesXv": 103,
       "checked": 254
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 827,
-      "TERM_DEPOSITS": 558
+      "TRANS_AND_SAVINGS_ACCOUNTS": 843,
+      "TERM_DEPOSITS": 599
     },
-    "detailsOk": 1384,
+    "detailsOk": 1441,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 695,
-      "TERM_DEPOSITS": 551
+      "TRANS_AND_SAVINGS_ACCOUNTS": 711,
+      "TERM_DEPOSITS": 592
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
         "VARIABLE": 1686,
-        "FIXED": 80,
-        "BONUS": 244,
+        "FIXED": 102,
+        "BONUS": 245,
         "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6027,
-        "BONUS": 14,
+        "FIXED": 6068,
+        "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
         "VARIABLE": 60
@@ -367,9 +362,9 @@
     }
   },
   "bonus": {
-    "rows": 261,
+    "rows": 264,
     "withStructured": 171,
-    "freeTextOnly": 57,
+    "freeTextOnly": 60,
     "structuredOnly": 0,
     "neither": 33,
     "conditionTypes": {
@@ -467,8 +462,9 @@
     {
       "code": "TD_RATE_WITHOUT_TERM",
       "description": "Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers)",
-      "count": 2,
+      "count": 3,
       "examples": [
+        "Bank of China — Term Deposit XXX: FIXED 0.00% term deposit master account",
         "Corporate and Institutional Banking — Term Deposit Account: FIXED 3.79% Rate is subject to change dependent on tenor and external interest rate environ…",
         "Traditional Credit Union — Term Deposit: FIXED 0.00% Early withdrawal of a Term Deposit may incur an interest rate penalty. Daily ma…"
       ]
@@ -512,14 +508,14 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 57,
+      "count": 60,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
         "A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
         "A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
-        "Bank of Queensland — Simple Saver Account: For newly opened accounts, 0.55% will be applied to the account for the first 4 months."
+        "Bank of China — Term Deposit AUD 1M: Term Deposit AUD 1M,Rollover Bonus Rate, when your 1 month term deposit auto rollover to the new term."
       ]
     },
     {
@@ -538,14 +534,14 @@
     {
       "code": "OVERLAPPING_BASE_ROWS",
       "description": "Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating",
-      "count": 16,
+      "count": 22,
       "examples": [
         "ANZ — Farm Management Deposit Fixed Term: 5 base rates at $10k",
-        "Bank of Melbourne — Retirement Access Account: 2 base rates at $10k",
-        "BankSA — Retirement Access Account: 2 base rates at $10k",
-        "CommBank — CommSec Notice Investor: 7 base rates at $10k",
-        "CommBank — Capital Growth Account: 4 base rates at $10k",
-        "CommBank — Commonwealth Direct Investment Account: 2 base rates at $10k"
+        "Bank of China — PassbookSaving AUD Statement : 2 base rates at $10k",
+        "Bank of China — PassbookSaving AUD: 2 base rates at $10k",
+        "Bank of China — Overseas Student Statement : 2 base rates at $10k",
+        "Bank of China — Overseas Student: 2 base rates at $10k",
+        "Bank of China — Online Saver Statement: 2 base rates at $10k"
       ]
     },
     {
@@ -564,7 +560,7 @@
     {
       "code": "NON_AUD_PRODUCT",
       "description": "Foreign-currency product (to exclude)",
-      "count": 17,
+      "count": 41,
       "examples": [
         "Arab Bank Australia Ltd Prod — Swiss Francs/CHF Term Deposit (Monthly)",
         "Arab Bank Australia Ltd Prod — EURO Term Deposit (Monthly)",
@@ -993,13 +989,13 @@
     }
   ],
   "td12Coverage": {
-    "products": 380,
-    "with12m": 128
+    "products": 403,
+    "with12m": 130
   },
   "review": {
     "stats": {
-      "candidates": 153,
-      "reviewed": 153,
+      "candidates": 162,
+      "reviewed": 162,
       "rateOnly": 60,
       "reworded": 0,
       "stale": 0,

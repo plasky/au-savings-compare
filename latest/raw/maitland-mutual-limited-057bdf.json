@@ -20,12 +20,12 @@
     "pagesFetched": 1,
     "productCount": 25,
     "categoryCounts": {
-      "RESIDENTIAL_MORTGAGES": 4,
       "TERM_DEPOSITS": 2,
-      "TRANS_AND_SAVINGS_ACCOUNTS": 10,
-      "REGULATED_TRUST_ACCOUNTS": 4,
-      "BUSINESS_LOANS": 2,
       "PERS_LOANS": 2,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 10,
+      "BUSINESS_LOANS": 2,
+      "RESIDENTIAL_MORTGAGES": 4,
+      "REGULATED_TRUST_ACCOUNTS": 4,
       "CRED_AND_CHRG_CARDS": 1
     }
   },
@@ -1670,11 +1670,14 @@
           },
           {
             "name": "AGENTS_COSTS_OVERDRAFT",
-            "feeType": "CASH_ADVANCE",
+            "feeType": "OTHER",
             "feeMethodUType": "variable",
-            "variable": {},
+            "variable": {
+              "feeMinimum": "0.00",
+              "feeMaximum": "0.00"
+            },
             "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Not ascertainable. Payable to us or our solicitor or their agent when they attend to the registration of a discharge of mortgage at your request or when an agent is required to attend a settlement, produce or lodge documents at the Lands and Property Services division of New South Wales Department of Lands or its equivalent in other jurisdictions.",
+            "additionalInfo": "May apply if overdraft facility approved. Fee amount unknown, charged at cost. Payable to us or our solicitor or our or their agent to cover costs incurred in connection with a loan or security transaction. Charges may vary depending on the type of transaction.",
             "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           },
           {
@@ -1685,7 +1688,7 @@
               "amount": "200.00"
             },
             "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Per consent. Payable to us when you ask us to consent to leasing, subdividing or any other dealing in relation to the security property.",
+            "additionalInfo": "May apply if overdraft facility approved. Per consent. Payable to us when you ask us to consent to leasing, subdividing or any other dealings in relation to the security property.",
             "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           },
           {
@@ -1696,7 +1699,7 @@
               "amount": "50.00"
             },
             "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Payable to us when you are in default because you have not (or a security provider has not) performed an obligation on time (including any obligation to pay money).",
+            "additionalInfo": "May apply if overdraft facility approved. Payable to us when you are in default. Charged monthly from when the default occurs until it is remedied.",
             "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           },
           {
@@ -1711,39 +1714,6 @@
             "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           },
           {
-            "name": "DUPLICATE_FEE_OVERDRAFTS",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Per copied document. Payable to us when we provide a copy of a document at your request.",
-            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
-          },
-          {
-            "name": "DUPLICATE_STATEMENT_FEE_OVERDRAFTS",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "7.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Payable to us when we provide a copy of a statement at your request.",
-            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
-          },
-          {
-            "name": "INFORMATION_FEE_OVERDRAFTS",
-            "feeType": "CASH_ADVANCE",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. $1.00 per minute ($20.00 minimum fee). The fee will be calculated on the actual time spent retrieving and providing the information requested. Payable to us to provide information and that information is provided in writing.",
-            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
-          },
-          {
             "name": "PRODUCTION_FEE_OVERDRAFTS",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
@@ -1751,38 +1721,31 @@
               "amount": "200.00"
             },
             "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Per document per production, plus any agents fees. Payable to us if we produce a document to the Land and Property Information division of the NSW Department of Lands or its equivalent in other jurisdictions.",
+            "additionalInfo": "May apply if overdraft facility approved. Per document per production, plus any agents fees. Payable to us if, at your or a security provider's request, we produce a document to the Land and Property Information division of the NSW Department of Lands or its equivalent in other jurisdictions.",
             "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           },
           {
             "name": "RENEGOTIATION_FEE_OVERDRAFTS",
-            "feeType": "CASH_ADVANCE",
-            "feeMethodUType": "variable",
-            "variable": {},
-            "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Amount available on application. Payable to us whenever we agree to renegotiate or vary conditions on your loan other than altering interest rate options.",
-            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
-          },
-          {
-            "name": "SECURITY_SUBSTITUTION_FEE_OVERDRAFTS",
             "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "300.00"
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "150.00",
+              "feeMaximum": "500.00"
             },
             "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Per new security. Payable to us to substitute a new security for an existing one.",
+            "additionalInfo": "May apply if overdraft facility approved. Amount available on application (min. fee $150 per basic renegotiation, min. fee $500 per complex renegotiation). Payable to us whenever we agree to renegotiate or vary conditions on your loan.",
             "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           },
           {
             "name": "LOAN/OVERDRAFT_SERVICE_FEE_COMM",
-            "feeType": "CASH_ADVANCE",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "50.00"
+            "feeType": "OTHER",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "50.00",
+              "feeMaximum": "0.00"
             },
             "currency": "AUD",
-            "additionalInfo": "Minimum fee $50.00 per quarter. Amount available on application. Fee is debited on your account quarterly in arrears on the last day of March, June, September and December.",
+            "additionalInfo": "Minimum fee $50.00 per quarter. Amount available on application. Payable to us for managing your Loan/Overdraft. Fee is debited to your account quarterly in arrears on the last day of March, June, September and December.",
             "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           },
           {
@@ -1793,16 +1756,19 @@
               "amount": "150.00"
             },
             "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Per settlement. Payable to us each time we or our solicitors attend settlement in connection with a security.",
+            "additionalInfo": "May apply if overdraft facility approved. Per settlement. Payable to us each time we or our solicitors attend to a settlement in connection with a security (such as when a property is acquired or a security discharged).",
             "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           },
           {
             "name": "VALUATION_FEE_OVERDRAFTS",
-            "feeType": "CASH_ADVANCE",
+            "feeType": "OTHER",
             "feeMethodUType": "variable",
-            "variable": {},
+            "variable": {
+              "feeMinimum": "0.00",
+              "feeMaximum": "0.00"
+            },
             "currency": "AUD",
-            "additionalInfo": "May apply if overdraft facility approved. Valuation fees are available upon enquiry. Valuation Fees are payable in relation to each property to which a loan is secured, and may vary according to the location of the secured property.",
+            "additionalInfo": "May apply if overdraft facility approved. Valuation fees are available upon enquiry. Payable to us to cover the cost whenever we obtain a valuation of a secured property.",
             "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           },
           {
@@ -1826,6 +1792,78 @@
             "currency": "AUD",
             "additionalInfo": "This fee is charged to each of your Deposit Accounts closed due to dormancy. The lesser of $20.00 or the account balance.",
             "additionalInfoUri": "https://www.themutual.com.au/help-support/important-documents/"
+          },
+          {
+            "name": "SEARCH_FEES",
+            "feeType": "OTHER",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "0.00",
+              "feeMaximum": "0.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Fee amount unknown, charged at cost. Payable to us or our solicitor or our or their agent to cover the costs when we obtain a title search of a security property, a business search or any other relevant search.",
+            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
+          },
+          {
+            "name": "LEGAL_FEES_-_BUSINESS_&_COMMERCIAL_LOANS",
+            "feeType": "EVENT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "0.00",
+              "feeMaximum": "0.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Fee amount unknown, charged at cost. Payable to us or our solicitor or our or their agent to cover legal costs associated with preparing security documents, loan and facility agreements, and reviewing documents. Payable before you request the first drawdown.",
+            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
+          },
+          {
+            "name": "MORTGAGE_REGISTRATION_FEE",
+            "feeType": "EVENT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "0.00",
+              "feeMaximum": "0.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Fee amount unknown, charged at cost. Payable to us, our solicitor, or an agent when the mortgage or other security interest is lodged with the relevant State or Territory authority. The fee is set by that authority.",
+            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
+          },
+          {
+            "name": "TRANSFER_REGISTRATION_FEE",
+            "feeType": "EVENT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "0.00",
+              "feeMaximum": "0.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Fee amount unknown, charged at cost. Payable to us, our solicitor or an agent when a transfer document is lodged with the relevant State or Territory authority to update ownership or name on the title. The fee is set by that authority.",
+            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
+          },
+          {
+            "name": "DISCHARGE_REGISTRATION_FEE",
+            "feeType": "EVENT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "0.00",
+              "feeMaximum": "0.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Fee amount unknown, charged at cost. Payable to us, our solicitor or an agent when the existing mortgage or other security interest is discharged with the relevant State or Territory authority. The fee is set by that authority.",
+            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
+          },
+          {
+            "name": "APPLICATION_FEE_-_BUSINESS_&_COMMERCIAL_LOANS/OVERDRAFTS",
+            "feeType": "UPFRONT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "250.00",
+              "feeMaximum": "0.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Minimum fee $250.00 - available at the time of the application.",
+            "additionalInfoUri": "https://www.themutual.com.au/help-support/tools-services/lending-fees-and-charges/"
           }
         ],
         "lendingRates": [
@@ -1862,7 +1900,7 @@
         ],
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "Everyday_Business",
-        "lastUpdated": "2026-12-07T14:02:11.000+11:00",
+        "lastUpdated": "2026-12-15T15:25:21.000+11:00",
         "name": "Everyday Business Account",
         "description": "A business transaction account.",
         "brand": "TheMutualBank",
@@ -4790,7 +4828,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.051",
+            "rate": "0.044",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
@@ -4814,7 +4852,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.051",
+            "rate": "0.044",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P3M",
@@ -4838,7 +4876,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.0515",
+            "rate": "0.0445",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P6M",
@@ -4862,7 +4900,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.052",
+            "rate": "0.045",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P12M",
@@ -4886,7 +4924,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.051",
+            "rate": "0.044",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
@@ -4910,7 +4948,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.051",
+            "rate": "0.044",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P3M",
@@ -4934,7 +4972,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.0515",
+            "rate": "0.0445",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P6M",
@@ -4958,7 +4996,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.052",
+            "rate": "0.045",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P12M",
@@ -5175,7 +5213,7 @@
         ],
         "productCategory": "TERM_DEPOSITS",
         "productId": "Term_Deposit",
-        "lastUpdated": "2026-12-07T21:08:27.000+11:00",
+        "lastUpdated": "2026-12-15T21:36:20.000+11:00",
         "name": "Term Deposit",
         "description": "A Term Deposit which offers a fixed rate for terms up to 36 months.",
         "brand": "TheMutualBank",

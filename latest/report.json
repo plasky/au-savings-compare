@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T06:38:34.636Z",
+  "generatedAt": "2026-12-15T12:56:17.762Z",
   "crawl": {
-    "crawledAt": "2026-12-14T06:38:32.491Z",
+    "crawledAt": "2026-12-15T12:56:16.134Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
@@ -309,16 +309,15 @@
     ],
     "listVersions": {
       "3": 2,
-      "4": 2,
-      "5": 250
+      "4": 1,
+      "5": 251
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
-      "6": 38,
-      "7": 1371,
-      "none": 1,
-      "": 2
+      "6": 12,
+      "7": 1399,
+      "none": 1
     },
     "cors": {
       "browserReady": 237,
@@ -335,16 +334,16 @@
     "detailsOk": 1441,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 711,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 709,
       "TERM_DEPOSITS": 592
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1686,
+        "VARIABLE": 1684,
         "FIXED": 102,
-        "BONUS": 245,
+        "BONUS": 241,
         "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
@@ -357,16 +356,16 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 9582,
-      "PER_TIER": 977
+      "WHOLE_BALANCE": 9565,
+      "PER_TIER": 972
     }
   },
   "bonus": {
-    "rows": 264,
+    "rows": 260,
     "withStructured": 171,
-    "freeTextOnly": 60,
+    "freeTextOnly": 59,
     "structuredOnly": 0,
-    "neither": 33,
+    "neither": 30,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 54,
       "MIN_DEPOSIT_AMOUNT": 94,
@@ -393,7 +392,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 138,
+      "count": 140,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -456,8 +455,10 @@
     {
       "code": "INTRO_WITHOUT_DURATION",
       "description": "INTRODUCTORY rate without an ISO 8601 duration in additionalValue",
-      "count": 0,
-      "examples": []
+      "count": 1,
+      "examples": [
+        "Defence Bank Limited — iSaver: additionalValue=\"Bonus rate on new accounts for the first six months up to $250,000\""
+      ]
     },
     {
       "code": "TD_RATE_WITHOUT_TERM",
@@ -508,7 +509,7 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 60,
+      "count": 59,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
@@ -547,7 +548,7 @@
     {
       "code": "INTRO_MAYBE_TOTAL",
       "description": "Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base",
-      "count": 15,
+      "count": 16,
       "examples": [
         "Bank of Melbourne — Maxi Saver: base 1.25%, intro 4.15%",
         "Bank of Queensland — Business WebSavings Account: base 1.50%, intro 5.00%",
@@ -576,7 +577,7 @@
       "count": 363,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
-        "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
+        "AMP Bank GO —  AMP Bank GO 6 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO Business Save",
         "AMP Bank GO — AMP Bank GO Everyday Business Account",
         "ANZ — Farm Management Deposit Fixed Term",
@@ -626,6 +627,16 @@
       "note": ""
     },
     {
+      "brand": "Rabobank",
+      "product": "High Interest Savings Account",
+      "productId": "c84e2ce6-f927-4783-aa0d-84073bc090f7",
+      "base": 0.043,
+      "bonus": null,
+      "intro": 0.0225,
+      "headline": 0.0655,
+      "note": ""
+    },
+    {
       "brand": "ING BANK (Australia) Ltd",
       "product": "Savings Booster",
       "productId": "68a5c23f-36d8-42fe-b55b-a4849b815448",
@@ -646,32 +657,12 @@
       "note": ""
     },
     {
-      "brand": "Rabobank",
-      "product": "High Interest Savings Account",
-      "productId": "c84e2ce6-f927-4783-aa0d-84073bc090f7",
-      "base": 0.043,
-      "bonus": null,
-      "intro": 0.021,
-      "headline": 0.064,
-      "note": ""
-    },
-    {
       "brand": "Bankwest",
       "product": "Bankwest Easy Saver",
       "productId": "d10438974ab8417bab388149da5053bb",
       "base": 0.055,
       "bonus": 0.001,
       "intro": 0.0075,
-      "headline": 0.0635,
-      "note": ""
-    },
-    {
-      "brand": "Defence Bank Limited",
-      "product": "iSaver",
-      "productId": "117",
-      "base": 0.005,
-      "bonus": 0.0585,
-      "intro": null,
       "headline": 0.0635,
       "note": ""
     },
@@ -834,6 +825,16 @@
       "intro": null,
       "headline": 0.0585,
       "note": ""
+    },
+    {
+      "brand": "ME Bank",
+      "product": "HomeME",
+      "productId": "98f3781e-102c-ee11-9966-002248e1d7d5",
+      "base": 0.0005,
+      "bonus": 0.058,
+      "intro": null,
+      "headline": 0.0585,
+      "note": ""
     }
   ],
   "topTd12": [
@@ -846,6 +847,16 @@
       "intro": null,
       "headline": 0.0585,
       "note": "at maturity; $1,000 or more : $1,000–∞ (WHOLE_BALANCE)"
+    },
+    {
+      "brand": "AMP Bank GO",
+      "product": " AMP Bank GO 12 Month Term Deposit",
+      "productId": "0dd889ec-6502-49ad-9f27-4fbd4d0003cd",
+      "base": 0.058,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.058,
+      "note": "at maturity"
     },
     {
       "brand": "UNITY BANK",
@@ -876,16 +887,6 @@
       "intro": null,
       "headline": 0.0575,
       "note": "at maturity; $5,000 to $99,999: $5,000–$99,999 (WHOLE_BALANCE)"
-    },
-    {
-      "brand": "AMP Bank GO",
-      "product": "AMP Bank GO 12 Month Term Deposit",
-      "productId": "282bc819-b61b-4233-b53b-290808bcb9f3",
-      "base": 0.057,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.057,
-      "note": "at maturity"
     },
     {
       "brand": "SCCU",
@@ -995,14 +996,45 @@
   "review": {
     "stats": {
       "candidates": 162,
-      "reviewed": 162,
-      "rateOnly": 60,
+      "reviewed": 159,
+      "rateOnly": 59,
       "reworded": 0,
-      "stale": 0,
-      "queued": 0,
+      "stale": 3,
+      "queued": 3,
       "belowThreshold": 0,
       "threshold": 0.03
     },
-    "top": []
+    "top": [
+      {
+        "key": "imb-bank-198820:TSA-22-2",
+        "brand": "IMB Bank",
+        "name": "Reward Saver Kick Start",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.062,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "defence-bank-3d0eb5:117",
+        "brand": "Defence Bank Limited",
+        "name": "iSaver",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.058499999999999996,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "imb-bank-198820:TSA-22-1",
+        "brand": "IMB Bank",
+        "name": "Reward Saver Account",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.058499999999999996,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      }
+    ]
   }
 }

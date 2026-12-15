@@ -20,8 +20,8 @@
     "pagesFetched": 1,
     "productCount": 11,
     "categoryCounts": {
-      "CRED_AND_CHRG_CARDS": 1,
       "TRANS_AND_SAVINGS_ACCOUNTS": 9,
+      "CRED_AND_CHRG_CARDS": 1,
       "PERS_LOANS": 1
     }
   },
@@ -739,7 +739,7 @@
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
         "productId": "550e8400-e29b-41d4-a716-446655440001",
-        "lastUpdated": "2026-09-29T09:05:14.489841Z",
+        "lastUpdated": "2026-12-14T19:00:19.820052Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Revolut Personal Multi-Currency Wallet",
         "description": "A non-AUD multi-currency sub-account for holding and exchanging foreign currencies within the Revolut Personal Account. Features and fees will vary based on paid plan tiers (Standard, Plus, Premium, Metal, Ultra).",
@@ -879,6 +879,17 @@
               "amountRange": {
                 "feeMinimum": "1.50"
               }
+            },
+            "currency": "AUD"
+          },
+          {
+            "additionalInfo": "Fixed fee per inbound USD transfer via Fedwire rail. ACH and Fednow inbound transfers are free.",
+            "additionalInfoUri": "https://www.revolut.com/en-AU/legal/fees/",
+            "name": "Fedwire Inbound Transfer Fee for USD",
+            "feeType": "DEPOSIT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "8.00"
             },
             "currency": "AUD"
           }

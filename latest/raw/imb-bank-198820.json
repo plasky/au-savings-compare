@@ -20,13 +20,13 @@
     "pagesFetched": 1,
     "productCount": 34,
     "categoryCounts": {
-      "OVERDRAFTS": 4,
       "BUSINESS_LOANS": 2,
-      "TERM_DEPOSITS": 2,
-      "TRANS_AND_SAVINGS_ACCOUNTS": 14,
+      "OVERDRAFTS": 4,
       "PERS_LOANS": 3,
       "RESIDENTIAL_MORTGAGES": 8,
-      "REGULATED_TRUST_ACCOUNTS": 1
+      "REGULATED_TRUST_ACCOUNTS": 1,
+      "TERM_DEPOSITS": 2,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 14
     }
   },
   "products": [
@@ -36,7 +36,7 @@
       "detail": {
         "productId": "TD-1-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-11-24T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TERM_DEPOSITS",
         "name": "Term Deposit",
         "description": "Earn great returns with an IMB Term Deposit. An IMB Term Deposit offers competitive returns for investment terms from 1 month up to 5 years for amounts of $1,000 or more. Term Deposits are a secure way to grow your savings for the future!",
@@ -82,26 +82,18 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
-          },
-          {
-            "featureType": "FUNDS_AVAILABLE_AFTER",
-            "additionalInfo": "31 Days' notice is required to withdraw funds prior to the maturity date.",
-            "additionalInfoUri": "https://www.imb.com.au/banking/term-deposits"
           },
           {
             "featureType": "FRAUD_PROTECTION"
@@ -110,25 +102,25 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1000",
+            "additionalValue": "1000.00",
             "additionalInfo": "A higher minimum opening balance may apply for select terms or for term deposits opened online.",
             "additionalInfoUri": "https://www.imb.com.au/banking/term-deposits"
           },
           {
             "constraintType": "MIN_BALANCE",
-            "additionalValue": "1000",
+            "additionalValue": "1000.00",
             "additionalInfo": "A higher minimum opening balance may apply for select terms or for term deposits opened online.",
             "additionalInfoUri": "https://www.imb.com.au/banking/term-deposits"
           },
           {
             "constraintType": "OTHER",
             "additionalValue": "30 days",
-            "additionalInfo": "The mininum term"
+            "additionalInfo": "The minimum term."
           }
         ],
         "eligibility": [
           {
-            "eligibilityType": "PENSION_RECIPIENT"
+            "eligibilityType": "NATURAL_PERSON"
           }
         ],
         "fees": [
@@ -364,7 +356,6 @@
             "depositRateType": "FIXED",
             "rate": "0.05",
             "calculationFrequency": "P1D",
-            "applicationFrequency": "P3M",
             "tiers": [
               {
                 "name": "3 month",
@@ -388,7 +379,6 @@
             "depositRateType": "FIXED",
             "rate": "0.052",
             "calculationFrequency": "P1D",
-            "applicationFrequency": "P6M",
             "tiers": [
               {
                 "name": "6 month",
@@ -412,7 +402,6 @@
             "depositRateType": "FIXED",
             "rate": "0.054",
             "calculationFrequency": "P1D",
-            "applicationFrequency": "P12M",
             "tiers": [
               {
                 "name": "12 month",
@@ -528,7 +517,6 @@
             "depositRateType": "FIXED",
             "rate": "0.0225",
             "calculationFrequency": "P1D",
-            "applicationFrequency": "P12M",
             "tiers": [
               {
                 "name": "12 month",
@@ -1086,7 +1074,7 @@
       "detail": {
         "productId": "TD-2-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-09-22T00:00:00+10:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TERM_DEPOSITS",
         "name": "Negotiable Interest Term Account (NITA)",
         "description": "Negotiable interest rates available for term investment amounts over $100,000",
@@ -1096,6 +1084,7 @@
         "additionalInformation": {
           "overviewUri": "https://www.imb.com.au/banking/term-deposits",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees"
         },
         "features": [
@@ -1106,26 +1095,18 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
-          },
-          {
-            "featureType": "FUNDS_AVAILABLE_AFTER",
-            "additionalInfo": "31 Days' notice is required to withdraw funds prior to the maturity date.",
-            "additionalInfoUri": "https://www.imb.com.au/banking/term-deposits"
           },
           {
             "featureType": "FRAUD_PROTECTION"
@@ -1134,21 +1115,21 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "100000"
+            "additionalValue": "100000.00"
           },
           {
             "constraintType": "MIN_BALANCE",
-            "additionalValue": "100000"
+            "additionalValue": "100000.00"
           },
           {
             "constraintType": "OTHER",
             "additionalValue": "30 days",
-            "additionalInfo": "The mininum term"
+            "additionalInfo": "The minimum term."
           }
         ],
         "eligibility": [
           {
-            "eligibilityType": "PENSION_RECIPIENT"
+            "eligibilityType": "NATURAL_PERSON"
           }
         ],
         "fees": [
@@ -1388,7 +1369,7 @@
       "detail": {
         "productId": "TSA-22-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-11-13T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Reward Saver Account",
         "description": "Helps you reach your savings goals faster by rewarding you with bonus interest for regular savings",
@@ -1422,12 +1403,10 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "FREE_TXNS_ALLOWANCE",
-            "additionalValue": "",
             "additionalInfo": "IMB's Member Transaction Allowance applies to offset transaction fees on this account."
           },
           {
@@ -1459,51 +1438,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -1532,7 +1502,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -1542,7 +1511,7 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           },
           {
             "constraintType": "OTHER",
@@ -1552,9 +1521,6 @@
           }
         ],
         "eligibility": [
-          {
-            "eligibilityType": "PENSION_RECIPIENT"
-          },
           {
             "eligibilityType": "NATURAL_PERSON"
           }
@@ -2271,23 +2237,6 @@
           },
           {
             "applicationType": "PERIODIC",
-            "depositRateType": "BONUS",
-            "rate": "0.0",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P1M",
-            "tiers": [
-              {
-                "name": "$1,000,000.01 & above",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "1000000.01",
-                "rateApplicationMethod": "PER_TIER"
-              }
-            ],
-            "additionalValue": "",
-            "additionalInfoUri": "https://www.imb.com.au/help-centre/rates-and-fees"
-          },
-          {
-            "applicationType": "PERIODIC",
             "depositRateType": "VARIABLE",
             "rate": "0.0",
             "calculationFrequency": "P1D",
@@ -2336,24 +2285,6 @@
             "additionalValue": "P4M",
             "additionalInfo": "Introductory Fixed Bonus Interest Rate is payable for the first 4 interest payments for new accounts opened from 18th March 2026, for new or existing members who have not held a Reward Saver account before. To earn bonus interest account holder must make a  minimum $50 deposit and no withdrawals per month. If bonus interest criteria are not met for the calendar month, both the Standard Variable Bonus Interest and Introductory Fixed Bonus Interest Rate are forfeited. This offer is available for a limited time only.",
             "additionalInfoUri": "https://www.imb.com.au/help-centre/rates-and-fees"
-          },
-          {
-            "applicationType": "PERIODIC",
-            "depositRateType": "INTRODUCTORY",
-            "rate": "0.0",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P1M",
-            "tiers": [
-              {
-                "name": "$1,000,000.01 & above",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "1000000.01",
-                "rateApplicationMethod": "PER_TIER"
-              }
-            ],
-            "additionalValue": "P4M",
-            "additionalInfo": "Introductory Fixed Bonus Interest Rate is payable for the first 4 interest payments for new accounts opened from 18th March 2026, for new or existing members who have not held a Reward Saver account before. To earn bonus interest account holder must make a  minimum $50 deposit and no withdrawals per month. If bonus interest criteria are not met for the calendar month, both the Standard Variable Bonus Interest and Introductory Fixed Bonus Interest Rate are forfeited. This offer is available for a limited time only.",
-            "additionalInfoUri": "https://www.imb.com.au/help-centre/rates-and-fees"
           }
         ]
       },
@@ -2366,7 +2297,7 @@
       "detail": {
         "productId": "TSA-22-2",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-11-24T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Reward Saver Kick Start",
         "description": "Kick Start your savings with the IMB Reward Saver Kick Start Account. Designed for teens and young adults under 30.",
@@ -2400,12 +2331,10 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "FREE_TXNS_ALLOWANCE",
-            "additionalValue": "",
             "additionalInfo": "IMB's Member Transaction Allowance applies to offset transaction fees on this account."
           },
           {
@@ -2437,51 +2366,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -2510,7 +2430,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -2520,7 +2439,7 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           },
           {
             "constraintType": "OTHER",
@@ -2530,9 +2449,6 @@
           }
         ],
         "eligibility": [
-          {
-            "eligibilityType": "PENSION_RECIPIENT"
-          },
           {
             "eligibilityType": "NATURAL_PERSON"
           },
@@ -3228,23 +3144,6 @@
           {
             "applicationType": "PERIODIC",
             "depositRateType": "BONUS",
-            "rate": "0.0",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P1M",
-            "tiers": [
-              {
-                "name": "$100,000.01 & above",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "100000.01",
-                "rateApplicationMethod": "PER_TIER"
-              }
-            ],
-            "additionalInfo": "",
-            "additionalInfoUri": "https://www.imb.com.au/help-centre/rates-and-fees"
-          },
-          {
-            "applicationType": "PERIODIC",
-            "depositRateType": "BONUS",
             "rate": "0.025",
             "calculationFrequency": "P1D",
             "applicationFrequency": "P1M",
@@ -3281,28 +3180,9 @@
             "applicationFrequency": "P1M",
             "tiers": [
               {
-                "name": "$0 to $100,000",
+                "name": "$0 to $1,000,000",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "0",
-                "maximumValue": "100000",
-                "rateApplicationMethod": "PER_TIER",
-                "applicabilityConditions": [
-                  {
-                    "rateApplicabilityType": "MAX_WITHDRAWALS",
-                    "additionalValue": "0",
-                    "additionalInfo": "Maximum 0 withdrawal in a month"
-                  },
-                  {
-                    "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
-                    "additionalValue": "20.00",
-                    "additionalInfo": "Minimum $20 deposit required with no withdrawals to meet Bonus Interest Criteria"
-                  }
-                ]
-              },
-              {
-                "name": "$100,000.01 to $1,000,000",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "100000.01",
                 "maximumValue": "1000000",
                 "rateApplicationMethod": "PER_TIER",
                 "applicabilityConditions": [
@@ -3320,22 +3200,6 @@
               }
             ],
             "additionalValue": "Standard Variable Bonus Interest Rate. To earn bonus interest the account holder must make a minimum $20 deposit and no withdrawals per month. If bonus interest criteria are not met for the calendar month, both the Standard Variable Bonus Interest and Fixed Bonus Interest Rate are forfeited.",
-            "additionalInfoUri": "https://www.imb.com.au/help-centre/rates-and-fees"
-          },
-          {
-            "applicationType": "PERIODIC",
-            "depositRateType": "BONUS",
-            "rate": "0.0",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P1M",
-            "tiers": [
-              {
-                "name": "$1,000,000.01 & above",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "1000000.01",
-                "rateApplicationMethod": "PER_TIER"
-              }
-            ],
             "additionalInfoUri": "https://www.imb.com.au/help-centre/rates-and-fees"
           },
           {
@@ -3365,7 +3229,7 @@
       "detail": {
         "productId": "TSA-23-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-10-23T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Cash Management Account",
         "description": "Enjoy competitive interest rates without the need to lock your money away.",
@@ -3375,6 +3239,7 @@
         "additionalInformation": {
           "overviewUri": "https://www.imb.com.au/banking/saving-accounts/cash-management-account",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees"
         },
         "cardArt": [
@@ -3398,12 +3263,10 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "FREE_TXNS_ALLOWANCE",
-            "additionalValue": "",
             "additionalInfo": "IMB's Member Transaction Allowance applies to offset transaction fees on this account."
           },
           {
@@ -3440,51 +3303,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -3513,7 +3367,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -3523,13 +3376,10 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "5000"
+            "additionalValue": "5000.00"
           }
         ],
         "eligibility": [
-          {
-            "eligibilityType": "PENSION_RECIPIENT"
-          },
           {
             "eligibilityType": "NATURAL_PERSON"
           }
@@ -4256,16 +4106,9 @@
             "applicationFrequency": "P1M",
             "tiers": [
               {
-                "name": "$100,000 to $249,999.99",
+                "name": "$100,000 and over",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "100000",
-                "maximumValue": "249999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$250,000 and over",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "250000",
                 "rateApplicationMethod": "WHOLE_BALANCE"
               }
             ],
@@ -4296,17 +4139,10 @@
             "applicationFrequency": "P1M",
             "tiers": [
               {
-                "name": "$10,000 to $19,999.99",
+                "name": "$10,000 - $49.999.99",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "10000",
-                "maximumValue": "19999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$20,000 to $49,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "20000",
-                "maximumValue": "49999",
+                "maximumValue": "49999.99",
                 "rateApplicationMethod": "WHOLE_BALANCE"
               }
             ],
@@ -4323,15 +4159,17 @@
       "detail": {
         "productId": "TSA-24-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-09-22T00:00:00+10:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Real Estate Business Account",
-        "description": "This account is available only to registered real estate agents for the management of administration and office expences.",
+        "description": "This account is available only to registered real estate agents for the management of administration and office expenses.",
         "brand": "IMB Bank",
         "applicationUri": "https://www.imb.com.au/business-banking-account-enquiry",
         "isTailored": false,
         "additionalInformation": {
+          "overviewUri": "https://www.imb.com.au/business/real-estate-account",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees"
         },
         "cardArt": [
@@ -4355,12 +4193,10 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "FREE_TXNS_ALLOWANCE",
-            "additionalValue": "",
             "additionalInfo": "IMB's Member Transaction Allowance applies to offset transaction fees on this account."
           },
           {
@@ -4386,51 +4222,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -4459,7 +4286,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -4475,7 +4301,7 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -5193,37 +5019,9 @@
             "applicationFrequency": "P6M",
             "tiers": [
               {
-                "name": "Up to $4,999.99",
+                "name": "$0 and above",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "0",
-                "maximumValue": "4999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$5,000 to $19,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "5000",
-                "maximumValue": "19999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$20,000 to $49,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "20000",
-                "maximumValue": "49999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$50,000 to $99,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "50000",
-                "maximumValue": "99999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$100,000 and over",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "100000",
                 "rateApplicationMethod": "WHOLE_BALANCE"
               }
             ],
@@ -5240,7 +5038,7 @@
       "detail": {
         "productId": "TSA-25-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-11-24T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Business Transaction Account",
         "description": "The IMB Business Transaction Account has been designed to cater for the everyday needs of small to medium sized business owners and operators.",
@@ -5250,6 +5048,7 @@
         "additionalInformation": {
           "overviewUri": "https://www.imb.com.au/business/business-accounts",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees"
         },
         "cardArt": [
@@ -5273,12 +5072,10 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "FREE_TXNS_ALLOWANCE",
-            "additionalValue": "",
             "additionalInfo": "IMB's Member Transaction Allowance applies to offset transaction fees on this account."
           },
           {
@@ -5315,51 +5112,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -5388,7 +5176,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -5398,7 +5185,7 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -6148,7 +5935,7 @@
       "detail": {
         "productId": "TSA-28-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-09-22T00:00:00+10:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Business Tax Management Account",
         "description": "An account to set aside funds to meet tax obligations such as GST",
@@ -6156,7 +5943,9 @@
         "applicationUri": "https://www.imb.com.au/business-banking-account-enquiry",
         "isTailored": false,
         "additionalInformation": {
+          "overviewUri": "https://www.imb.com.au/business/business-accounts#Tax-Management-Account",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees"
         },
         "features": [
@@ -6183,50 +5972,41 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -6239,7 +6019,7 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -6577,37 +6357,9 @@
             "applicationFrequency": "P6M",
             "tiers": [
               {
-                "name": "Up to $4,999.99",
+                "name": "$0 and above",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "0",
-                "maximumValue": "4999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$5,000 to $19,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "5000",
-                "maximumValue": "19999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$20,000 to $49,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "20000",
-                "maximumValue": "49999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$50,000 to $99,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "50000",
-                "maximumValue": "99999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$100,000 and over",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "100000",
                 "rateApplicationMethod": "WHOLE_BALANCE"
               }
             ],
@@ -6624,7 +6376,7 @@
       "detail": {
         "productId": "TSA-29-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-11-24T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Zoo Account",
         "description": "An account made for Kids. The IMB Zoo Account is a fun, interactive account that encourages kids to save by rewarding them for their efforts.",
@@ -6653,29 +6405,25 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Receive Electronic Funds Transfers",
             "additionalInfo": "Receive Electronic Funds Transfers (EFT) to this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "NPP_ENABLED",
-            "additionalInfo": "This account type is enabled to recieve Osko payments, via the New Payments Platform (NPP) only. Osko is the faster way to receive money from friends, family and businesses. No more waiting days for money to change hands. Now you can  be paid in a matter of seconds",
+            "additionalInfo": "This account type is enabled to receive Osko payments, via the New Payments Platform (NPP) only. Osko is the faster way to receive money from friends, family and businesses. No more waiting days for money to change hands. Now you can  be paid in a matter of seconds.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/osko"
           },
           {
@@ -6685,7 +6433,7 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -7000,7 +6748,7 @@
       "detail": {
         "productId": "TSA-33-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-11-24T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Business Cash Management Account",
         "description": "IMB Business Cash Management Account is ideal for businesses looking for a higher interest account on cash investments or a place to park funds.",
@@ -7034,12 +6782,10 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "FREE_TXNS_ALLOWANCE",
-            "additionalValue": "",
             "additionalInfo": "IMB's Member Transaction Allowance applies to offset transaction fees on this account."
           },
           {
@@ -7076,51 +6822,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -7149,7 +6886,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -7159,7 +6895,7 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -8008,48 +7744,9 @@
             "applicationFrequency": "P1M",
             "tiers": [
               {
-                "name": "$20,000 to $49,999.99",
+                "name": "$20,000 and over",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "20000",
-                "maximumValue": "49999",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "applicabilityConditions": [
-                  {
-                    "rateApplicabilityType": "NEW_ACCOUNTS",
-                    "additionalInfo": "Intro rate for new accounts only"
-                  }
-                ]
-              },
-              {
-                "name": "$50,000 to $99,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "50000",
-                "maximumValue": "99999",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "applicabilityConditions": [
-                  {
-                    "rateApplicabilityType": "NEW_ACCOUNTS",
-                    "additionalInfo": "Intro rate for new accounts only"
-                  }
-                ]
-              },
-              {
-                "name": "$100,000 to $249,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "100000",
-                "maximumValue": "249999",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "applicabilityConditions": [
-                  {
-                    "rateApplicabilityType": "NEW_ACCOUNTS",
-                    "additionalInfo": "Intro rate for new accounts only"
-                  }
-                ]
-              },
-              {
-                "name": "$250,000 and over",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "250000",
                 "rateApplicationMethod": "WHOLE_BALANCE",
                 "applicabilityConditions": [
                   {
@@ -8074,7 +7771,7 @@
       "detail": {
         "productId": "TSA-34-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-09-22T00:00:00+10:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Everyday Unlimited Account",
         "description": "Access your money the way you want great features and unlimited transactions.  A monthly account keeping fee applies, but is waived if you maintain a balance above $2,000 for the month.",
@@ -8084,6 +7781,7 @@
         "additionalInformation": {
           "overviewUri": "https://www.imb.com.au/banking/transaction-accounts/everyday-unlimited-account",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees"
         },
         "cardArt": [
@@ -8107,8 +7805,7 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "OVERDRAFT",
@@ -8144,51 +7841,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -8217,7 +7905,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -8227,13 +7914,10 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
-          {
-            "eligibilityType": "PENSION_RECIPIENT"
-          },
           {
             "eligibilityType": "NATURAL_PERSON"
           }
@@ -8696,13 +8380,6 @@
             "additionalInfo": "When your savings account is overdrawn for 20 days, a Default fee will be debited from your account on the 20th day and a further Default fee debited each month thereafter while your account remains overdrawn.",
             "additionalInfoUri": "https://www.imb.com.au/pdfs/fees-charges-and-limits-pds"
           }
-        ],
-        "depositRates": [
-          {
-            "depositRateType": "VARIABLE",
-            "rate": "0.0",
-            "additionalInfoUri": "https://www.imb.com.au/help-centre/rates-and-fees"
-          }
         ]
       },
       "detailStatus": 200,
@@ -8714,7 +8391,7 @@
       "detail": {
         "productId": "TSA-34-2",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-09-22T00:00:00+10:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Everyday Unlimited Kick Start Account",
         "description": "An everyday bank account made for teens and young adults under 30.",
@@ -8724,6 +8401,7 @@
         "additionalInformation": {
           "overviewUri": "https://www.imb.com.au/banking/transaction-accounts/everyday-unlimited-kick-start-account",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees"
         },
         "cardArt": [
@@ -8747,8 +8425,7 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "DIGITAL_BANKING",
@@ -8779,51 +8456,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -8852,7 +8520,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -8862,7 +8529,7 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -9317,13 +8984,6 @@
             "additionalInfo": "When your savings account is overdrawn for 20 days, a Default fee will be debited from your account on the 20th day and a further Default fee debited each month thereafter while your account remains overdrawn.",
             "additionalInfoUri": "https://www.imb.com.au/pdfs/fees-charges-and-limits-pds"
           }
-        ],
-        "depositRates": [
-          {
-            "depositRateType": "VARIABLE",
-            "rate": "0.0",
-            "additionalInfoUri": "https://www.imb.com.au/help-centre/rates-and-fees"
-          }
         ]
       },
       "detailStatus": 200,
@@ -9335,7 +8995,7 @@
       "detail": {
         "productId": "TSA-35-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-10-23T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "DIY Super Account",
         "description": "A low cost, highly flexible investment and transaction account wrapped into one simple solution. For registered self managed super funds.",
@@ -9345,12 +9005,12 @@
         "additionalInformation": {
           "overviewUri": "https://www.imb.com.au/banking/saving-accounts/diy-super-account",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees"
         },
         "features": [
           {
             "featureType": "FREE_TXNS_ALLOWANCE",
-            "additionalValue": "",
             "additionalInfo": "IMB's Member Transaction Allowance applies to offset transaction fees on this account."
           },
           {
@@ -9382,50 +9042,41 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -9435,7 +9086,7 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -9968,6 +9619,7 @@
         ],
         "depositRates": [
           {
+            "applicationType": "PERIODIC",
             "depositRateType": "VARIABLE",
             "rate": "0.029",
             "calculationFrequency": "P1D",
@@ -9983,6 +9635,7 @@
             "additionalInfoUri": "https://www.imb.com.au/help-centre/rates-and-fees"
           },
           {
+            "applicationType": "PERIODIC",
             "depositRateType": "VARIABLE",
             "rate": "0.0",
             "calculationFrequency": "P1D",
@@ -10009,7 +9662,7 @@
       "detail": {
         "productId": "TSA-4-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-09-22T00:00:00+10:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Everyday Account",
         "description": "The IMB Everyday Account comes with a great range of access options and no monthly account keeping fee, you'll just pay for the transactions you do.",
@@ -10019,8 +9672,9 @@
         "additionalInformation": {
           "overviewUri": "https://www.imb.com.au/banking/transaction-accounts/everyday-account",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees",
-          "bundleUri": "Opening a Term Deposit online will also open an Everyday Online Term Link Account for you to deposit funds, if you don't already have one, which is an Everyday Account with added benefits.",
+          "bundleUri": "https://www.imb.com.au/banking/term-deposits/term-deposits-opened-online",
           "additionalOverviewUris": [
             {
               "description": "Opening a Term Deposit online will also open an Everyday Online Term Link Account for you to deposit funds, if you don't already have one, which is an Everyday Account with added benefits.",
@@ -10067,12 +9721,10 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "FREE_TXNS_ALLOWANCE",
-            "additionalValue": "",
             "additionalInfo": "IMB's Member Transaction Allowance applies to offset transaction fees on this account."
           },
           {
@@ -10109,51 +9761,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -10182,7 +9825,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -10192,13 +9834,10 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
-          {
-            "eligibilityType": "PENSION_RECIPIENT"
-          },
           {
             "eligibilityType": "NATURAL_PERSON"
           }
@@ -11451,37 +11090,9 @@
             "applicationFrequency": "P6M",
             "tiers": [
               {
-                "name": "Up to $4,999.99",
+                "name": "$0 and above",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "0",
-                "maximumValue": "4999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$5,000 to $19,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "5000",
-                "maximumValue": "19999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$20,000 to $49,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "20000",
-                "maximumValue": "49999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$50,000 to $99,999.99",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "50000",
-                "maximumValue": "99999",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "$100,000 and over",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "100000",
                 "rateApplicationMethod": "WHOLE_BALANCE"
               }
             ],
@@ -11498,7 +11109,7 @@
       "detail": {
         "productId": "TSA-6-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-10-23T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Christmas Club Account",
         "description": "Enjoy a hassle free Christmas with the IMB Christmas Club Account. Earn bonus interest for regular saving then access your savings in November and December to pay for Christmas.",
@@ -11508,6 +11119,7 @@
         "additionalInformation": {
           "overviewUri": "https://www.imb.com.au/banking/saving-accounts/christmas-club-account",
           "termsUri": "https://www.imb.com.au/important-information",
+          "eligibilityUri": "https://www.imb.com.au/important-information/target-market-determinations",
           "feesAndPricingUri": "https://www.imb.com.au/help-centre/rates-and-fees"
         },
         "features": [
@@ -11523,40 +11135,36 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Receive Electronic Funds Transfers",
             "additionalInfo": "Receive Electronic Funds Transfers (EFT) to this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "NPP_ENABLED",
-            "additionalInfo": "This account type is enabled to recieve Osko payments, via the New Payments Platform (NPP) only. Osko is the faster way to receive money from friends, family and businesses. No more waiting days for money to change hands. Now you can  be paid in a matter of seconds",
+            "additionalInfo": "This account type is enabled to receive Osko payments, via the New Payments Platform (NPP) only. Osko is the faster way to receive money from friends, family and businesses. No more waiting days for money to change hands. Now you can  be paid in a matter of seconds.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/osko"
           },
           {
             "featureType": "FUNDS_AVAILABLE_AFTER",
-            "additionalInfo": "Funds available after 31 October",
+            "additionalValue": "--10-31",
+            "additionalInfo": "Funds available after 31 October until 31 December each year.",
             "additionalInfoUri": "https://www.imb.com.au/banking/saving-accounts/christmas-club-account"
           },
           {
@@ -11566,13 +11174,10 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
-          {
-            "eligibilityType": "PENSION_RECIPIENT"
-          },
           {
             "eligibilityType": "NATURAL_PERSON"
           }
@@ -11867,10 +11472,10 @@
       "detail": {
         "productId": "TSA-8-1",
         "effectiveFrom": "2020-10-01T00:00:00+10:00",
-        "lastUpdated": "2026-11-13T00:00:00+11:00",
+        "lastUpdated": "2026-12-15T20:00:00+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Everyday 50PLUS Account",
-        "description": "A high interest transaction account available to members 50 years or over, or members who recieve an eligible permanent pension.",
+        "description": "A high interest transaction account available to members 50 years or over, or members who receive an eligible permanent pension.",
         "brand": "IMB Bank",
         "applicationUri": "https://apply.online.imb.com.au/apply/applications/new/depositAccounts/productSelection#%2Fapply%2Fnew%2FdepositAccounts%2FproductSelection",
         "isTailored": false,
@@ -11901,13 +11506,7 @@
             "additionalInfo": "Visa Debit Card is not available to individuals under 15"
           },
           {
-            "featureType": "ADDITIONAL_CARDS",
-            "additionalValue": ""
-          },
-          {
-            "featureType": "FREE_TXNS_ALLOWANCE",
-            "additionalValue": "",
-            "additionalInfo": "IMB's Member Transaction Allowance applies to offset transaction fees on this account."
+            "featureType": "ADDITIONAL_CARDS"
           },
           {
             "featureType": "OVERDRAFT",
@@ -11943,51 +11542,42 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Debit",
             "additionalInfo": "Direct debit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Direct Credit",
             "additionalInfo": "Direct Credit is available on this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Scheduled Payments",
-            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments via internet banking, in branch or telephone banking"
+            "additionalInfo": "Schedule Electronic Funds Transfers or Periodic Payments available"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Electronic Funds Transfer",
             "additionalInfo": "Make and receive Electronic Funds Transfers (EFT) from this account type."
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Bank@post",
-            "additionalInfo": "Do your day to day banking with your IMB transaction account at Australia Post Offices where Bank@Post is available.",
+            "additionalInfo": "Bank@Post available",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/bank-post"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Branch",
-            "additionalInfo": "IMB boasts an extensive branch network throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
+            "additionalInfo": "Branches available throughout the Illawarra, Sydney, NSW South Coast, the ACT and Melbourne.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/branch"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Telephone Banking",
             "additionalInfo": "IMB's Phone Banking Service gives you 24 hour access to your accounts from any touchphone.",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Phone Banking Operator Assisted",
-            "additionalInfo": "IMB consultants are available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
+            "additionalInfo": "Operator assisted phone banki is available Monday to Friday 8am - 8pm and Saturday 9am - 4pm",
             "additionalInfoUri": "https://www.imb.com.au/banking/ways-to-bank/phone-banking"
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "Chequebook",
             "additionalInfo": "As of 1 June 2021, IMB will not offer a cheque facility to customers that become Members on or after that date, or to existing Members who have not been issued a cheque facility before that date"
           },
           {
@@ -12016,7 +11606,6 @@
           },
           {
             "featureType": "OTHER",
-            "additionalValue": "PayTo",
             "additionalInfo": "PayTo is available on this account type."
           },
           {
@@ -12029,12 +11618,13 @@
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1"
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
           {
-            "eligibilityType": "PENSION_RECIPIENT"
+            "eligibilityType": "PENSION_RECIPIENT",
+            "additionalValue": "Permanent pension recipients"
           },
           {
             "eligibilityType": "NATURAL_PERSON"

@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-14T06:38:32.491Z · report 2026-12-14T06:38:34.636Z
+Crawled 2026-12-15T12:56:16.134Z · report 2026-12-15T12:56:17.762Z
 
 ## Coverage
 
@@ -12,9 +12,9 @@ Crawled 2026-12-14T06:38:32.491Z · report 2026-12-14T06:38:34.636Z
 | Endpoints answering | 254 / 305 |
 | In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 843, TERM_DEPOSITS: 599 |
 | Product details fetched | 1441 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 711, TERM_DEPOSITS: 592 |
-| List endpoint versions (x-v) | 5: 250, 3: 2, 4: 2 |
-| Detail endpoint versions (x-v) | 7: 1371, 6: 38, 5: 16, 4: 13, : 2, none: 1 |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 709, TERM_DEPOSITS: 592 |
+| List endpoint versions (x-v) | 5: 251, 3: 2, 4: 1 |
+| Detail endpoint versions (x-v) | 7: 1399, 5: 16, 4: 13, 6: 12, none: 1 |
 | Browser-callable (CORS ok with x-v) | 237 / 254 |
 
 ### Endpoints that failed
@@ -77,16 +77,16 @@ Crawled 2026-12-14T06:38:32.491Z · report 2026-12-14T06:38:34.636Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1686, BONUS: 245, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1684, BONUS: 241, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
 | TERM_DEPOSITS | FIXED: 6068, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 9582, PER_TIER: 977
+Tier application methods: WHOLE_BALANCE: 9565, PER_TIER: 972
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 264 | 171 (65%) | 0 (0%) | 60 (23%) | 33 (13%) |
+| 260 | 171 (66%) | 0 (0%) | 59 (23%) | 30 (12%) |
 
 Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT_BALANCE_INCREASED: 54, OTHER: 18, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
@@ -94,24 +94,31 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 162 | 162 | 60 | 0 | 0 | 0 |
+| 162 | 159 | 59 | 3 | 3 | 0 |
+
+| Brand | Product | Headline | Why |
+| --- | --- | --- | --- |
+| IMB Bank | Reward Saver Kick Start | 6.20% | bonus/intro rows |
+| Defence Bank Limited | iSaver | 5.85% | bonus/intro rows |
+| IMB Bank | Reward Saver Account | 5.85% | bonus/intro rows |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
 | DETAIL_MISSING | 1 | In-scope product whose detail request failed |
-| NO_DEPOSIT_RATES | 138 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
+| NO_DEPOSIT_RATES | 140 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
+| INTRO_WITHOUT_DURATION | 1 | INTRODUCTORY rate without an ISO 8601 duration in additionalValue |
 | TD_RATE_WITHOUT_TERM | 3 | Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers) |
 | TIER_MAX_ZERO | 58 | Tier maximumValue of 0 (often meant as "no maximum") |
 | TIER_NUMERIC_VALUES | 140 | Tier min/max sent as numbers instead of strings |
 | TIER_LEGACY_CONDITIONS | 3 | Tier applicabilityConditions as a single object (pre-v6 shape) |
-| BONUS_FREE_TEXT_ONLY | 60 | Bonus rate whose conditions exist only as free text |
+| BONUS_FREE_TEXT_ONLY | 59 | Bonus rate whose conditions exist only as free text |
 | HEADLINE_IMPLAUSIBLE | 9 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
 | OVERLAPPING_BASE_ROWS | 22 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
-| INTRO_MAYBE_TOTAL | 15 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
+| INTRO_MAYBE_TOTAL | 16 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
 | NON_PERSONAL_PRODUCT | 363 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
@@ -151,6 +158,12 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 - My State PM Production — Bonus Saver
 - Summerland Bank — Bonus Saver
 - Ubank — Save account
+
+</details>
+
+<details><summary>INTRO_WITHOUT_DURATION — examples</summary>
+
+- Defence Bank Limited — iSaver: additionalValue="Bonus rate on new accounts for the first six months up to $250,000"
 
 </details>
 
@@ -250,7 +263,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 <details><summary>NON_PERSONAL_PRODUCT — examples</summary>
 
 - AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit
-- AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit
+- AMP Bank GO —  AMP Bank GO 6 Month Business Term Deposit
 - AMP Bank GO — AMP Bank GO Business Save
 - AMP Bank GO — AMP Bank GO Everyday Business Account
 - ANZ — Farm Management Deposit Fixed Term
@@ -268,11 +281,10 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | My State PM Production | Bonus Saver | — | 10.95% | — | 10.95% | 2 bonuses stacked |
 | Bendigo Bank | Bendigo Reward Saver | 0.10% | 10.30% | — | 10.40% | 2 bonuses stacked |
 | Defence Bank Limited | Salute Account | 4.25% | 6.00% | — | 10.25% |  |
+| Rabobank | High Interest Savings Account | 4.30% | — | 2.25% | 6.55% |  |
 | ING BANK (Australia) Ltd | Savings Booster | 2.75% | 3.15% | 0.60% | 6.50% |  |
 | Ubank | Save account | — | 5.60% | 0.90% | 6.50% |  |
-| Rabobank | High Interest Savings Account | 4.30% | — | 2.10% | 6.40% |  |
 | Bankwest | Bankwest Easy Saver | 5.50% | 0.10% | 0.75% | 6.35% |  |
-| Defence Bank Limited | iSaver | 0.50% | 5.85% | — | 6.35% |  |
 | Virgin Money Australia | Virgin Money Boost Saver | 0.05% | 6.25% | — | 6.30% | 2 bonuses stacked |
 | Westpac | Westpac eSaver | 1.25% | 1.00% | 4.05% | 6.30% | 2 bonuses stacked; intro may be total |
 | Bank of Queensland | Future Saver Account | 0.05% | 6.20% | — | 6.25% |  |
@@ -289,6 +301,7 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | BankSA | Maxi Saver | 1.25% | 0.45% | 4.15% | 5.85% | intro may be total |
 | bcu | Bonus Saver | 0.05% | — | 5.80% | 5.85% | intro may be total |
 | FIRST OPTION BANK | SAVINGS + BONUS | 0.25% | 5.60% | — | 5.85% |  |
+| ME Bank | HomeME | 0.05% | 5.80% | — | 5.85% |  |
 
 ## Top 12-month term deposits (personal AUD products)
 
@@ -297,10 +310,10 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |
 | Heritage | Term Deposit | 5.85% | at maturity; $1,000 or more : $1,000–∞ (WHOLE_BALANCE) |
+| AMP Bank GO |  AMP Bank GO 12 Month Term Deposit | 5.80% | at maturity |
 | UNITY BANK | Term Deposit | 5.80% | at maturity; Term Deposit_Tier: $1,000–$9,999,999 (WHOLE_BALANCE); Term Deposit_Tier: 12 … |
 | Heartland Bank | Term Deposit | 5.75% | at maturity; Term: 12 month–12 month (WHOLE_BALANCE); Amount: $5,000–∞ (WHOLE_BALANCE) |
 | Suncorp Bank | Term Deposit | 5.75% | at maturity; $5,000 to $99,999: $5,000–$99,999 (WHOLE_BALANCE) |
-| AMP Bank GO | AMP Bank GO 12 Month Term Deposit | 5.70% | at maturity |
 | SCCU | TERM DEPOSIT | 5.70% | at maturity; TERM DEPOSIT_Tier: $5,000–$20,000,000 (WHOLE_BALANCE); TERM DEPOSIT_Tier: 12… |
 | AMB Bank Product  | Teen Plus | 5.60% | at maturity; Tier 1: $500–∞ (WHOLE_BALANCE) |
 | AMB Bank Product  | Investment Plus | 5.60% | at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE) |

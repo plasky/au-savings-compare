@@ -20,12 +20,12 @@
     "pagesFetched": 1,
     "productCount": 37,
     "categoryCounts": {
+      "CRED_AND_CHRG_CARDS": 2,
+      "RESIDENTIAL_MORTGAGES": 17,
       "TERM_DEPOSITS": 1,
       "TRANS_AND_SAVINGS_ACCOUNTS": 10,
-      "RESIDENTIAL_MORTGAGES": 17,
-      "CRED_AND_CHRG_CARDS": 2,
-      "OVERDRAFTS": 1,
       "BUSINESS_LOANS": 4,
+      "OVERDRAFTS": 1,
       "PERS_LOANS": 2
     }
   },
@@ -165,26 +165,6 @@
         ],
         "fees": [
           {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DEPOSIT",
-            "fixedAmount": {
-              "amount": "12.00"
-            },
-            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
-            "fixedAmount": {
-              "amount": "100.00"
-            },
-            "name": "Card Replacement Overseas"
-          },
-          {
             "additionalInfo": "When you send an RTGS",
             "currency": "AUD",
             "discounts": [],
@@ -194,44 +174,6 @@
               "amount": "30.00"
             },
             "name": "Real Time Gross Settlements (RTGS)"
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "name": "Account Overdrawn"
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
-            "fixedAmount": {
-              "amount": "15.00"
-            },
-            "name": "Financial Institution Cheque Replacement"
-          },
-          {
-            "additionalInfo": "Unascertainable",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "DEPOSIT",
-            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
-            "variable": {}
-          },
-          {
-            "additionalInfo": "Unascertainable",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "WITHDRAWAL",
-            "name": "Real Time Gross Settlements (RTGS) - Outward Third party financial institution fee",
-            "variable": {}
           },
           {
             "currency": "AUD",
@@ -247,11 +189,11 @@
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
+            "feeType": "EVENT",
             "fixedAmount": {
-              "amount": "9.00"
+              "amount": "5.00"
             },
-            "name": "Dishonour (Direct Debit and Cheque)"
+            "name": "Account Overdrawn"
           },
           {
             "additionalInfo": " $60/hour (min $10/copy)",
@@ -261,6 +203,64 @@
             "feeType": "ENQUIRY",
             "name": "Document and Miscellaneous Service",
             "variable": {}
+          },
+          {
+            "additionalInfo": "Unascertainable",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "WITHDRAWAL",
+            "name": "Real Time Gross Settlements (RTGS) - Outward Third party financial institution fee",
+            "variable": {}
+          },
+          {
+            "additionalInfo": "Unascertainable",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "DEPOSIT",
+            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
+            "variable": {}
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "REPLACEMENT",
+            "fixedAmount": {
+              "amount": "15.00"
+            },
+            "name": "Financial Institution Cheque Replacement"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "name": "Financial Institution Cheque"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "REPLACEMENT",
+            "fixedAmount": {
+              "amount": "100.00"
+            },
+            "name": "Card Replacement Overseas"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DEPOSIT",
+            "fixedAmount": {
+              "amount": "12.00"
+            },
+            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
           },
           {
             "currency": "AUD",
@@ -277,11 +277,11 @@
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
+            "feeType": "DISHONOUR",
             "fixedAmount": {
-              "amount": "10.00"
+              "amount": "9.00"
             },
-            "name": "Financial Institution Cheque"
+            "name": "Dishonour (Direct Debit and Cheque)"
           }
         ],
         "isTailored": false,
@@ -422,14 +422,13 @@
         ],
         "fees": [
           {
+            "additionalInfo": "Unascertainable",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DEPOSIT",
-            "fixedAmount": {
-              "amount": "12.00"
-            },
-            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
+            "feeMethodUType": "variable",
+            "feeType": "WITHDRAWAL",
+            "name": "Real Time Gross Settlements (RTGS) - Outward Third party financial institution fee",
+            "variable": {}
           },
           {
             "currency": "AUD",
@@ -442,6 +441,16 @@
             "name": "Visa Cash Advance Fee"
           },
           {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "name": "Financial Institution Cheque"
+          },
+          {
             "additionalInfo": " $60/hour (min $10/copy)",
             "currency": "AUD",
             "discounts": [],
@@ -449,36 +458,6 @@
             "feeType": "ENQUIRY",
             "name": "Document and Miscellaneous Service",
             "variable": {}
-          },
-          {
-            "additionalInfo": "Unascertainable",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "DEPOSIT",
-            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
-            "variable": {}
-          },
-          {
-            "additionalInfo": "When you send an RTGS",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
-            "fixedAmount": {
-              "amount": "30.00"
-            },
-            "name": "Real Time Gross Settlements (RTGS)"
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
-            "fixedAmount": {
-              "amount": "9.00"
-            },
-            "name": "Dishonour (Direct Debit and Cheque)"
           },
           {
             "currency": "AUD",
@@ -495,20 +474,30 @@
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
+            "feeType": "DEPOSIT",
             "fixedAmount": {
-              "amount": "15.00"
+              "amount": "12.00"
             },
-            "name": "Financial Institution Cheque Replacement"
+            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
           },
           {
             "additionalInfo": "Unascertainable",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "variable",
-            "feeType": "WITHDRAWAL",
-            "name": "Real Time Gross Settlements (RTGS) - Outward Third party financial institution fee",
+            "feeType": "DEPOSIT",
+            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
             "variable": {}
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "REPLACEMENT",
+            "fixedAmount": {
+              "amount": "15.00"
+            },
+            "name": "Financial Institution Cheque Replacement"
           },
           {
             "currency": "AUD",
@@ -524,11 +513,22 @@
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
+            "feeType": "DISHONOUR",
+            "fixedAmount": {
+              "amount": "9.00"
+            },
+            "name": "Dishonour (Direct Debit and Cheque)"
+          },
+          {
+            "additionalInfo": "When you send an RTGS",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
             "feeType": "WITHDRAWAL",
             "fixedAmount": {
-              "amount": "10.00"
+              "amount": "30.00"
             },
-            "name": "Financial Institution Cheque"
+            "name": "Real Time Gross Settlements (RTGS)"
           },
           {
             "currency": "AUD",
@@ -682,6 +682,15 @@
         ],
         "fees": [
           {
+            "additionalInfo": "Unascertainable",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "DEPOSIT",
+            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
+            "variable": {}
+          },
+          {
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
@@ -692,25 +701,24 @@
             "name": "Financial Institution Cheque"
           },
           {
-            "additionalInfo": "When you send an RTGS",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
+            "feeType": "REPLACEMENT",
             "fixedAmount": {
-              "amount": "30.00"
+              "amount": "15.00"
             },
-            "name": "Real Time Gross Settlements (RTGS)"
+            "name": "Financial Institution Cheque Replacement"
           },
           {
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "DEPOSIT",
+            "feeType": "CASH_ADVANCE",
             "fixedAmount": {
-              "amount": "12.00"
+              "amount": "5.00"
             },
-            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
+            "name": "Visa Cash Advance Fee"
           },
           {
             "currency": "AUD",
@@ -722,26 +730,6 @@
               "rate": "0.0300",
               "rateType": "TRANSACTION"
             }
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
-            "fixedAmount": {
-              "amount": "100.00"
-            },
-            "name": "Card Replacement Overseas"
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
-            "fixedAmount": {
-              "amount": "9.00"
-            },
-            "name": "Dishonour (Direct Debit and Cheque)"
           },
           {
             "currency": "AUD",
@@ -763,23 +751,35 @@
             "variable": {}
           },
           {
-            "additionalInfo": "Unascertainable",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "variable",
+            "feeMethodUType": "fixedAmount",
             "feeType": "DEPOSIT",
-            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
-            "variable": {}
+            "fixedAmount": {
+              "amount": "12.00"
+            },
+            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
+          },
+          {
+            "additionalInfo": "When you send an RTGS",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "30.00"
+            },
+            "name": "Real Time Gross Settlements (RTGS)"
           },
           {
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "CASH_ADVANCE",
+            "feeType": "REPLACEMENT",
             "fixedAmount": {
-              "amount": "5.00"
+              "amount": "100.00"
             },
-            "name": "Visa Cash Advance Fee"
+            "name": "Card Replacement Overseas"
           },
           {
             "additionalInfo": "Unascertainable",
@@ -794,11 +794,11 @@
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
+            "feeType": "DISHONOUR",
             "fixedAmount": {
-              "amount": "15.00"
+              "amount": "9.00"
             },
-            "name": "Financial Institution Cheque Replacement"
+            "name": "Dishonour (Direct Debit and Cheque)"
           }
         ],
         "isTailored": false,
@@ -829,24 +829,6 @@
         "depositRates": [
           {
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/interest-rates",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "VARIABLE",
-            "rate": "0.0100000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "minimumValue": "0.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/interest-rates",
             "additionalValue": "P3M",
             "applicabilityConditions": [],
             "applicationFrequency": "P1M",
@@ -858,6 +840,24 @@
               {
                 "applicabilityConditions": [],
                 "maximumValue": "99999999.99",
+                "minimumValue": "0.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/interest-rates",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0100000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
                 "minimumValue": "0.00",
                 "name": "Entire Balance",
                 "rateApplicationMethod": "WHOLE_BALANCE",
@@ -915,6 +915,15 @@
             "variable": {}
           },
           {
+            "additionalInfo": "Unascertainable",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "DEPOSIT",
+            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
+            "variable": {}
+          },
+          {
             "additionalInfo": "When you send an RTGS",
             "currency": "AUD",
             "discounts": [],
@@ -926,13 +935,14 @@
             "name": "Real Time Gross Settlements (RTGS)"
           },
           {
-            "additionalInfo": "Unascertainable",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "variable",
+            "feeMethodUType": "fixedAmount",
             "feeType": "DEPOSIT",
-            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
-            "variable": {}
+            "fixedAmount": {
+              "amount": "12.00"
+            },
+            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
           },
           {
             "additionalInfo": " $60/hour (min $10/copy)",
@@ -942,16 +952,6 @@
             "feeType": "ENQUIRY",
             "name": "Document and Miscellaneous Service",
             "variable": {}
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DEPOSIT",
-            "fixedAmount": {
-              "amount": "12.00"
-            },
-            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
           }
         ],
         "isTailored": false,
@@ -981,20 +981,21 @@
         "constraints": [],
         "depositRates": [
           {
-            "additionalInfo": "Standard interest is earned every calendar month that your smart saver account has maintained a positive balance. The standard variable rate applies to your entire balance, regardless of if the bonus conditions are met.",
+            "additionalInfo": "Bonus interest is paid on each portion of your balance within each strata (tier). This means that different rates of interest apply to different parts of your account balance. To qualify for bonus interest, you must grow your balance by any amount (excluding interest earned) from the first to the last day of the month and make no more than 2 withdrawals within the calendar month. If an account is closed, no bonus interest will be payable for the month of closure.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/interest-rates",
+            "additionalValue": "Grow balance and 2 or less withdrawals per month",
             "applicabilityConditions": [],
             "applicationFrequency": "P1M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
-            "depositRateType": "VARIABLE",
-            "rate": "0.0005000000",
+            "depositRateType": "BONUS",
+            "rate": "0.0495000000",
             "tiers": [
               {
                 "applicabilityConditions": [],
-                "minimumValue": "0.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
+                "minimumValue": "250000.00",
+                "name": "$250000 +",
+                "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               }
             ]
@@ -1021,22 +1022,20 @@
             ]
           },
           {
-            "additionalInfo": "Bonus interest is paid on each portion of your balance within each strata (tier). This means that different rates of interest apply to different parts of your account balance. To qualify for bonus interest, you must grow your balance by any amount (excluding interest earned) from the first to the last day of the month and make no more than 2 withdrawals within the calendar month. If an account is closed, no bonus interest will be payable for the month of closure.",
+            "additionalInfo": "Standard interest is earned every calendar month that your smart saver account has maintained a positive balance. The standard variable rate applies to your entire balance, regardless of if the bonus conditions are met.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/interest-rates",
-            "additionalValue": "Grow balance and 2 or less withdrawals per month",
             "applicabilityConditions": [],
             "applicationFrequency": "P1M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
-            "depositRateType": "BONUS",
-            "rate": "0.0495000000",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0005000000",
             "tiers": [
               {
                 "applicabilityConditions": [],
-                "maximumValue": "250000.00",
-                "minimumValue": "100000.00",
-                "name": "$100000 - $250000",
-                "rateApplicationMethod": "PER_TIER",
+                "minimumValue": "0.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
                 "unitOfMeasure": "DOLLAR"
               }
             ]
@@ -1075,8 +1074,9 @@
             "tiers": [
               {
                 "applicabilityConditions": [],
-                "minimumValue": "250000.00",
-                "name": "$250000 +",
+                "maximumValue": "250000.00",
+                "minimumValue": "100000.00",
+                "name": "$100000 - $250000",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -1153,21 +1153,13 @@
           {
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
-            "fixedAmount": {
-              "amount": "9.00"
-            },
-            "name": "Dishonour (Direct Debit and Cheque)"
-          },
-          {
-            "additionalInfo": " $60/hour (min $10/copy)",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "ENQUIRY",
-            "name": "Document and Miscellaneous Service",
-            "variable": {}
+            "feeMethodUType": "rateBased",
+            "feeType": "PURCHASE",
+            "name": "Foreign Currency Conversion",
+            "rateBased": {
+              "rate": "0.0300",
+              "rateType": "TRANSACTION"
+            }
           },
           {
             "currency": "AUD",
@@ -1183,11 +1175,52 @@
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
+            "feeType": "DISHONOUR",
             "fixedAmount": {
-              "amount": "5.00"
+              "amount": "9.00"
             },
-            "name": "Account Overdrawn"
+            "name": "Dishonour (Direct Debit and Cheque)"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DEPOSIT",
+            "fixedAmount": {
+              "amount": "12.00"
+            },
+            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "name": "Financial Institution Cheque"
+          },
+          {
+            "additionalInfo": "When you send an RTGS",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "30.00"
+            },
+            "name": "Real Time Gross Settlements (RTGS)"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "REPLACEMENT",
+            "fixedAmount": {
+              "amount": "100.00"
+            },
+            "name": "Card Replacement Overseas"
           },
           {
             "additionalInfo": "Unascertainable",
@@ -1209,36 +1242,6 @@
             "name": "Financial Institution Cheque Replacement"
           },
           {
-            "additionalInfo": "Unascertainable",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "DEPOSIT",
-            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
-            "variable": {}
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "rateBased",
-            "feeType": "PURCHASE",
-            "name": "Foreign Currency Conversion",
-            "rateBased": {
-              "rate": "0.0300",
-              "rateType": "TRANSACTION"
-            }
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "name": "Financial Institution Cheque"
-          },
-          {
             "additionalInfo": "2 free Branch Withdrawals per month",
             "currency": "AUD",
             "discounts": [],
@@ -1250,35 +1253,32 @@
             "name": "Branch Withdrawal"
           },
           {
-            "additionalInfo": "When you send an RTGS",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
+            "feeType": "EVENT",
             "fixedAmount": {
-              "amount": "30.00"
+              "amount": "5.00"
             },
-            "name": "Real Time Gross Settlements (RTGS)"
+            "name": "Account Overdrawn"
           },
           {
+            "additionalInfo": "Unascertainable",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "fixedAmount",
+            "feeMethodUType": "variable",
             "feeType": "DEPOSIT",
-            "fixedAmount": {
-              "amount": "12.00"
-            },
-            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
+            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
+            "variable": {}
           },
           {
+            "additionalInfo": " $60/hour (min $10/copy)",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
-            "fixedAmount": {
-              "amount": "100.00"
-            },
-            "name": "Card Replacement Overseas"
+            "feeMethodUType": "variable",
+            "feeType": "ENQUIRY",
+            "name": "Document and Miscellaneous Service",
+            "variable": {}
           }
         ],
         "isTailored": false,
@@ -1320,9 +1320,9 @@
             "tiers": [
               {
                 "applicabilityConditions": [],
-                "maximumValue": "250000.00",
-                "minimumValue": "100000.00",
-                "name": "$100000 - $250000",
+                "maximumValue": "100000.00",
+                "minimumValue": "50000.00",
+                "name": "$50000 - $100000",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -1362,9 +1362,9 @@
             "tiers": [
               {
                 "applicabilityConditions": [],
-                "maximumValue": "100000.00",
-                "minimumValue": "50000.00",
-                "name": "$50000 - $100000",
+                "maximumValue": "250000.00",
+                "minimumValue": "100000.00",
+                "name": "$100000 - $250000",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -1488,24 +1488,22 @@
             "name": "Dishonour (Direct Debit and Cheque)"
           },
           {
+            "additionalInfo": "Unascertainable",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "name": "Financial Institution Cheque"
+            "feeMethodUType": "variable",
+            "feeType": "DEPOSIT",
+            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
+            "variable": {}
           },
           {
+            "additionalInfo": "Unascertainable",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DEPOSIT",
-            "fixedAmount": {
-              "amount": "12.00"
-            },
-            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
+            "feeMethodUType": "variable",
+            "feeType": "WITHDRAWAL",
+            "name": "Real Time Gross Settlements (RTGS) - Outward Third party financial institution fee",
+            "variable": {}
           },
           {
             "additionalInfo": "When you send an RTGS",
@@ -1519,13 +1517,44 @@
             "name": "Real Time Gross Settlements (RTGS)"
           },
           {
-            "additionalInfo": "Unascertainable",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "DEPOSIT",
-            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
-            "variable": {}
+            "feeMethodUType": "fixedAmount",
+            "feeType": "REPLACEMENT",
+            "fixedAmount": {
+              "amount": "100.00"
+            },
+            "name": "Card Replacement Overseas"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "name": "Financial Institution Cheque"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "name": "Account Overdrawn"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "CASH_ADVANCE",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "name": "Visa Cash Advance Fee"
           },
           {
             "additionalInfo": " $60/hour (min $10/copy)",
@@ -1550,41 +1579,11 @@
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "CASH_ADVANCE",
+            "feeType": "DEPOSIT",
             "fixedAmount": {
-              "amount": "5.00"
+              "amount": "12.00"
             },
-            "name": "Visa Cash Advance Fee"
-          },
-          {
-            "additionalInfo": "2 free Branch Withdrawals per month",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
-            "fixedAmount": {
-              "amount": "3.00"
-            },
-            "name": "Branch Withdrawal"
-          },
-          {
-            "additionalInfo": "Unascertainable",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "WITHDRAWAL",
-            "name": "Real Time Gross Settlements (RTGS) - Outward Third party financial institution fee",
-            "variable": {}
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
-            "fixedAmount": {
-              "amount": "100.00"
-            },
-            "name": "Card Replacement Overseas"
+            "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
           },
           {
             "currency": "AUD",
@@ -1598,14 +1597,15 @@
             }
           },
           {
+            "additionalInfo": "2 free Branch Withdrawals per month",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
+            "feeType": "WITHDRAWAL",
             "fixedAmount": {
-              "amount": "5.00"
+              "amount": "3.00"
             },
-            "name": "Account Overdrawn"
+            "name": "Branch Withdrawal"
           }
         ],
         "isTailored": false,
@@ -1680,6 +1680,25 @@
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "VARIABLE",
+            "rate": "0.0205000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "minimumValue": "250000.00",
+                "name": "$250000 plus",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "Credit interest you earn is worked out as strata interest at the annual rate divided by 365 on the portion of the balance within each strata. It is paid to the account on the last day of each calendar month.",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/interest-rates",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
             "rate": "0.0001000000",
             "tiers": [
               {
@@ -1700,45 +1719,6 @@
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "VARIABLE",
-            "rate": "0.0200000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "50000.00",
-                "minimumValue": "10000.00",
-                "name": "$10000 - $49999",
-                "rateApplicationMethod": "PER_TIER",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "Credit interest you earn is worked out as strata interest at the annual rate divided by 365 on the portion of the balance within each strata. It is paid to the account on the last day of each calendar month.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/interest-rates",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "VARIABLE",
-            "rate": "0.0205000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "minimumValue": "250000.00",
-                "name": "$250000 plus",
-                "rateApplicationMethod": "PER_TIER",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "Credit interest you earn is worked out as strata interest at the annual rate divided by 365 on the portion of the balance within each strata. It is paid to the account on the last day of each calendar month.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/interest-rates",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "VARIABLE",
             "rate": "0.0205000000",
             "tiers": [
               {
@@ -1746,6 +1726,26 @@
                 "maximumValue": "250000.00",
                 "minimumValue": "50000.00",
                 "name": "$50000 - $249999",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "Credit interest you earn is worked out as strata interest at the annual rate divided by 365 on the portion of the balance within each strata. It is paid to the account on the last day of each calendar month.",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/interest-rates",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0200000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "50000.00",
+                "minimumValue": "10000.00",
+                "name": "$10000 - $49999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -1821,51 +1821,26 @@
         ],
         "fees": [
           {
+            "additionalInfo": "When you send an RTGS",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "CASH_ADVANCE",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "name": "Visa Cash Advance Fee"
-          },
-          {
-            "additionalInfo": "Unascertainable",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
             "feeType": "WITHDRAWAL",
-            "name": "Real Time Gross Settlements (RTGS) - Outward Third party financial institution fee",
-            "variable": {}
-          },
-          {
-            "additionalInfo": "Unascertainable",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "DEPOSIT",
-            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
-            "variable": {}
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
             "fixedAmount": {
-              "amount": "5.00"
+              "amount": "30.00"
             },
-            "name": "Account Overdrawn"
+            "name": "Real Time Gross Settlements (RTGS)"
           },
           {
-            "additionalInfo": "$60/hour (min $10/copy).",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "ENQUIRY",
-            "name": "Document and Miscellaneous Service",
-            "variable": {}
+            "feeMethodUType": "rateBased",
+            "feeType": "PURCHASE",
+            "name": "Foreign Currency Conversion",
+            "rateBased": {
+              "rate": "0.0300",
+              "rateType": "TRANSACTION"
+            }
           },
           {
             "currency": "AUD",
@@ -1878,15 +1853,62 @@
             "name": "Real Time Gross Settlements (RTGS) - Inward NPBS fee"
           },
           {
-            "additionalInfo": "When you send an RTGS",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
+            "feeType": "DISHONOUR",
             "fixedAmount": {
-              "amount": "30.00"
+              "amount": "9.00"
             },
-            "name": "Real Time Gross Settlements (RTGS)"
+            "name": "Dishonour (Direct Debit and Cheque)"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DEPOSIT",
+            "fixedAmount": {
+              "amount": "0.50"
+            },
+            "name": "Cheque Clearance"
+          },
+          {
+            "additionalInfo": "Unascertainable",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "WITHDRAWAL",
+            "name": "Real Time Gross Settlements (RTGS) - Outward Third party financial institution fee",
+            "variable": {}
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "CASH_ADVANCE",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "name": "Visa Cash Advance Fee"
+          },
+          {
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "REPLACEMENT",
+            "fixedAmount": {
+              "amount": "100.00"
+            },
+            "name": "Card Replacement Overseas"
+          },
+          {
+            "additionalInfo": "$60/hour (min $10/copy).",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "ENQUIRY",
+            "name": "Document and Miscellaneous Service",
+            "variable": {}
           },
           {
             "currency": "AUD",
@@ -1902,22 +1924,20 @@
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
+            "feeType": "EVENT",
             "fixedAmount": {
-              "amount": "9.00"
+              "amount": "5.00"
             },
-            "name": "Dishonour (Direct Debit and Cheque)"
+            "name": "Account Overdrawn"
           },
           {
+            "additionalInfo": "Unascertainable",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "rateBased",
-            "feeType": "PURCHASE",
-            "name": "Foreign Currency Conversion",
-            "rateBased": {
-              "rate": "0.0300",
-              "rateType": "TRANSACTION"
-            }
+            "feeMethodUType": "variable",
+            "feeType": "DEPOSIT",
+            "name": "Real Time Gross Settlements (RTGS) - Inward Third party financial institution fee",
+            "variable": {}
           },
           {
             "additionalInfo": "2 free per month, $10 after that",
@@ -1940,26 +1960,6 @@
               "amount": "3.00"
             },
             "name": "Branch Withdrawal"
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
-            "fixedAmount": {
-              "amount": "100.00"
-            },
-            "name": "Card Replacement Overseas"
-          },
-          {
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DEPOSIT",
-            "fixedAmount": {
-              "amount": "0.50"
-            },
-            "name": "Cheque Clearance"
           }
         ],
         "isTailored": false,
@@ -2041,6 +2041,25 @@
             "tiers": [
               {
                 "applicabilityConditions": [],
+                "maximumValue": "19999.00",
+                "minimumValue": "10000.00",
+                "name": "$10000 - $19999",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/business/business-banking-interest-rates",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0140000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
                 "maximumValue": "49999.00",
                 "minimumValue": "20000.00",
                 "name": "$20000 - $49999",
@@ -2063,6 +2082,25 @@
                 "maximumValue": "249999.00",
                 "minimumValue": "100000.00",
                 "name": "$100000 - $249999",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/business/business-banking-interest-rates",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "VARIABLE",
+            "rate": "0.0140000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999.00",
+                "minimumValue": "50000.00",
+                "name": "$50000 - $99999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -2098,25 +2136,6 @@
             "tiers": [
               {
                 "applicabilityConditions": [],
-                "maximumValue": "499999.00",
-                "minimumValue": "250000.00",
-                "name": "$250000 - $499999",
-                "rateApplicationMethod": "PER_TIER",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/business/business-banking-interest-rates",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "VARIABLE",
-            "rate": "0.0140000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
                 "maximumValue": "999999.00",
                 "minimumValue": "500000.00",
                 "name": "$500000 - $999999",
@@ -2136,28 +2155,9 @@
             "tiers": [
               {
                 "applicabilityConditions": [],
-                "maximumValue": "19999.00",
-                "minimumValue": "10000.00",
-                "name": "$10000 - $19999",
-                "rateApplicationMethod": "PER_TIER",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/business/business-banking-interest-rates",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "VARIABLE",
-            "rate": "0.0140000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999.00",
-                "minimumValue": "50000.00",
-                "name": "$50000 - $99999",
+                "maximumValue": "499999.00",
+                "minimumValue": "250000.00",
+                "name": "$250000 - $499999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -2267,6 +2267,74 @@
         ],
         "fees": [
           {
+            "additionalInfo": "Payable when you use your Visa Debit card to perform a transaction overseas or where a merchant processes the payment overseas (whether or not the payment is in Australian dollars). It is calculated as a percentage of the total transaction amount and is debited to your account.",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "rateBased",
+            "feeType": "PURCHASE",
+            "name": "Overseas Transaction Conversion Fee",
+            "rateBased": {
+              "rate": "0.0300",
+              "rateType": "TRANSACTION"
+            }
+          },
+          {
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DISHONOUR",
+            "fixedAmount": {
+              "amount": "17.50"
+            },
+            "name": "Dishonoured Cheque Fee"
+          },
+          {
+            "additionalInfo": "Payable when you request that we stop a cheque",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "name": "Stop Payment Fee"
+          },
+          {
+            "additionalInfo": "Payable when you request information from us, and your request is not covered by the document fee or certificate fee. $60.00 per hour spent by us to satisfy your request.",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "ENQUIRY",
+            "name": "Miscellaneous Service Fee",
+            "variable": {}
+          },
+          {
+            "additionalInfo": "Payable when we attempt to debit another account, but payment is dishonoured because there is not enough money to pay (the other account could be with us or another financial institution).",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DISHONOUR",
+            "fixedAmount": {
+              "amount": "12.50"
+            },
+            "name": "Direct Debit Dishonour Fee"
+          },
+          {
+            "additionalInfo": " $60/hour (min $10/copy)",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "ENQUIRY",
+            "name": "Document Fee",
+            "variable": {}
+          },
+          {
             "additionalInfo": "Payable when we issue you a deposit book.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
@@ -2283,78 +2351,11 @@
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
-            "fixedAmount": {
-              "amount": "17.50"
-            },
-            "name": "Dishonoured Cheque Fee"
-          },
-          {
-            "additionalInfo": "Payable when you deposit more than $50 worth of coins with us. $5.00 per 10 minutes spent by us counting coins. Minimum charge of $5.00 applies.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "DEPOSIT",
-            "name": "Excess Cash Deposit Fee",
-            "variable": {}
-          },
-          {
-            "additionalInfo": "Payable when you use your Visa Debit card to perform a transaction overseas or where a merchant processes the payment overseas (whether or not the payment is in Australian dollars). It is calculated as a percentage of the total transaction amount and is debited to your account.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "rateBased",
-            "feeType": "PURCHASE",
-            "name": "Overseas Transaction Conversion Fee",
-            "rateBased": {
-              "rate": "0.0300",
-              "rateType": "TRANSACTION"
-            }
-          },
-          {
-            "additionalInfo": "Payable when we attempt to debit another account, but payment is dishonoured because there is not enough money to pay (the other account could be with us or another financial institution).",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
-            "fixedAmount": {
-              "amount": "12.50"
-            },
-            "name": "Direct Debit Dishonour Fee"
-          },
-          {
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
-            "fixedAmount": {
-              "amount": "17.50"
-            },
-            "name": "Account Overdrawn"
-          },
-          {
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
             "feeType": "REPLACEMENT",
             "fixedAmount": {
               "amount": "15.00"
             },
             "name": "Financial Institution Cheque Replacement"
-          },
-          {
-            "additionalInfo": "Payable when you request information from us, and your request is not covered by the document fee or certificate fee. $60.00 per hour spent by us to satisfy your request.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "ENQUIRY",
-            "name": "Miscellaneous Service Fee",
-            "variable": {}
           },
           {
             "additionalInfo": "Payable each time any of the following transactions occur: a) a cheque you wrote is presented for payment; or b) a deposit is made by you or another person into your account over the counter at one of our branches; or c) a cheque is deposited by you or another person into your account; or d) you or another person transfers funds into your account from another NPBS account, where this was arranged over the counter at one of our branches or where we are asked to arrange this. 2 free Branch transactions per month.",
@@ -2369,6 +2370,18 @@
             "name": "Transaction Fee"
           },
           {
+            "additionalInfo": "Applies to cash advances performed using the card via ATM, at a branch or other financial institution, or by internet banking. ",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "CASH_ADVANCE",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "name": "Visa Cash Advance Fee"
+          },
+          {
             "additionalInfo": "Payable each time you request a Newcastle Permanent cheque.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
@@ -2381,35 +2394,13 @@
             "name": "Financial Institution Cheque"
           },
           {
-            "additionalInfo": "Payable when you request that we stop a cheque",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "name": "Stop Payment Fee"
-          },
-          {
-            "additionalInfo": " $60/hour (min $10/copy)",
+            "additionalInfo": "Payable when you deposit more than $50 worth of coins with us. $5.00 per 10 minutes spent by us counting coins. Minimum charge of $5.00 applies.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "variable",
-            "feeType": "ENQUIRY",
-            "name": "Document Fee",
-            "variable": {}
-          },
-          {
-            "additionalInfo": "Payable when you request a Certificate of Balance or Audit Certificate. $60/hour (min $10/copy).",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "ENQUIRY",
-            "name": "Certificate Fee",
+            "feeType": "DEPOSIT",
+            "name": "Excess Cash Deposit Fee",
             "variable": {}
           },
           {
@@ -2425,6 +2416,27 @@
             "name": "Withdrawal Fee"
           },
           {
+            "additionalInfo": "Payable when you request a Certificate of Balance or Audit Certificate. $60/hour (min $10/copy).",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "ENQUIRY",
+            "name": "Certificate Fee",
+            "variable": {}
+          },
+          {
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "17.50"
+            },
+            "name": "Account Overdrawn"
+          },
+          {
             "additionalInfo": "Payable when we debit an account at another financial institution at your request.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
@@ -2435,18 +2447,6 @@
               "amount": "0.70"
             },
             "name": "Direct Debit Request Fee"
-          },
-          {
-            "additionalInfo": "Applies to cash advances performed using the card via ATM, at a branch or other financial institution, or by internet banking. ",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "CASH_ADVANCE",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "name": "Visa Cash Advance Fee"
           }
         ],
         "isTailored": false,
@@ -2528,6 +2528,13 @@
             "tiers": [
               {
                 "applicabilityConditions": [],
+                "minimumValue": "100000.00",
+                "name": "$100000 plus",
+                "rateApplicationMethod": "PER_TIER",
+                "unitOfMeasure": "DOLLAR"
+              },
+              {
+                "applicabilityConditions": [],
                 "maximumValue": "100000.00",
                 "minimumValue": "50000.00",
                 "name": "$50000 - $99999",
@@ -2536,9 +2543,9 @@
               },
               {
                 "applicabilityConditions": [],
-                "maximumValue": "10000.00",
-                "minimumValue": "2000.00",
-                "name": "$2000 - $9999",
+                "maximumValue": "50000.00",
+                "minimumValue": "20000.00",
+                "name": "$20000 - $49999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               },
@@ -2552,8 +2559,9 @@
               },
               {
                 "applicabilityConditions": [],
-                "minimumValue": "100000.00",
-                "name": "$100000 plus",
+                "maximumValue": "10000.00",
+                "minimumValue": "2000.00",
+                "name": "$2000 - $9999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               },
@@ -2562,14 +2570,6 @@
                 "maximumValue": "2000.00",
                 "minimumValue": "0.00",
                 "name": "0 - 2000",
-                "rateApplicationMethod": "PER_TIER",
-                "unitOfMeasure": "DOLLAR"
-              },
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "50000.00",
-                "minimumValue": "20000.00",
-                "name": "$20000 - $49999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -2665,7 +2665,6 @@
         ],
         "fees": [
           {
-            "additionalInfo": "Payable when your account becomes overdrawn beyond your overdraft limit.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
@@ -2674,20 +2673,41 @@
             "fixedAmount": {
               "amount": "17.50"
             },
-            "name": "Overdraft Excess Fee"
+            "name": "Account Overdrawn"
           },
           {
-            "additionalInfo": "Payable when you use your Visa Debit card to perform a transaction overseas or where a merchant processes the payment overseas (whether or not the payment is in Australian dollars). It is calculated as a percentage of the total transaction amount and is debited to your account.",
+            "additionalInfo": "Payable each time you request a Newcastle Permanent cheque.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "rateBased",
-            "feeType": "PURCHASE",
-            "name": "Overseas Transaction Conversion Fee",
-            "rateBased": {
-              "rate": "0.0300",
-              "rateType": "TRANSACTION"
-            }
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "4.00"
+            },
+            "name": "Financial Institution Cheque"
+          },
+          {
+            "additionalInfo": "Payable each time a withdrawal is made from your account, where you arrange this over the counter from one of our branches. 40 free Branch transactions per month. If the minimum balance of your account for each day of a month (other than the month in which you open the account) is $50,000 or more, then you will receive 60 free transactions for that month.",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "1.75"
+            },
+            "name": "Withdrawal Fee"
+          },
+          {
+            "additionalInfo": " $60/hour (min $10/copy)",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "ENQUIRY",
+            "name": "Document Fee",
+            "variable": {}
           },
           {
             "additionalInfo": "Applies to cash advances performed using the card via ATM, at a branch or other financial institution, or by internet banking. ",
@@ -2702,17 +2722,19 @@
             "name": "Visa Cash Advance Fee"
           },
           {
+            "additionalInfo": "Payable when we attempt to debit another account, but payment is dishonoured because there is not enough money to pay (the other account could be with us or another financial institution).",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
+            "feeType": "DISHONOUR",
             "fixedAmount": {
-              "amount": "15.00"
+              "amount": "12.50"
             },
-            "name": "Financial Institution Cheque Replacement"
+            "name": "Direct Debit Dishonour Fee"
           },
           {
+            "additionalInfo": "Payable when your account becomes overdrawn beyond your overdraft limit.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
@@ -2721,41 +2743,19 @@
             "fixedAmount": {
               "amount": "17.50"
             },
-            "name": "Account Overdrawn"
+            "name": "Overdraft Excess Fee"
           },
           {
-            "additionalInfo": "Payable when we issue you a deposit book.",
+            "additionalInfo": "Payable when we debit an account at another financial institution at your request.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
+            "feeType": "DEPOSIT",
             "fixedAmount": {
-              "amount": "8.50"
+              "amount": "0.70"
             },
-            "name": "Deposit Book Fee"
-          },
-          {
-            "additionalInfo": "Payable each time any of the following transactions occur: a) a cheque you wrote is presented for payment; or b) a deposit is made by you or another person into your account over the counter at one of our branches; or c) a cheque is deposited by you or another person into your account; or d) you or another person transfers funds into your account from another NPBS account, where this was arranged over the counter at one of our branches or where we are asked to arrange this. 40 free Branch transactions per month. If the minimum balance of your account for each day of a month (other than the month in which you open the account) is $50,000 or more, then you will receive 60 free transactions for that month.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "TRANSACTION",
-            "fixedAmount": {
-              "amount": "0.50"
-            },
-            "name": "Transaction Fee"
-          },
-          {
-            "additionalInfo": "Payable when you request information from us, and your request is not covered by the document fee or certificate fee. $60.00 per hour spent by us to satisfy your request.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "ENQUIRY",
-            "name": "Miscellaneous Service Fee",
-            "variable": {}
+            "name": "Direct Debit Request Fee"
           },
           {
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
@@ -2783,83 +2783,17 @@
             "name": "Account Keeping Fee"
           },
           {
-            "additionalInfo": "Payable each time a withdrawal is made from your account, where you arrange this over the counter from one of our branches. 40 free Branch transactions per month. If the minimum balance of your account for each day of a month (other than the month in which you open the account) is $50,000 or more, then you will receive 60 free transactions for that month.",
+            "additionalInfo": "Payable when you use your Visa Debit card to perform a transaction overseas or where a merchant processes the payment overseas (whether or not the payment is in Australian dollars). It is calculated as a percentage of the total transaction amount and is debited to your account.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
-            "fixedAmount": {
-              "amount": "1.75"
-            },
-            "name": "Withdrawal Fee"
-          },
-          {
-            "additionalInfo": "Payable each time you request a Newcastle Permanent cheque.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
-            "fixedAmount": {
-              "amount": "4.00"
-            },
-            "name": "Financial Institution Cheque"
-          },
-          {
-            "additionalInfo": "Payable when we debit an account at another financial institution at your request.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DEPOSIT",
-            "fixedAmount": {
-              "amount": "0.70"
-            },
-            "name": "Direct Debit Request Fee"
-          },
-          {
-            "additionalInfo": "Payable when we attempt to debit another account, but payment is dishonoured because there is not enough money to pay (the other account could be with us or another financial institution).",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
-            "fixedAmount": {
-              "amount": "12.50"
-            },
-            "name": "Direct Debit Dishonour Fee"
-          },
-          {
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
-            "fixedAmount": {
-              "amount": "17.50"
-            },
-            "name": "Dishonoured Cheque Fee"
-          },
-          {
-            "additionalInfo": "Payable when you deposit more than $50 worth of coins with us. $5.00 per 10 minutes spent by us counting coins. Minimum charge of $5.00 applies.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "DEPOSIT",
-            "name": "Excess Cash Deposit Fee",
-            "variable": {}
-          },
-          {
-            "additionalInfo": "Payable when you request a Certificate of Balance or Audit Certificate. $60/hour (min $10/copy).",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "ENQUIRY",
-            "name": "Certificate Fee",
-            "variable": {}
+            "feeMethodUType": "rateBased",
+            "feeType": "PURCHASE",
+            "name": "Overseas Transaction Conversion Fee",
+            "rateBased": {
+              "rate": "0.0300",
+              "rateType": "TRANSACTION"
+            }
           },
           {
             "additionalInfo": "Payable when you request that we stop a cheque",
@@ -2874,14 +2808,80 @@
             "name": "Stop Payment Fee"
           },
           {
-            "additionalInfo": " $60/hour (min $10/copy)",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DISHONOUR",
+            "fixedAmount": {
+              "amount": "17.50"
+            },
+            "name": "Dishonoured Cheque Fee"
+          },
+          {
+            "additionalInfo": "Payable each time any of the following transactions occur: a) a cheque you wrote is presented for payment; or b) a deposit is made by you or another person into your account over the counter at one of our branches; or c) a cheque is deposited by you or another person into your account; or d) you or another person transfers funds into your account from another NPBS account, where this was arranged over the counter at one of our branches or where we are asked to arrange this. 40 free Branch transactions per month. If the minimum balance of your account for each day of a month (other than the month in which you open the account) is $50,000 or more, then you will receive 60 free transactions for that month.",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "TRANSACTION",
+            "fixedAmount": {
+              "amount": "0.50"
+            },
+            "name": "Transaction Fee"
+          },
+          {
+            "additionalInfo": "Payable when you request information from us, and your request is not covered by the document fee or certificate fee. $60.00 per hour spent by us to satisfy your request.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "variable",
             "feeType": "ENQUIRY",
-            "name": "Document Fee",
+            "name": "Miscellaneous Service Fee",
             "variable": {}
+          },
+          {
+            "additionalInfo": "Payable when you deposit more than $50 worth of coins with us. $5.00 per 10 minutes spent by us counting coins. Minimum charge of $5.00 applies.",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "DEPOSIT",
+            "name": "Excess Cash Deposit Fee",
+            "variable": {}
+          },
+          {
+            "additionalInfo": "Payable when we issue you a deposit book.",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "8.50"
+            },
+            "name": "Deposit Book Fee"
+          },
+          {
+            "additionalInfo": "Payable when you request a Certificate of Balance or Audit Certificate. $60/hour (min $10/copy).",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "ENQUIRY",
+            "name": "Certificate Fee",
+            "variable": {}
+          },
+          {
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "REPLACEMENT",
+            "fixedAmount": {
+              "amount": "15.00"
+            },
+            "name": "Financial Institution Cheque Replacement"
           }
         ],
         "isTailored": false,
@@ -2963,17 +2963,17 @@
             "tiers": [
               {
                 "applicabilityConditions": [],
-                "maximumValue": "50000.00",
-                "minimumValue": "20000.00",
-                "name": "$20000 - $49999",
+                "maximumValue": "100000.00",
+                "minimumValue": "50000.00",
+                "name": "$50000 - $99999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               },
               {
                 "applicabilityConditions": [],
-                "maximumValue": "20000.00",
-                "minimumValue": "10000.00",
-                "name": "$10000 - $19999",
+                "maximumValue": "50000.00",
+                "minimumValue": "20000.00",
+                "name": "$20000 - $49999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               },
@@ -2994,17 +2994,17 @@
               },
               {
                 "applicabilityConditions": [],
-                "maximumValue": "100000.00",
-                "minimumValue": "50000.00",
-                "name": "$50000 - $99999",
+                "maximumValue": "10000.00",
+                "minimumValue": "2000.00",
+                "name": "$2000 - $9999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               },
               {
                 "applicabilityConditions": [],
-                "maximumValue": "10000.00",
-                "minimumValue": "2000.00",
-                "name": "$2000 - $9999",
+                "maximumValue": "20000.00",
+                "minimumValue": "10000.00",
+                "name": "$10000 - $19999",
                 "rateApplicationMethod": "PER_TIER",
                 "unitOfMeasure": "DOLLAR"
               }
@@ -3096,84 +3096,14 @@
         ],
         "fees": [
           {
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "REPLACEMENT",
-            "fixedAmount": {
-              "amount": "15.00"
-            },
-            "name": "Financial Institution Cheque Replacement"
-          },
-          {
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
-            "fixedAmount": {
-              "amount": "17.50"
-            },
-            "name": "Account Overdrawn"
-          },
-          {
-            "additionalInfo": "Payable when we debit an account at another financial institution at your request.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DEPOSIT",
-            "fixedAmount": {
-              "amount": "0.70"
-            },
-            "name": "Direct Debit Request Fee"
-          },
-          {
-            "additionalInfo": "Applies to cash advances performed using the card via ATM, at a branch or other financial institution, or by internet banking. ",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "CASH_ADVANCE",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "name": "Visa Cash Advance Fee"
-          },
-          {
-            "additionalInfo": "Payable when you request that we stop a cheque",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "name": "Stop Payment Fee"
-          },
-          {
-            "additionalInfo": "Payable when you request a Certificate of Balance or Audit Certificate. $60/hour (min $10/copy).",
+            "additionalInfo": "Payable when you request information from us, and your request is not covered by the document fee or certificate fee. $60.00 per hour spent by us to satisfy your request.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "variable",
             "feeType": "ENQUIRY",
-            "name": "Certificate Fee",
+            "name": "Miscellaneous Service Fee",
             "variable": {}
-          },
-          {
-            "additionalInfo": "Payable each time a withdrawal is made from your account, where you arrange this over the counter from one of our branches. 40 free Branch transactions per month. If the minimum balance of your account for each day of a month (other than the month in which you open the account) is $50,000 or more, then you will receive 60 free transactions for that month.",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
-            "fixedAmount": {
-              "amount": "1.75"
-            },
-            "name": "Withdrawal Fee"
           },
           {
             "additionalInfo": "Payable when you use your Visa Debit card to perform a transaction overseas or where a merchant processes the payment overseas (whether or not the payment is in Australian dollars). It is calculated as a percentage of the total transaction amount and is debited to your account.",
@@ -3189,26 +3119,63 @@
             }
           },
           {
-            "additionalInfo": "Payable when we attempt to debit another account, but payment is dishonoured because there is not enough money to pay (the other account could be with us or another financial institution).",
+            "additionalInfo": "Payable when we debit an account at another financial institution at your request.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
+            "feeType": "DEPOSIT",
             "fixedAmount": {
-              "amount": "12.50"
+              "amount": "0.70"
             },
-            "name": "Direct Debit Dishonour Fee"
+            "name": "Direct Debit Request Fee"
           },
           {
-            "additionalInfo": " $60/hour (min $10/copy)",
+            "additionalInfo": "Payable each time a withdrawal is made from your account, where you arrange this over the counter from one of our branches. 40 free Branch transactions per month. If the minimum balance of your account for each day of a month (other than the month in which you open the account) is $50,000 or more, then you will receive 60 free transactions for that month.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "ENQUIRY",
-            "name": "Document Fee",
-            "variable": {}
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "1.75"
+            },
+            "name": "Withdrawal Fee"
+          },
+          {
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "17.50"
+            },
+            "name": "Account Overdrawn"
+          },
+          {
+            "additionalInfo": "Payable when we issue you a deposit book.",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "8.50"
+            },
+            "name": "Deposit Book Fee"
+          },
+          {
+            "additionalInfo": "Applies to cash advances performed using the card via ATM, at a branch or other financial institution, or by internet banking. ",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "CASH_ADVANCE",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "name": "Visa Cash Advance Fee"
           },
           {
             "additionalInfo": "Payable each time any of the following transactions occur: a) a cheque you wrote is presented for payment; or b) a deposit is made by you or another person into your account over the counter at one of our branches; or c) a cheque is deposited by you or another person into your account; or d) you or another person transfers funds into your account from another NPBS account, where this was arranged over the counter at one of our branches or where we are asked to arrange this. 40 free Branch transactions per month. If the minimum balance of your account for each day of a month (other than the month in which you open the account) is $50,000 or more, then you will receive 60 free transactions for that month.",
@@ -3223,6 +3190,18 @@
             "name": "Transaction Fee"
           },
           {
+            "additionalInfo": "Payable when you request that we stop a cheque",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "EVENT",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "name": "Stop Payment Fee"
+          },
+          {
             "additionalInfo": "Payable when you deposit more than $50 worth of coins with us. $5.00 per 10 minutes spent by us counting coins. Minimum charge of $5.00 applies.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
@@ -3230,6 +3209,39 @@
             "feeMethodUType": "variable",
             "feeType": "DEPOSIT",
             "name": "Excess Cash Deposit Fee",
+            "variable": {}
+          },
+          {
+            "additionalInfo": "Payable when we attempt to debit another account, but payment is dishonoured because there is not enough money to pay (the other account could be with us or another financial institution).",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DISHONOUR",
+            "fixedAmount": {
+              "amount": "12.50"
+            },
+            "name": "Direct Debit Dishonour Fee"
+          },
+          {
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "fixedAmount",
+            "feeType": "DISHONOUR",
+            "fixedAmount": {
+              "amount": "17.50"
+            },
+            "name": "Dishonoured Cheque Fee"
+          },
+          {
+            "additionalInfo": "Payable when you request a Certificate of Balance or Audit Certificate. $60/hour (min $10/copy).",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+            "currency": "AUD",
+            "discounts": [],
+            "feeMethodUType": "variable",
+            "feeType": "ENQUIRY",
+            "name": "Certificate Fee",
             "variable": {}
           },
           {
@@ -3245,37 +3257,25 @@
             "name": "Financial Institution Cheque"
           },
           {
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
-            "currency": "AUD",
-            "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "DISHONOUR",
-            "fixedAmount": {
-              "amount": "17.50"
-            },
-            "name": "Dishonoured Cheque Fee"
-          },
-          {
-            "additionalInfo": "Payable when you request information from us, and your request is not covered by the document fee or certificate fee. $60.00 per hour spent by us to satisfy your request.",
+            "additionalInfo": " $60/hour (min $10/copy)",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "variable",
             "feeType": "ENQUIRY",
-            "name": "Miscellaneous Service Fee",
+            "name": "Document Fee",
             "variable": {}
           },
           {
-            "additionalInfo": "Payable when we issue you a deposit book.",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
             "currency": "AUD",
             "discounts": [],
             "feeMethodUType": "fixedAmount",
-            "feeType": "EVENT",
+            "feeType": "REPLACEMENT",
             "fixedAmount": {
-              "amount": "8.50"
+              "amount": "15.00"
             },
-            "name": "Deposit Book Fee"
+            "name": "Financial Institution Cheque Replacement"
           }
         ],
         "isTailored": false,
@@ -3314,15 +3314,15 @@
         ],
         "depositRates": [
           {
-            "additionalInfo": "5 years Interest paid half-yearly",
+            "additionalInfo": "3 years Interest paid quarterly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P5Y",
+            "additionalValue": "P3Y",
             "applicabilityConditions": [],
-            "applicationFrequency": "P6M",
+            "applicationFrequency": "P3M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
-            "rate": "0.0345000000",
+            "rate": "0.0365000000",
             "tiers": [
               {
                 "applicabilityConditions": [],
@@ -3335,9 +3335,51 @@
             ]
           },
           {
-            "additionalInfo": "4 years Interest paid annually",
+            "additionalInfo": "76 - 105 days Interest paid monthly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P4Y",
+            "additionalValue": "P76D - P105D",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0440000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "106 - 135 days Interest paid monthly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P106D - P135D",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0365000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "5 years Interest paid annually",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P5Y",
             "applicabilityConditions": [],
             "applicationFrequency": "P1Y",
             "applicationType": "PERIODIC",
@@ -3356,15 +3398,15 @@
             ]
           },
           {
-            "additionalInfo": "2 years Interest paid annually",
+            "additionalInfo": "256 - 285 days Interest paid monthly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P2Y",
+            "additionalValue": "P256D - P285D",
             "applicabilityConditions": [],
-            "applicationFrequency": "P1Y",
+            "applicationFrequency": "P1M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
-            "rate": "0.0425000000",
+            "rate": "0.0350000000",
             "tiers": [
               {
                 "applicabilityConditions": [],
@@ -3377,11 +3419,134 @@
             ]
           },
           {
-            "additionalInfo": "1 year Interest paid half-yearly",
+            "additionalInfo": "316 - 345 days  Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P316D - P345D",
+            "applicabilityConditions": [],
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0360000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "4 years Interest paid quarterly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P4Y",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P3M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0345000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "166 - 195 days  Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P166D - P195D",
+            "applicabilityConditions": [],
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0510000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "136 - 165 days Interest paid monthly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P136D - P165D ",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0365000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "4 years Interest paid monthly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P4Y",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0345000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "196 - 225 days  Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P196D - P225D",
+            "applicabilityConditions": [],
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0560000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "1 year Interest paid quarterly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
             "additionalValue": "P1Y",
             "applicabilityConditions": [],
-            "applicationFrequency": "P6M",
+            "applicationFrequency": "P3M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
@@ -3418,11 +3583,11 @@
             ]
           },
           {
-            "additionalInfo": "5 years Interest paid monthly",
+            "additionalInfo": "5 years Interest paid half-yearly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
             "additionalValue": "P5Y",
             "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
+            "applicationFrequency": "P6M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
@@ -3460,15 +3625,15 @@
             ]
           },
           {
-            "additionalInfo": "226 - 255 days Interest paid monthly",
+            "additionalInfo": "3 years Interest paid half-yearly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P226D - P255D",
+            "additionalValue": "P3Y",
             "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
+            "applicationFrequency": "P6M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
-            "rate": "0.0350000000",
+            "rate": "0.0365000000",
             "tiers": [
               {
                 "applicabilityConditions": [],
@@ -3481,14 +3646,35 @@
             ]
           },
           {
-            "additionalInfo": "256 - 285 days  Interest paid at maturity",
+            "additionalInfo": "1 year Interest paid half-yearly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P256D - P285D",
+            "additionalValue": "P1Y",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P6M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0540000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "21 - 45 days Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P21D - P45D",
             "applicabilityConditions": [],
             "applicationType": "MATURITY",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
-            "rate": "0.0360000000",
+            "rate": "0.0100000000",
             "tiers": [
               {
                 "applicabilityConditions": [],
@@ -3506,69 +3692,6 @@
             "additionalValue": "P2Y",
             "applicabilityConditions": [],
             "applicationFrequency": "P3M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0415000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "196 - 225 days Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P196D - P225D",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0550000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "3 years Interest paid quarterly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P3Y",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P3M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0365000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "2 years Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P2Y",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
@@ -3606,47 +3729,6 @@
             ]
           },
           {
-            "additionalInfo": "21 - 45 days Interest paid at maturity",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P21D - P45D",
-            "applicabilityConditions": [],
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0100000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "316 - 345 days Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P316D - P345D",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0350000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
             "additionalInfo": "286 - 315 days Interest paid monthly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
             "additionalValue": "P286D - P315D",
@@ -3656,314 +3738,6 @@
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
             "rate": "0.0350000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "166 - 195 days  Interest paid at maturity",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P166D - P195D",
-            "applicabilityConditions": [],
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0510000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "256 - 285 days Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P256D - P285D",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0350000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "3 years Interest paid half-yearly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P3Y",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P6M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0365000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "226 - 255 days  Interest paid at maturity",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P226D - P255D",
-            "applicabilityConditions": [],
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0360000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "1 year Interest paid quarterly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P1Y",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P3M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0540000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "346 - 385 days Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P346D - P385D",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0540000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "46 - 75 days Interest paid at maturity",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P46D - P75D",
-            "applicabilityConditions": [],
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0100000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "3 years Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P3Y",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0365000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "106 - 135 days Interest paid at maturity",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P106D - P135D",
-            "applicabilityConditions": [],
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0375000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "166 - 195 days Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P166D - P195D",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0500000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "76 - 105 days Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P76D - P105D",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0440000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "286 - 315 days  Interest paid at maturity",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P286D - P315D",
-            "applicabilityConditions": [],
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0360000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "106 - 135 days Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P106D - P135D",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0365000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "136 - 165 days  Interest paid at maturity",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P136D - P165D",
-            "applicabilityConditions": [],
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0375000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "346 - 385 days Interest paid at maturity",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P346D - P385D",
-            "applicabilityConditions": [],
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0550000000",
             "tiers": [
               {
                 "applicabilityConditions": [],
@@ -3997,9 +3771,9 @@
             ]
           },
           {
-            "additionalInfo": "4 years Interest paid monthly",
+            "additionalInfo": "5 years Interest paid monthly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P4Y",
+            "additionalValue": "P5Y",
             "applicabilityConditions": [],
             "applicationFrequency": "P1M",
             "applicationType": "PERIODIC",
@@ -4018,9 +3792,50 @@
             ]
           },
           {
-            "additionalInfo": "316 - 345 days  Interest paid at maturity",
+            "additionalInfo": "106 - 135 days Interest paid at maturity",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P316D - P345D",
+            "additionalValue": "P106D - P135D",
+            "applicabilityConditions": [],
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0375000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "2 years Interest paid annually",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P2Y",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1Y",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0425000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "226 - 255 days  Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P226D - P255D",
             "applicabilityConditions": [],
             "applicationType": "MATURITY",
             "calculationFrequency": "P1D",
@@ -4038,77 +3853,15 @@
             ]
           },
           {
-            "additionalInfo": "5 years Interest paid annually",
+            "additionalInfo": "226 - 255 days Interest paid monthly",
             "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P5Y",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P1Y",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0355000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "136 - 165 days Interest paid monthly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P136D - P165D ",
+            "additionalValue": "P226D - P255D",
             "applicabilityConditions": [],
             "applicationFrequency": "P1M",
             "applicationType": "PERIODIC",
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
-            "rate": "0.0365000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "4 years Interest paid quarterly",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P4Y",
-            "applicabilityConditions": [],
-            "applicationFrequency": "P3M",
-            "applicationType": "PERIODIC",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0345000000",
-            "tiers": [
-              {
-                "applicabilityConditions": [],
-                "maximumValue": "99999999.99",
-                "minimumValue": "1000.00",
-                "name": "Entire Balance",
-                "rateApplicationMethod": "WHOLE_BALANCE",
-                "unitOfMeasure": "DOLLAR"
-              }
-            ]
-          },
-          {
-            "additionalInfo": "196 - 225 days  Interest paid at maturity",
-            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
-            "additionalValue": "P196D - P225D",
-            "applicabilityConditions": [],
-            "applicationType": "MATURITY",
-            "calculationFrequency": "P1D",
-            "depositRateType": "FIXED",
-            "rate": "0.0560000000",
+            "rate": "0.0350000000",
             "tiers": [
               {
                 "applicabilityConditions": [],
@@ -4130,6 +3883,253 @@
             "calculationFrequency": "P1D",
             "depositRateType": "FIXED",
             "rate": "0.0345000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "46 - 75 days Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P46D - P75D",
+            "applicabilityConditions": [],
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0100000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "166 - 195 days Interest paid monthly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P166D - P195D",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0500000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "316 - 345 days Interest paid monthly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P316D - P345D",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0350000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "4 years Interest paid annually",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P4Y",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1Y",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0355000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "136 - 165 days  Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P136D - P165D",
+            "applicabilityConditions": [],
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0375000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "346 - 385 days Interest paid monthly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P346D - P385D",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0540000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "196 - 225 days Interest paid monthly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P196D - P225D",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0550000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "346 - 385 days Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P346D - P385D",
+            "applicabilityConditions": [],
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0550000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "3 years Interest paid monthly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P3Y",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0365000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "256 - 285 days  Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P256D - P285D",
+            "applicabilityConditions": [],
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0360000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "286 - 315 days  Interest paid at maturity",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P286D - P315D",
+            "applicabilityConditions": [],
+            "applicationType": "MATURITY",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0360000000",
+            "tiers": [
+              {
+                "applicabilityConditions": [],
+                "maximumValue": "99999999.99",
+                "minimumValue": "1000.00",
+                "name": "Entire Balance",
+                "rateApplicationMethod": "WHOLE_BALANCE",
+                "unitOfMeasure": "DOLLAR"
+              }
+            ]
+          },
+          {
+            "additionalInfo": "2 years Interest paid monthly",
+            "additionalInfoUri": "https://www.newcastlepermanent.com.au/personal/term-deposit",
+            "additionalValue": "P2Y",
+            "applicabilityConditions": [],
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC",
+            "calculationFrequency": "P1D",
+            "depositRateType": "FIXED",
+            "rate": "0.0415000000",
             "tiers": [
               {
                 "applicabilityConditions": [],
@@ -4175,13 +4175,15 @@
         ],
         "fees": [
           {
-            "additionalInfo": " $60/hour (min $10/copy)",
+            "additionalInfo": "When you send an RTGS",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "variable",
-            "feeType": "ENQUIRY",
-            "name": "Document and Miscellaneous Service",
-            "variable": {}
+            "feeMethodUType": "fixedAmount",
+            "feeType": "WITHDRAWAL",
+            "fixedAmount": {
+              "amount": "30.00"
+            },
+            "name": "Real Time Gross Settlements (RTGS)"
           },
           {
             "currency": "AUD",
@@ -4194,15 +4196,13 @@
             "name": "Financial Institution Cheque Replacement"
           },
           {
-            "additionalInfo": "When you send an RTGS",
+            "additionalInfo": " $60/hour (min $10/copy)",
             "currency": "AUD",
             "discounts": [],
-            "feeMethodUType": "fixedAmount",
-            "feeType": "WITHDRAWAL",
-            "fixedAmount": {
-              "amount": "30.00"
-            },
-            "name": "Real Time Gross Settlements (RTGS)"
+            "feeMethodUType": "variable",
+            "feeType": "ENQUIRY",
+            "name": "Document and Miscellaneous Service",
+            "variable": {}
           }
         ],
         "isTailored": false,

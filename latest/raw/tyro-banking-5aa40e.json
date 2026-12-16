@@ -47,22 +47,7 @@
         "brandName": "Tyro Banking",
         "constraints": [
           {
-            "additionalInfo": "Daily domestic single card transaction limit of $20,000.",
-            "additionalValue": "20000.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "You can hold a maximum of 10 accounts for this product.",
-            "additionalValue": "10.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "Maximum number of transactions per day is 50.",
-            "additionalValue": "50.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "International single card transaction limit of $20,000.",
+            "additionalInfo": "Maximum single transaction limit of $20,000.",
             "additionalValue": "20000.00",
             "constraintType": "MAX_LIMIT"
           },
@@ -72,13 +57,18 @@
             "constraintType": "MAX_LIMIT"
           },
           {
-            "additionalInfo": "Minimum single transaction limit of $0.01.",
-            "additionalValue": "0.01",
-            "constraintType": "MIN_LIMIT"
+            "additionalInfo": "You can hold a maximum of 10 accounts for this product.",
+            "additionalValue": "10.00",
+            "constraintType": "MAX_LIMIT"
           },
           {
             "additionalInfo": "Maximum cumulative value of transactions is $100,000 per day.",
             "additionalValue": "100000.00",
+            "constraintType": "MAX_LIMIT"
+          },
+          {
+            "additionalInfo": "International single card transaction limit of $20,000.",
+            "additionalValue": "20000.00",
             "constraintType": "MAX_LIMIT"
           },
           {
@@ -87,13 +77,23 @@
             "constraintType": "MAX_LIMIT"
           },
           {
-            "additionalInfo": "Single cash ATM/POS withdrawal limit of $2,009.99.",
-            "additionalValue": "2009.99",
+            "additionalInfo": "Maximum number of transactions per day is 50.",
+            "additionalValue": "50.00",
             "constraintType": "MAX_LIMIT"
           },
           {
-            "additionalInfo": "Maximum single transaction limit of $20,000.",
+            "additionalInfo": "Daily domestic single card transaction limit of $20,000.",
             "additionalValue": "20000.00",
+            "constraintType": "MAX_LIMIT"
+          },
+          {
+            "additionalInfo": "Minimum single transaction limit of $0.01.",
+            "additionalValue": "0.01",
+            "constraintType": "MIN_LIMIT"
+          },
+          {
+            "additionalInfo": "Single cash ATM/POS withdrawal limit of $2,009.99.",
+            "additionalValue": "2009.99",
             "constraintType": "MAX_LIMIT"
           }
         ],
@@ -102,22 +102,22 @@
         "effectiveTo": "2027-11-05T23:59:00.001Z",
         "eligibility": [
           {
-            "additionalInfo": "To open an account, you must have an active ABN or ACN, and you must be registered as a Sole Trader, Private Company, Trust, Self-Managed Super Fund (SMSF), Partnership or Association with the Australian Business Register.",
-            "eligibilityType": "BUSINESS"
-          },
-          {
             "additionalInfo": "You must have an Australian mobile number and a valid email address.",
             "eligibilityType": "OTHER"
+          },
+          {
+            "additionalInfo": "To open an account, you must have an active ABN or ACN, and you must be registered as a Sole Trader, Private Company, Trust, Self-Managed Super Fund (SMSF), Partnership or Association with the Australian Business Register.",
+            "eligibilityType": "BUSINESS"
           }
         ],
         "features": [
           {
-            "additionalInfo": "You can access your accounts on your mobile for all your online banking.",
-            "featureType": "DIGITAL_BANKING"
+            "additionalInfo": "The product includes fraud protection functionality.",
+            "featureType": "FRAUD_PROTECTION"
           },
           {
-            "additionalValue": "Link your transaction account to VISA® debit card.",
-            "featureType": "CARD_ACCESS"
+            "additionalInfo": "You can access your accounts on your mobile for all your online banking.",
+            "featureType": "DIGITAL_BANKING"
           },
           {
             "additionalInfo": "Use this account to make and received PayID payments.",
@@ -132,8 +132,8 @@
             "featureType": "NPP_ENABLED"
           },
           {
-            "additionalInfo": "The product includes fraud protection functionality.",
-            "featureType": "FRAUD_PROTECTION"
+            "additionalValue": "Link your transaction account to VISA® debit card.",
+            "featureType": "CARD_ACCESS"
           }
         ],
         "isTailored": false,

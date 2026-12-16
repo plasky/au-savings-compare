@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T07:47:17.057Z",
+  "generatedAt": "2026-12-16T23:12:07.688Z",
   "crawl": {
-    "crawledAt": "2026-12-16T07:47:15.268Z",
+    "crawledAt": "2026-12-16T23:12:06.336Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
@@ -301,8 +301,9 @@
       "4": 13,
       "5": 16,
       "6": 12,
-      "7": 1474,
-      "none": 2
+      "7": 1473,
+      "": 1,
+      "none": 1
     },
     "cors": {
       "browserReady": 240,
@@ -316,17 +317,17 @@
       "TRANS_AND_SAVINGS_ACCOUNTS": 877,
       "TERM_DEPOSITS": 641
     },
-    "detailsOk": 1517,
-    "detailsMissing": 1,
+    "detailsOk": 1516,
+    "detailsMissing": 2,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 741,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 740,
       "TERM_DEPOSITS": 634
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1776,
+        "VARIABLE": 1768,
         "FIXED": 102,
         "BONUS": 243,
         "INTRODUCTORY": 40,
@@ -342,7 +343,7 @@
     },
     "tierMethods": {
       "WHOLE_BALANCE": 10065,
-      "PER_TIER": 1025
+      "PER_TIER": 1017
     }
   },
   "bonus": {
@@ -369,8 +370,9 @@
     {
       "code": "DETAIL_MISSING",
       "description": "In-scope product whose detail request failed",
-      "count": 1,
+      "count": 2,
       "examples": [
+        "Bank of Melbourne — BOMInvestmentCashAccounts: http-404 (404 | Resource Not Found | Product not found)",
         "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)"
       ]
     },

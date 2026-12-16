@@ -58,6 +58,7 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "EMPLOYMENT_STATUS",
@@ -69,7 +70,6 @@
             "additionalValue": "55"
           }
         ],
-        "constraints": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -544,6 +544,7 @@
             "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
           }
         ],
+        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -551,7 +552,6 @@
             "additionalValue": "10000.00"
           }
         ],
-        "eligibility": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [
@@ -589,6 +589,12 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "features": [
+          {
+            "featureType": "DIGITAL_BANKING",
+            "additionalInfo": "*Existing customers only "
+          }
+        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -601,13 +607,8 @@
             "additionalValue": "1.00"
           }
         ],
-        "features": [
-          {
-            "featureType": "DIGITAL_BANKING",
-            "additionalInfo": "*Existing customers only "
-          }
-        ],
         "eligibility": [],
+        "lendingRates": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",
@@ -628,7 +629,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "FIXED",
@@ -689,14 +689,6 @@
         "isTailored": true,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalInfo": "Cut off time for various currencies on offer",
-            "additionalValue": "10000.00",
-            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-term-deposit-account.pdf"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -705,6 +697,14 @@
           {
             "featureType": "OTHER",
             "additionalInfo": "Maximum period of 12 months of of Investment Term, and interest is calculated on daily basis. The interest rate paid varies based on the prevailing foreign currency market interest rate for the relevant foreign currency."
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalInfo": "Cut off time for various currencies on offer",
+            "additionalValue": "10000.00",
+            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-term-deposit-account.pdf"
           }
         ],
         "eligibility": [
@@ -1500,6 +1500,7 @@
             "additionalValue": "You need to be an Australian citizen or resident"
           }
         ],
+        "lendingRates": [],
         "fees": [
           {
             "name": "International ATM Withdrawal",
@@ -1623,7 +1624,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -2034,7 +2034,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -2048,6 +2047,7 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
+        "constraints": [],
         "eligibility": [],
         "fees": [
           {
@@ -3504,8 +3504,8 @@
             "additionalValue": "2"
           }
         ],
-        "constraints": [],
         "eligibility": [],
+        "constraints": [],
         "fees": [
           {
             "name": "Bank Cheque Fee",
@@ -3598,13 +3598,13 @@
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "OTHER",
             "additionalInfo": "Grow your balance every month "
           }
         ],
-        "constraints": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [

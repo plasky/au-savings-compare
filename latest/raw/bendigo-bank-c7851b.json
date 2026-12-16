@@ -58,7 +58,6 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "EMPLOYMENT_STATUS",
@@ -70,6 +69,7 @@
             "additionalValue": "55"
           }
         ],
+        "constraints": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -589,12 +589,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "features": [
-          {
-            "featureType": "DIGITAL_BANKING",
-            "additionalInfo": "*Existing customers only "
-          }
-        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -605,6 +599,12 @@
             "constraintType": "MIN_BALANCE",
             "additionalInfo": "*Minimum Balance to Maintain",
             "additionalValue": "1.00"
+          }
+        ],
+        "features": [
+          {
+            "featureType": "DIGITAL_BANKING",
+            "additionalInfo": "*Existing customers only "
           }
         ],
         "eligibility": [],
@@ -689,6 +689,14 @@
         "isTailored": true,
         "bundles": [],
         "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalInfo": "Cut off time for various currencies on offer",
+            "additionalValue": "10000.00",
+            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-term-deposit-account.pdf"
+          }
+        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -703,14 +711,6 @@
           {
             "eligibilityType": "OTHER",
             "additionalInfo": "This product is only available to retail clients who meet the anti-money laundering and counter terrorism financing legislation requirements and hold an existing Australian dollar account in the same name / title."
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalInfo": "Cut off time for various currencies on offer",
-            "additionalValue": "10000.00",
-            "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-term-deposit-account.pdf"
           }
         ],
         "fees": [
@@ -934,21 +934,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1000.00"
-          },
-          {
-            "constraintType": "MAX_BALANCE",
-            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.",
-            "additionalValue": "800000.00"
-          },
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1000.00"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -965,6 +950,21 @@
           {
             "featureType": "OTHER",
             "additionalInfo": "At call, no early withdrawal notice required."
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1000.00"
+          },
+          {
+            "constraintType": "MAX_BALANCE",
+            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.",
+            "additionalValue": "800000.00"
+          },
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1000.00"
           }
         ],
         "eligibility": [
@@ -1210,12 +1210,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -1257,6 +1251,12 @@
           },
           {
             "featureType": "NPP_PAYID"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -2034,6 +2034,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -2047,7 +2048,6 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
         "eligibility": [],
         "fees": [
           {
@@ -3598,13 +3598,13 @@
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "OTHER",
             "additionalInfo": "Grow your balance every month "
           }
         ],
+        "constraints": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [
@@ -4099,12 +4099,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1000.00"
-          }
-        ],
         "features": [
           {
             "featureType": "BILL_PAYMENT",
@@ -4116,6 +4110,12 @@
           },
           {
             "featureType": "DIGITAL_BANKING"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1000.00"
           }
         ],
         "eligibility": [],

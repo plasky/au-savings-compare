@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T12:56:17.762Z",
+  "generatedAt": "2026-12-16T07:47:17.057Z",
   "crawl": {
-    "crawledAt": "2026-12-15T12:56:16.134Z",
+    "crawledAt": "2026-12-16T07:47:15.268Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
     "endpoints": 305,
-    "endpointsOk": 254,
+    "endpointsOk": 257,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -60,16 +60,6 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
-      },
-      {
-        "brands": "Central Murray Bank",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "brands": "Central West CUL",
-        "status": 502,
-        "error": "http-502"
       },
       {
         "brands": "Collective Lending",
@@ -208,11 +198,6 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
-        "brands": "QBANK",
-        "status": 502,
-        "error": "http-502"
-      },
-      {
         "brands": "Rate Money",
         "status": 400,
         "error": "http-400",
@@ -310,45 +295,45 @@
     "listVersions": {
       "3": 2,
       "4": 1,
-      "5": 251
+      "5": 254
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 12,
-      "7": 1399,
-      "none": 1
+      "7": 1474,
+      "none": 2
     },
     "cors": {
-      "browserReady": 237,
-      "preflightOk": 239,
+      "browserReady": 240,
+      "preflightOk": 242,
       "exposesXv": 103,
-      "checked": 254
+      "checked": 257
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 843,
-      "TERM_DEPOSITS": 599
+      "TRANS_AND_SAVINGS_ACCOUNTS": 877,
+      "TERM_DEPOSITS": 641
     },
-    "detailsOk": 1441,
+    "detailsOk": 1517,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 709,
-      "TERM_DEPOSITS": 592
+      "TRANS_AND_SAVINGS_ACCOUNTS": 741,
+      "TERM_DEPOSITS": 634
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1684,
+        "VARIABLE": 1776,
         "FIXED": 102,
-        "BONUS": 241,
+        "BONUS": 243,
         "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6068,
+        "FIXED": 6302,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -356,16 +341,16 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 9565,
-      "PER_TIER": 972
+      "WHOLE_BALANCE": 10065,
+      "PER_TIER": 1025
     }
   },
   "bonus": {
-    "rows": 260,
+    "rows": 262,
     "withStructured": 171,
     "freeTextOnly": 59,
     "structuredOnly": 0,
-    "neither": 30,
+    "neither": 32,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 54,
       "MIN_DEPOSIT_AMOUNT": 94,
@@ -392,7 +377,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 140,
+      "count": 142,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -574,7 +559,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 363,
+      "count": 372,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO —  AMP Bank GO 6 Month Business Term Deposit",
@@ -899,6 +884,16 @@
       "note": "at maturity; TERM DEPOSIT_Tier: $5,000–$20,000,000 (WHOLE_BALANCE); TERM DEPOSIT_Tier: 12 month–12 month (WHOLE_BALANCE)"
     },
     {
+      "brand": "QBANK",
+      "product": "Term Deposit 12 Month",
+      "productId": "I12_Term_12",
+      "base": 0.0565,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.0565,
+      "note": "at maturity; Term Deposit 12 Month_Tier_3: $250,000–$9,999,999 (WHOLE_BALANCE); Term Deposit 12 Month_Tier_3: 12 month–12 month (WHOLE_BALANCE)"
+    },
+    {
       "brand": "AMB Bank Product ",
       "product": "Teen Plus",
       "productId": "4f86dc3e-4af2-40a4-adcf-210d341f538f",
@@ -977,27 +972,17 @@
       "intro": null,
       "headline": 0.056,
       "note": "at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
-    },
-    {
-      "brand": "RSL Money Prod",
-      "product": "RSL Member Income Plus",
-      "productId": "TRPMT",
-      "base": 0.056,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.056,
-      "note": "P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
     }
   ],
   "td12Coverage": {
-    "products": 403,
-    "with12m": 130
+    "products": 443,
+    "with12m": 137
   },
   "review": {
     "stats": {
-      "candidates": 162,
-      "reviewed": 159,
-      "rateOnly": 59,
+      "candidates": 163,
+      "reviewed": 160,
+      "rateOnly": 60,
       "reworded": 0,
       "stale": 3,
       "queued": 3,

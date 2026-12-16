@@ -20,10 +20,10 @@
     "pagesFetched": 1,
     "productCount": 41,
     "categoryCounts": {
+      "TRANS_AND_SAVINGS_ACCOUNTS": 12,
+      "TERM_DEPOSITS": 2,
       "RESIDENTIAL_MORTGAGES": 18,
       "PERS_LOANS": 6,
-      "TERM_DEPOSITS": 2,
-      "TRANS_AND_SAVINGS_ACCOUNTS": 12,
       "CRED_AND_CHRG_CARDS": 3
     }
   },
@@ -267,7 +267,7 @@
       "detail": {
         "productId": "14ec7f30-78ae-47ec-8437-dc615b8fc055",
         "effectiveTo": "9999-12-31T00:00:00Z",
-        "lastUpdated": "2026-05-04T14:35:30.067Z",
+        "lastUpdated": "2026-12-16T05:48:32.168Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Offset",
         "description": "An Offset Account is an everyday transaction account that can help reduce the interest charged on your home loan.",
@@ -333,11 +333,6 @@
             "additionalValue": "Branch Access",
             "additionalInfo": "Ability to transact via our branch network",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/help-and-support/locate-us"
-          },
-          {
-            "featureType": "RELATIONSHIP_MANAGEMENT",
-            "additionalValue": "One to One Relationship Management available",
-            "additionalInfo": "Our Program One to One provides a higher level of personalised service to members that have significant business with the Credit Union, measured by borrowings and/or deposits. This is achieved by providing each member with their own Relationship Manager as a single point of contact for all their financial service needs."
           }
         ],
         "eligibility": [
@@ -362,56 +357,6 @@
           }
         ],
         "fees": [
-          {
-            "name": "Auto Transfer Order Rejection",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover a payment.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Electronic Auto Transfer Order ",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.50"
-            },
-            "additionalInfo": "Applies for when a new staff assisted external electronic payment is set up to debit from your account as a once off payment, including staff assisted transfers to a Heritage account.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Corporate Cheque",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Charged each time a Corporate Cheque is issued.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Dishonour",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of a direct debit. Charged on the day the direct debit is attempted. Not charged if Honour Fee is payable.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Others",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.00"
-            },
-            "additionalInfo": "All People's Choice Credit Union Fees and Charges are referenced within the disclosure document linked below.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
           {
             "name": "Offset Account Fee",
             "feeType": "PERIODIC",
@@ -455,126 +400,6 @@
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
           },
           {
-            "name": "Emergency same day transfer",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "11.00"
-            },
-            "additionalInfo": "Applies for when a new staff assisted same day transfer external or Heritage electronic payment is debited from your account.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Signature Verification",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when you request to withdraw funds without sufficient identification.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Dishonour Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of a direct debit.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Frequent Statement Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "2.00"
-            },
-            "additionalInfo": "This fee applies to members who request a statement more regularly than the statement cycle specified in the Summary of Term Investment Accounts table in Chapter 7. Excludes eStatements, which are free of charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Duplicate/replacement Statement",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Access Token",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfo": "Applies for each active Access Token. Charged upon issue.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Overdrawn Administration Fee 1",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "25.00"
-            },
-            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Overdrawn Administration Fee 2",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "25.00"
-            },
-            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and your account remains overdrawn for a period of 20 days or more.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Emergency Visa Card",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "300.00"
-            },
-            "additionalInfo": "Applies when you request an urgent replacement Visa card to be issued while overseas. Applies per Card.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Corportae Cheque Issue ",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies in relation to any corporate cheque issued by us from your account",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Replacement Card (lost, captured or damaged)",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when a lost or damaged card is replaced. Fee is charged when the card is ordered.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Qucik Debit Dishonour",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account with another financial institution or your account with Heritage has insufficient funds to cover the value of the quick debit request. Quick Debit services available only on application and on select products.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
             "name": "Conversion Fee",
             "feeType": "EVENT",
             "feeMethodUType": "rateBased",
@@ -582,30 +407,9 @@
               "rateType": "TRANSACTION",
               "rate": "0.03"
             },
+            "currency": "AUD",
             "additionalInfo": "Applies when a transaction is performed overseas using a Visa Card. Charged at the time of transaction. ",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Dormant (inactive fee)",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfo": "Applies when you do not have any activity on your account/s or membership, we may charge you a fee at the time we close your inactive accounts.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Bank Cheque Fee",
-            "feeType": "OTHER",
-            "feeMethodUType": "variable",
-            "variable": {
-              "feeMinimum": "0.00",
-              "feeMaximum": "0.00"
-            },
-            "additionalValue": "At-Cost",
-            "additionalInfo": "Bank Cheque Fee at cost to People's Choice per cheque",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
             "name": "Visa Cash Advance- Australia and Overseas",
@@ -614,38 +418,42 @@
             "fixedAmount": {
               "amount": "5.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Visa Cash Advances are withdrawals using your visa Card at Australian Bank branches, overseas Bank branches, overseas ATMs, National ATMs or Australia Post  (using the credit account selection or accessing a Credit Card account).",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Corporate Cheque Replacement ",
+            "name": "Replacement Card (lost, captured or damaged)",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
               "amount": "10.00"
             },
-            "additionalInfo": "Payable whenever a replacement corporate cheque is issued to replace a previously issued corporate cheque (e.g. if the cheque is lost or destroyed)",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "currency": "AUD",
+            "additionalInfo": "Applies when a lost or damaged card is replaced. Fee is charged when the card is ordered.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Emergency Visa Cash Advance Overseas",
+            "name": "Emergency Visa CashAdvance Overseas",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
               "amount": "300.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Applies when you request an emergency cash advance without your Visa Card.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Direct Debit Honour",
+            "name": "Emergency Visa Card",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "10.00"
+              "amount": "300.00"
             },
-            "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. ",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request an urgent replacement Visa card to be issued while overseas. Applies per Card.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
             "name": "Paper Statement Fee",
@@ -655,7 +463,200 @@
               "amount": "3.00"
             },
             "additionalInfo": "Applies to each paper statement issued as per the statement cycle specified. Excludes eStatements which are free of charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Overdrawn Administration Fee 2",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and your account remains overdrawn for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Overdrawn Administration Fee 1",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Over limit Administration Fee 2",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you exceed your approved credit limit and your account balance remains over the approved limit for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Over limit Administration Fee 1",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you exceed your approved credit limit and you fail to pay an amount sufficient to return the balance of the account to less than or equal to the approved credit limit within 7 days of us notifying you that your account is over its limit.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "International Money Transfer",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "30.00"
+            },
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in a foreign currency.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "International Money Transfer (AUD)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "35.00"
+            },
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in Australian Dollars. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Emergency same day transfer",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "11.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies for when a new staff assisted same day transfer external or Heritage electronic payment is debited from your account.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Duplicate/replacement Statement",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Dormant (inactive fee)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "20.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you do not have any activity on your account/s or membership, we may charge you a fee at the time we close your inactive accounts.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Direct Debit Honour",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Direct Debit Dishonour Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of the Direct Debit. Charged on the day the direct debit is attempted.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Corporate Cheque Replacement ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable whenever a replacement corporate cheque is issued to replace a previously issued corporate cheque (e.g. if the cheque is lost or destroyed)",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Corportae Cheque Issue ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies in relation to any corporate cheque issued by us from your account",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Auto Transfer Order",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "1.50"
+            },
+            "additionalInfo": "A regular payment to be sent, sent up by us, on your instructions e.g. premiums, rentals etc.\nApplies as a fee on establishment of each new staff-assisted external electronic payment. Includes staff-assisted transfers to a Heritage account. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Issue Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "18.00"
+            },
+            "additionalInfo": "If collected by People First Bank staff (discretionary service which may or may not be available at all branches) *^Refer to Fees & Charges",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Auto Transfer Order - Internal",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "additionalInfo": "Applies to any, staff assisted or non staff assisted, transfer made to another People First Bank branded account. A fee will apply to any staff assisted transfer to a Heritage branded account or an account with another financial institution.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Arrears Administration Fee 1",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you fail to make repayments due under your credit contract and you do not pay an amount sufficient to clear all repayment arrears within 7 days of us notifying you that your account is in arrears.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Arrears Administration Fee 2",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you fail to make repayments due under your credit contract and your account remains in arrears for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           }
         ]
       },
@@ -1702,7 +1703,7 @@
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
         "productId": "525d32b2-bade-4a4b-ad84-4dc8353c78a4",
-        "lastUpdated": "2026-11-30T14:01:24.455Z",
+        "lastUpdated": "2026-12-16T05:48:33.069Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Community and Business Saver",
         "description": "An online business savings account that allows you to access your funds via Internet and Smart Phone Banking. With competitive interest rates and no monthly account fees",
@@ -1748,95 +1749,6 @@
         ],
         "fees": [
           {
-            "name": "Auto Transfer Order Rejection",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover a payment.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Electronic Auto Transfer Order ",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.50"
-            },
-            "additionalInfo": "Applies for when a new staff assisted external electronic payment is set up to debit from your account as a once off payment, including staff assisted transfers to a Heritage account.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Others",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.00"
-            },
-            "additionalInfo": "All People's Choice Credit Union Fees and Charges are referenced within the disclosure document linked below.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Company and Business Name Search",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Dishonour Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of a direct debit. Charged on the day the direct debit is attempted.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Honour Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. Charged on the day the direct debit is attempted.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Overdrawn Administration Fee 1",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "25.00"
-            },
-            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Overdrawn Administration Fee 2",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "25.00"
-            },
-            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and your account remains overdrawn for a period of 20 days or more.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Frequent Statement Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "2.00"
-            },
-            "additionalInfo": "This fee applies to members who request a statement more regularly than the statement cycle specified in the product terms and conditions. Excludes eStatements which are free of charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
             "name": "Paper Statement Fee",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
@@ -1845,6 +1757,200 @@
             },
             "additionalInfo": "Applies to each paper statement issued as per the statement cycle specified. Excludes eStatements which are free of charge.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+          },
+          {
+            "name": "Conversion Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "rateBased",
+            "rateBased": {
+              "rateType": "TRANSACTION",
+              "rate": "0.03"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when a transaction is performed overseas using a Visa Card. Charged at the time of transaction. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Replacement Card (lost, captured or damaged)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when a lost or damaged card is replaced. Fee is charged when the card is ordered.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Emergency Visa CashAdvance Overseas",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "300.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request an emergency cash advance without your Visa Card.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Emergency Visa Card",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "300.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request an urgent replacement Visa card to be issued while overseas. Applies per Card.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Overdrawn Administration Fee 2",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and your account remains overdrawn for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Overdrawn Administration Fee 1",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "International Money Transfer",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "30.00"
+            },
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in a foreign currency.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "International Money Transfer (AUD)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "35.00"
+            },
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in Australian Dollars. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Emergency same day transfer",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "11.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies for when a new staff assisted same day transfer external or Heritage electronic payment is debited from your account.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Duplicate/replacement Statement",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Dormant (inactive fee)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "20.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you do not have any activity on your account/s or membership, we may charge you a fee at the time we close your inactive accounts.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Direct Debit Honour",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Direct Debit Dishonour Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of the Direct Debit. Charged on the day the direct debit is attempted.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Corporate Cheque Replacement ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable whenever a replacement corporate cheque is issued to replace a previously issued corporate cheque (e.g. if the cheque is lost or destroyed)",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Corportae Cheque Issue ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies in relation to any corporate cheque issued by us from your account",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Auto Transfer Order",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "1.50"
+            },
+            "additionalInfo": "A regular payment to be sent, sent up by us, on your instructions e.g. premiums, rentals etc.\nApplies as a fee on establishment of each new staff-assisted external electronic payment. Includes staff-assisted transfers to a Heritage account. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Issue Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "18.00"
+            },
+            "additionalInfo": "If collected by People First Bank staff (discretionary service which may or may not be available at all branches) *^Refer to Fees & Charges",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Auto Transfer Order - Internal",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "additionalInfo": "Applies to any, staff assisted or non staff assisted, transfer made to another People First Bank branded account. A fee will apply to any staff assisted transfer to a Heritage branded account or an account with another financial institution.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
           }
         ],
         "depositRates": [
@@ -1894,7 +2000,7 @@
       "detail": {
         "productId": "54256207-7199-45a9-b711-8f5d5cf6943a",
         "effectiveTo": "9999-12-31T00:00:00Z",
-        "lastUpdated": "2026-05-04T14:35:43.185Z",
+        "lastUpdated": "2026-12-16T05:48:33.278Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Everyday Account",
         "description": "Flexible transaction account with unlimited selected transactions with no monthly fee",
@@ -1950,11 +2056,6 @@
             "additionalValue": "Branch Access",
             "additionalInfo": "Ability to transact via our branch network",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/help-and-support/locate-us"
-          },
-          {
-            "featureType": "RELATIONSHIP_MANAGEMENT",
-            "additionalValue": "One to One Relationship Management available",
-            "additionalInfo": "Our Program One to One provides a higher level of personalised service to members that have significant business with the Credit Union, measured by borrowings and/or deposits. This is achieved by providing each member with their own Relationship Manager as a single point of contact for all their financial service needs."
           }
         ],
         "eligibility": [
@@ -1975,193 +2076,13 @@
         ],
         "fees": [
           {
-            "name": "Auto Transfer Order Rejection",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover a payment.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Electronic Auto Transfer Order ",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.50"
-            },
-            "additionalInfo": "Applies for when a new staff assisted external electronic payment is set up to debit from your account as a once off payment, including staff assisted transfers to a Heritage account.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Corporate Cheque",
+            "name": "Paper Statement Fee",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "10.00"
+              "amount": "3.00"
             },
-            "additionalInfo": "Charged each time a Corporate Cheque is issued.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Dishonour",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of a direct debit. Charged on the day the direct debit is attempted. Not charged if Honour Fee is payable.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Duplicate/replacement Statement",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Others",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.00"
-            },
-            "additionalInfo": "All People's Choice Credit Union Fees and Charges are referenced within the disclosure document linked below.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Honour Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. Charged on the day the direct debit is attempted.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Emergency same day transfer",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "11.00"
-            },
-            "additionalInfo": "Applies for when a new staff assisted same day transfer external or Heritage electronic payment is debited from your account.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Signature Verification",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when you request to withdraw funds without sufficient identification.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Direct Debit Dishonour Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of a direct debit.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Frequent Statement Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "2.00"
-            },
-            "additionalInfo": "This fee applies to members who request a statement more \nregularly than the statement cycle specified in the product \nterms and conditions. Excludes eStatements which are free \nof charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Duplicate/replacement Statement",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Access Token",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfo": "Applies for each active Access Token. Charged upon issue.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Overdrawn Administration Fee 2",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "25.00"
-            },
-            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and your account remains overdrawn for a period of 20 days or more.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Overdrawn Administration Fee 1",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "25.00"
-            },
-            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Emergency Visa Card",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "300.00"
-            },
-            "additionalInfo": "Applies when you request an urgent replacement Visa card to be issued while overseas. Applies per Card.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Corportae Cheque Issue ",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies in relation to any corporate cheque issued by us from your account",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Replacement Card (lost, captured or damaged)",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when a lost or damaged card is replaced. Fee is charged when the card is ordered.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Qucik Debit Dishonour",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account with another financial institution or your account with Heritage has insufficient funds to cover the value of the quick debit request. Quick Debit services available only on application and on select products.",
+            "additionalInfo": "Applies to each paper statement issued as per the statement cycle specified. Excludes eStatements which are free of charge.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
           },
           {
@@ -2172,30 +2093,9 @@
               "rateType": "TRANSACTION",
               "rate": "0.03"
             },
+            "currency": "AUD",
             "additionalInfo": "Applies when a transaction is performed overseas using a Visa Card. Charged at the time of transaction. ",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Dormant (inactive fee)",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfo": "Applies when you do not have any activity on your account/s or membership, we may charge you a fee at the time we close your inactive accounts.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Bank Cheque Fee",
-            "feeType": "OTHER",
-            "feeMethodUType": "variable",
-            "variable": {
-              "feeMinimum": "0.00",
-              "feeMaximum": "0.00"
-            },
-            "additionalValue": "At-Cost",
-            "additionalInfo": "Bank Cheque Fee at cost to People's Choice per cheque",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
             "name": "Visa Cash Advance- Australia and Overseas",
@@ -2204,28 +2104,139 @@
             "fixedAmount": {
               "amount": "5.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Visa Cash Advances are withdrawals using your visa Card at Australian Bank branches, overseas Bank branches, overseas ATMs, National ATMs or Australia Post  (using the credit account selection or accessing a Credit Card account).",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Corporate Cheque Replacement ",
+            "name": "Replacement Card (lost, captured or damaged)",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
               "amount": "10.00"
             },
-            "additionalInfo": "Payable whenever a replacement corporate cheque is issued to replace a previously issued corporate cheque (e.g. if the cheque is lost or destroyed)",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "currency": "AUD",
+            "additionalInfo": "Applies when a lost or damaged card is replaced. Fee is charged when the card is ordered.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Emergency Visa Cash Advance Overseas",
+            "name": "Emergency Visa CashAdvance Overseas",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
               "amount": "300.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Applies when you request an emergency cash advance without your Visa Card.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Emergency Visa Card",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "300.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request an urgent replacement Visa card to be issued while overseas. Applies per Card.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Overdrawn Administration Fee 2",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and your account remains overdrawn for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Overdrawn Administration Fee 1",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Over limit Administration Fee 2",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you exceed your approved credit limit and your account balance remains over the approved limit for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Over limit Administration Fee 1",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you exceed your approved credit limit and you fail to pay an amount sufficient to return the balance of the account to less than or equal to the approved credit limit within 7 days of us notifying you that your account is over its limit.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "International Money Transfer",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "30.00"
+            },
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in a foreign currency.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "International Money Transfer (AUD)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "35.00"
+            },
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in Australian Dollars. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Emergency same day transfer",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "11.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies for when a new staff assisted same day transfer external or Heritage electronic payment is debited from your account.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Duplicate/replacement Statement",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Dormant (inactive fee)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "20.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you do not have any activity on your account/s or membership, we may charge you a fee at the time we close your inactive accounts.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
             "name": "Direct Debit Honour",
@@ -2234,18 +2245,94 @@
             "fixedAmount": {
               "amount": "10.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. ",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Paper Statement Fee",
+            "name": "Direct Debit Dishonour Fee",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "3.00"
+              "amount": "5.00"
             },
-            "additionalInfo": "Applies to each paper statement issued as per the statement cycle specified. Excludes eStatements which are free of charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "currency": "AUD",
+            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of the Direct Debit. Charged on the day the direct debit is attempted.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Corporate Cheque Replacement ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable whenever a replacement corporate cheque is issued to replace a previously issued corporate cheque (e.g. if the cheque is lost or destroyed)",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Corportae Cheque Issue ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies in relation to any corporate cheque issued by us from your account",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Auto Transfer Order",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "1.50"
+            },
+            "additionalInfo": "A regular payment to be sent, sent up by us, on your instructions e.g. premiums, rentals etc.\nApplies as a fee on establishment of each new staff-assisted external electronic payment. Includes staff-assisted transfers to a Heritage account. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Issue Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "18.00"
+            },
+            "additionalInfo": "If collected by People First Bank staff (discretionary service which may or may not be available at all branches) *^Refer to Fees & Charges",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Auto Transfer Order - Internal",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "additionalInfo": "Applies to any, staff assisted or non staff assisted, transfer made to another People First Bank branded account. A fee will apply to any staff assisted transfer to a Heritage branded account or an account with another financial institution.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Arrears Administration Fee 1",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you fail to make repayments due under your credit contract and you do not pay an amount sufficient to clear all repayment arrears within 7 days of us notifying you that your account is in arrears.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Arrears Administration Fee 2",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you fail to make repayments due under your credit contract and your account remains in arrears for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           }
         ]
       },
@@ -2538,7 +2625,7 @@
       "detail": {
         "productId": "78e74a3d-0266-49ea-9aa7-cb406845da8d",
         "effectiveTo": "9999-12-31T00:00:00Z",
-        "lastUpdated": "2026-12-09T13:35:22.884Z",
+        "lastUpdated": "2026-12-16T05:48:33.597Z",
         "productCategory": "TERM_DEPOSITS",
         "name": "Term Deposit",
         "description": "A secure way to invest your money and earn a great return on your investment.",
@@ -2686,6 +2773,19 @@
             },
             "additionalInfo": "This fee applies to members who request a statement more regularly than the statement cycle specified in the Summary of Term Investment Accounts table in Chapter 7. Excludes eStatements, which are free of charge.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
+          },
+          {
+            "name": "Early Redemption Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "rateBased",
+            "rateBased": {
+              "rateType": "BALANCE",
+              "rate": "0.1"
+            },
+            "currency": "AUD",
+            "additionalValue": "Less than 20% = 80%, 20% to less than 40% = 60%, 40% to less than 60% = 60%, 60% to less than 80% = 20% and 80% and over = 10%",
+            "additionalInfo": "The amount by which the interest will be reduced depends on the percentage of the term that has elapsed as at the date of the withdrawal of funds from the Term Deposit.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-148-term-deposit-accounts-fees-charges.pdf"
           }
         ],
         "depositRates": [
@@ -4098,7 +4198,7 @@
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
         "productId": "d2849cce-36a7-4489-a93a-06899147fc57",
-        "lastUpdated": "2026-05-04T14:36:04.026Z",
+        "lastUpdated": "2026-12-16T05:48:34.772Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Community and Business Access",
         "description": "A business account designed for high-transacting businesses and not-for-profit organisations offering a large number of free transactions each month.",
@@ -4165,63 +4265,13 @@
         ],
         "fees": [
           {
-            "name": "Emergency same day transfer",
+            "name": "Paper Statement Fee",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "11.00"
+              "amount": "3.00"
             },
-            "additionalInfo": "Applies for when a new staff assisted same day transfer external or Heritage electronic payment is debited from your account.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Signature Verification",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when you request to withdraw funds without sufficient identification.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Dishonour Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of a direct debit.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Replacement Card (lost, captured or damaged)",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when a lost or damaged card is replaced. Fee is charged when the card is ordered.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Corporate Cheque Issue ",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies in relation to any corporate cheque issued by us from your account",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Qucik Debit Dishonour",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account with another financial institution or your account with Heritage has insufficient funds to cover the value of the quick debit request. Quick Debit services available only on application and on select products.",
+            "additionalInfo": "Applies to each paper statement issued as per the statement cycle specified. Excludes eStatements which are free of charge.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
           },
           {
@@ -4232,40 +4282,9 @@
               "rateType": "TRANSACTION",
               "rate": "0.03"
             },
+            "currency": "AUD",
             "additionalInfo": "Applies when a transaction is performed overseas using a Visa Card. Charged at the time of transaction. ",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Dormant (inactive fee)",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfo": "Applies when you do not have any activity on your account/s or membership, we may charge you a fee at the time we close your inactive accounts.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Bank Cheque Fee",
-            "feeType": "OTHER",
-            "feeMethodUType": "variable",
-            "variable": {
-              "feeMinimum": "0.00",
-              "feeMaximum": "0.00"
-            },
-            "additionalValue": "At-Cost",
-            "additionalInfo": "Bank Cheque Fee at cost to People's Choice per cheque",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Company and Business Name Search",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfo": "Applies to each Company or Business Name Search completed",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
             "name": "Visa Cash Advance- Australia and Overseas",
@@ -4274,136 +4293,42 @@
             "fixedAmount": {
               "amount": "5.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Visa Cash Advances are withdrawals using your visa Card at Australian Bank branches, overseas Bank branches, overseas ATMs, National ATMs or Australia Post  (using the credit account selection or accessing a Credit Card account).",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Corporate Cheque Replacement ",
+            "name": "Replacement Card (lost, captured or damaged)",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
               "amount": "10.00"
             },
-            "additionalInfo": "Payable whenever a replacement corporate cheque is issued to replace a previously issued corporate cheque (e.g. if the cheque is lost or destroyed)",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "currency": "AUD",
+            "additionalInfo": "Applies when a lost or damaged card is replaced. Fee is charged when the card is ordered.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Emergency Visa Cash Advance Overseas",
+            "name": "Emergency Visa CashAdvance Overseas",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
               "amount": "300.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Applies when you request an emergency cash advance without your Visa Card.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Direct Debit Honour",
+            "name": "Emergency Visa Card",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "10.00"
+              "amount": "300.00"
             },
-            "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. ",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Auto Transfer Order Rejection",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover a payment.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Electronic Auto Transfer Order ",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.50"
-            },
-            "additionalInfo": "Applies for when a new staff assisted external electronic payment is set up to debit from your account, as a once off payment. Including staff assisted transfers to a Heritage account.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Others",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.00"
-            },
-            "additionalInfo": "All People's Choice Credit Union Fees and Charges are referenced within the disclosure document linked below.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Company and Business Name Search",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Bank Cheque Replacement Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "25.00"
-            },
-            "additionalInfo": "NAB Replacement Fee.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Corporate Cheques Issue Fee",
-            "feeType": "WITHDRAWAL",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Corporate Cheques Replacement Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Payable whenever a replacement cheque is issued to replace a cheque previously issued by us (e.g. if the cheque has been lost or destroyed).",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Dishonour Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of a direct debit. Charged on the day the direct debit is attempted.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Honour Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. Charged on the day the direct debit is attempted.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Overdrawn Administration Fee 1",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "25.00"
-            },
-            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request an urgent replacement Visa card to be issued while overseas. Applies per Card.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
             "name": "Overdrawn Administration Fee 2",
@@ -4412,28 +4337,169 @@
             "fixedAmount": {
               "amount": "25.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and your account remains overdrawn for a period of 20 days or more.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Frequent Statement Fee",
+            "name": "Overdrawn Administration Fee 1",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "2.00"
+              "amount": "25.00"
             },
-            "additionalInfo": "This fee applies to members who request a statement more regularly than the statement cycle specified in the product terms and conditions. Excludes eStatements which are free of charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "currency": "AUD",
+            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Paper Statement Fee",
+            "name": "International Money Transfer",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "3.00"
+              "amount": "30.00"
             },
-            "additionalInfo": "Applies to each paper statement issued as per the statement cycle specified. Excludes eStatements which are free of charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in a foreign currency.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "International Money Transfer (AUD)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "35.00"
+            },
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in Australian Dollars. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Emergency same day transfer",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "11.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies for when a new staff assisted same day transfer external or Heritage electronic payment is debited from your account.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Duplicate/replacement Statement",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Dormant (inactive fee)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "20.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you do not have any activity on your account/s or membership, we may charge you a fee at the time we close your inactive accounts.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Direct Debit Honour",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Direct Debit Dishonour Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "5.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of the Direct Debit. Charged on the day the direct debit is attempted.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Corporate Cheque Replacement ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable whenever a replacement corporate cheque is issued to replace a previously issued corporate cheque (e.g. if the cheque is lost or destroyed)",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Corportae Cheque Issue ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies in relation to any corporate cheque issued by us from your account",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Auto Transfer Order",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "1.50"
+            },
+            "additionalInfo": "A regular payment to be sent, sent up by us, on your instructions e.g. premiums, rentals etc.\nApplies as a fee on establishment of each new staff-assisted external electronic payment. Includes staff-assisted transfers to a Heritage account. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Issue Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "18.00"
+            },
+            "additionalInfo": "If collected by People First Bank staff (discretionary service which may or may not be available at all branches) *^Refer to Fees & Charges",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Auto Transfer Order - Internal",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "additionalInfo": "Applies to any, staff assisted or non staff assisted, transfer made to another People First Bank branded account. A fee will apply to any staff assisted transfer to a Heritage branded account or an account with another financial institution.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Arrears Administration Fee 1",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you fail to make repayments due under your credit contract and you do not pay an amount sufficient to clear all repayment arrears within 7 days of us notifying you that your account is in arrears.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Arrears Administration Fee 2",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable if you fail to make repayments due under your credit contract and your account remains in arrears for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           }
         ]
       },
@@ -4447,7 +4513,7 @@
         "productId": "d9772ff5-78d8-46c4-b489-caa0f05d4c98",
         "effectiveFrom": "2021-09-20T00:00:00Z",
         "effectiveTo": "9999-12-31T00:00:00Z",
-        "lastUpdated": "2026-11-30T14:01:25.876Z",
+        "lastUpdated": "2026-12-16T05:48:34.97Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Dream Fund",
         "description": "A savings account that offers bonus interest in any month your account balance grows (not including interest credits)",
@@ -4486,11 +4552,6 @@
             "additionalValue": "Bonus Interest",
             "additionalInfo": "When the closing balance of your account on the last day of the month, excluding any interest credited to your account on that day, is greater than the opening balance of your account for that month, we will pay you bonus interest (this means we will calculate interest at a bonus rate in relation to that month).",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/banking/savings-accounts/dream-fund"
-          },
-          {
-            "featureType": "RELATIONSHIP_MANAGEMENT",
-            "additionalValue": "One to One Relationship Management available",
-            "additionalInfo": "Our Program One to One provides a higher level of personalised service to members that have significant business with the Credit Union, measured by borrowings and/or deposits. This is achieved by providing each member with their own Relationship Manager as a single point of contact for all their financial service needs."
           }
         ],
         "eligibility": [
@@ -4505,113 +4566,13 @@
         ],
         "fees": [
           {
-            "name": "Auto Transfer Order Rejection",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover a payment.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Electronic Auto Transfer Order ",
-            "feeType": "TRANSACTION",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.50"
-            },
-            "additionalInfo": "Applies as a fee on establishment of each new staff assisted external electronic payment . Includes staff assisted transfers to a Heritage account. Where the staff assisted transfer is a recurring payment or debit, the fee will only apply to the first successful transfer (and will not apply to subseuent recurrent transfers), unless the recurring payment is amended.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Corporate Cheque",
+            "name": "Paper Statement Fee",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "10.00"
+              "amount": "3.00"
             },
-            "additionalInfo": "Charged each time a Corporate Cheque is issued.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Dishonour",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of a direct debit. Charged on the day the direct debit is attempted. Not charged if Honour Fee is payable.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Others",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.00"
-            },
-            "additionalInfo": "All People's Choice Credit Union Fees and Charges are referenced within the disclosure document linked below.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Emergency same day transfer",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "11.00"
-            },
-            "additionalInfo": "Applies for when a new staff assisted same day transfer external or Heritage electronic payment is debited from your account.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Direct Debit Dishonour Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of a direct debit.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Frequent Statement Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "2.00"
-            },
-            "additionalInfo": "This fee applies to members who request a statement more regularly than the statement cycle specified in the Summary of Term Investment Accounts table in Chapter 7. Excludes eStatements, which are free of charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Duplicate/replacement Statement",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Access Token",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfo": "Applies for each active Access Token. Charged upon issue.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
-          },
-          {
-            "name": "Overdrawn Administration Fee 1",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "25.00"
-            },
-            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn.",
+            "additionalInfo": "Applies to each paper statement issued as per the statement cycle specified. Excludes eStatements which are free of charge.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
           },
           {
@@ -4621,18 +4582,62 @@
             "fixedAmount": {
               "amount": "25.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and your account remains overdrawn for a period of 20 days or more.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Qucik Debit Dishonour",
+            "name": "Overdrawn Administration Fee 1",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "5.00"
+              "amount": "25.00"
             },
-            "additionalInfo": "Applies when your account with another financial institution or your account with Heritage has insufficient funds to cover the value of the quick debit request. Quick Debit services available only on application and on select products.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "currency": "AUD",
+            "additionalInfo": "Payable if you overdraw your account without an approved overdraft or line of credit and you fail to deposit funds to the account to clear all overdrawn amounts within 7 days of us notifying you that your account is overdrawn.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "International Money Transfer",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "30.00"
+            },
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in a foreign currency.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "International Money Transfer (AUD)",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "35.00"
+            },
+            "additionalInfo": "Applies when you request us to make an International Money Transfer to another party in Australian Dollars. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Emergency same day transfer",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "11.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies for when a new staff assisted same day transfer external or Heritage electronic payment is debited from your account.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Duplicate/replacement Statement",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
             "name": "Dormant (inactive fee)",
@@ -4641,8 +4646,9 @@
             "fixedAmount": {
               "amount": "20.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Applies when you do not have any activity on your account/s or membership, we may charge you a fee at the time we close your inactive accounts.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
             "name": "Direct Debit Honour",
@@ -4651,18 +4657,72 @@
             "fixedAmount": {
               "amount": "10.00"
             },
+            "currency": "AUD",
             "additionalInfo": "Applies when a direct debit is paid from your account where insufficient funds are available. ",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           },
           {
-            "name": "Paper Statement Fee",
+            "name": "Direct Debit Dishonour Fee",
             "feeType": "EVENT",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
-              "amount": "3.00"
+              "amount": "5.00"
             },
-            "additionalInfo": "Applies to each paper statement issued as per the statement cycle specified. Excludes eStatements which are free of charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
+            "currency": "AUD",
+            "additionalInfo": "Applies when your account has insufficient funds to cover the amount of the Direct Debit. Charged on the day the direct debit is attempted.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Corporate Cheque Replacement ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Payable whenever a replacement corporate cheque is issued to replace a previously issued corporate cheque (e.g. if the cheque is lost or destroyed)",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Corportae Cheque Issue ",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "10.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies in relation to any corporate cheque issued by us from your account",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Auto Transfer Order",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "1.50"
+            },
+            "additionalInfo": "A regular payment to be sent, sent up by us, on your instructions e.g. premiums, rentals etc.\nApplies as a fee on establishment of each new staff-assisted external electronic payment. Includes staff-assisted transfers to a Heritage account. ",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Issue Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "variable",
+            "variable": {
+              "feeMinimum": "18.00"
+            },
+            "additionalInfo": "If collected by People First Bank staff (discretionary service which may or may not be available at all branches) *^Refer to Fees & Charges",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Auto Transfer Order - Internal",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "additionalInfo": "Applies to any, staff assisted or non staff assisted, transfer made to another People First Bank branded account. A fee will apply to any staff assisted transfer to a Heritage branded account or an account with another financial institution.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
           }
         ],
         "depositRates": [

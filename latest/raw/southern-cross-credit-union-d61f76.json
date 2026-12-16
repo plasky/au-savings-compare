@@ -20,10 +20,10 @@
     "pagesFetched": 1,
     "productCount": 32,
     "categoryCounts": {
+      "TERM_DEPOSITS": 2,
       "BUSINESS_LOANS": 3,
       "RESIDENTIAL_MORTGAGES": 7,
       "TRANS_AND_SAVINGS_ACCOUNTS": 7,
-      "TERM_DEPOSITS": 2,
       "PERS_LOANS": 11,
       "OVERDRAFTS": 1,
       "TRADE_FINANCE": 1
@@ -319,7 +319,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.055",
+            "rate": "0.0565",
             "calculationFrequency": "P1D",
             "applicationType": "MATURITY",
             "tiers": [
@@ -344,7 +344,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.055",
+            "rate": "0.0565",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
@@ -467,165 +467,165 @@
               }
             ],
             "additionalValue": "P8M",
-            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
-            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
-          },
-          {
-            "depositRateType": "FIXED",
-            "rate": "0.0555",
-            "calculationFrequency": "P1D",
-            "applicationType": "MATURITY",
-            "tiers": [
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "5000.00",
-                "maximumValue": "2000000.00",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "MONTH",
-                "minimumValue": "9",
-                "maximumValue": "9",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              }
-            ],
-            "additionalValue": "P9M",
-            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
-            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
-          },
-          {
-            "depositRateType": "FIXED",
-            "rate": "0.0555",
-            "calculationFrequency": "P1D",
-            "applicationType": "PERIODIC",
-            "applicationFrequency": "P1M",
-            "tiers": [
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "5000.00",
-                "maximumValue": "2000000.00",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "MONTH",
-                "minimumValue": "9",
-                "maximumValue": "9",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              }
-            ],
-            "additionalValue": "P9M",
-            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
-            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
-          },
-          {
-            "depositRateType": "FIXED",
-            "rate": "0.038",
-            "calculationFrequency": "P1D",
-            "applicationType": "MATURITY",
-            "tiers": [
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "5000.00",
-                "maximumValue": "2000000.00",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "MONTH",
-                "minimumValue": "10",
-                "maximumValue": "10",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              }
-            ],
-            "additionalValue": "P10M",
-            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
-            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
-          },
-          {
-            "depositRateType": "FIXED",
-            "rate": "0.038",
-            "calculationFrequency": "P1D",
-            "applicationType": "PERIODIC",
-            "applicationFrequency": "P1M",
-            "tiers": [
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "5000.00",
-                "maximumValue": "2000000.00",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "MONTH",
-                "minimumValue": "10",
-                "maximumValue": "10",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              }
-            ],
-            "additionalValue": "P10M",
-            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
-            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
-          },
-          {
-            "depositRateType": "FIXED",
-            "rate": "0.051",
-            "calculationFrequency": "P1D",
-            "applicationType": "MATURITY",
-            "tiers": [
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "5000.00",
-                "maximumValue": "2000000.00",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "MONTH",
-                "minimumValue": "11",
-                "maximumValue": "11",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              }
-            ],
-            "additionalValue": "P11M",
-            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
-            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
-          },
-          {
-            "depositRateType": "FIXED",
-            "rate": "0.051",
-            "calculationFrequency": "P1D",
-            "applicationType": "PERIODIC",
-            "applicationFrequency": "P1M",
-            "tiers": [
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "5000.00",
-                "maximumValue": "2000000.00",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "BUSINESS TERM DEPOSIT_Tier",
-                "unitOfMeasure": "MONTH",
-                "minimumValue": "11",
-                "maximumValue": "11",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              }
-            ],
-            "additionalValue": "P11M",
             "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
             "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
           },
           {
             "depositRateType": "FIXED",
             "rate": "0.057",
+            "calculationFrequency": "P1D",
+            "applicationType": "MATURITY",
+            "tiers": [
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "5000.00",
+                "maximumValue": "2000000.00",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              },
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "MONTH",
+                "minimumValue": "9",
+                "maximumValue": "9",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              }
+            ],
+            "additionalValue": "P9M",
+            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
+            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
+          },
+          {
+            "depositRateType": "FIXED",
+            "rate": "0.057",
+            "calculationFrequency": "P1D",
+            "applicationType": "PERIODIC",
+            "applicationFrequency": "P1M",
+            "tiers": [
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "5000.00",
+                "maximumValue": "2000000.00",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              },
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "MONTH",
+                "minimumValue": "9",
+                "maximumValue": "9",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              }
+            ],
+            "additionalValue": "P9M",
+            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
+            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
+          },
+          {
+            "depositRateType": "FIXED",
+            "rate": "0.038",
+            "calculationFrequency": "P1D",
+            "applicationType": "MATURITY",
+            "tiers": [
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "5000.00",
+                "maximumValue": "2000000.00",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              },
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "MONTH",
+                "minimumValue": "10",
+                "maximumValue": "10",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              }
+            ],
+            "additionalValue": "P10M",
+            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
+            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
+          },
+          {
+            "depositRateType": "FIXED",
+            "rate": "0.038",
+            "calculationFrequency": "P1D",
+            "applicationType": "PERIODIC",
+            "applicationFrequency": "P1M",
+            "tiers": [
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "5000.00",
+                "maximumValue": "2000000.00",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              },
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "MONTH",
+                "minimumValue": "10",
+                "maximumValue": "10",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              }
+            ],
+            "additionalValue": "P10M",
+            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
+            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
+          },
+          {
+            "depositRateType": "FIXED",
+            "rate": "0.051",
+            "calculationFrequency": "P1D",
+            "applicationType": "MATURITY",
+            "tiers": [
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "5000.00",
+                "maximumValue": "2000000.00",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              },
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "MONTH",
+                "minimumValue": "11",
+                "maximumValue": "11",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              }
+            ],
+            "additionalValue": "P11M",
+            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
+            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
+          },
+          {
+            "depositRateType": "FIXED",
+            "rate": "0.051",
+            "calculationFrequency": "P1D",
+            "applicationType": "PERIODIC",
+            "applicationFrequency": "P1M",
+            "tiers": [
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "5000.00",
+                "maximumValue": "2000000.00",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              },
+              {
+                "name": "BUSINESS TERM DEPOSIT_Tier",
+                "unitOfMeasure": "MONTH",
+                "minimumValue": "11",
+                "maximumValue": "11",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              }
+            ],
+            "additionalValue": "P11M",
+            "additionalInfo": "Interest recast at 0.10% if deposit partially or fully redeemed prior to expiry",
+            "additionalInfoUri": "https://www.sccu.com.au/Business-Savings-and-Deposit-Accounts-Interest-Rate-Schedule"
+          },
+          {
+            "depositRateType": "FIXED",
+            "rate": "0.058",
             "calculationFrequency": "P1D",
             "applicationType": "MATURITY",
             "tiers": [
@@ -650,7 +650,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.057",
+            "rate": "0.058",
             "calculationFrequency": "P1D",
             "applicationType": "PERIODIC",
             "applicationFrequency": "P1M",
@@ -729,7 +729,7 @@
         ],
         "productCategory": "TERM_DEPOSITS",
         "productId": "BUSINESS_TERM_DEPOSIT",
-        "lastUpdated": "2026-11-23T10:31:40.000+11:00",
+        "lastUpdated": "2026-12-16T09:06:00.000+11:00",
         "name": "BUSINESS TERM DEPOSIT",
         "description": "Business Term Deposit",
         "brand": "S",
@@ -1515,7 +1515,7 @@
         ],
         "productCategory": "TERM_DEPOSITS",
         "productId": "STANDARD_TERM_DEPOSIT",
-        "lastUpdated": "2026-11-23T10:28:21.000+11:00",
+        "lastUpdated": "2026-12-16T09:09:03.000+11:00",
         "name": "TERM DEPOSIT",
         "description": "Term Deposit",
         "brand": "S",

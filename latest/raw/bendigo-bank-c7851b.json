@@ -544,7 +544,6 @@
             "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
           }
         ],
-        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -552,6 +551,7 @@
             "additionalValue": "10000.00"
           }
         ],
+        "eligibility": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [
@@ -608,7 +608,6 @@
           }
         ],
         "eligibility": [],
-        "lendingRates": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",
@@ -629,6 +628,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "FIXED",
@@ -934,6 +934,21 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1000.00"
+          },
+          {
+            "constraintType": "MAX_BALANCE",
+            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.",
+            "additionalValue": "800000.00"
+          },
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1000.00"
+          }
+        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -950,21 +965,6 @@
           {
             "featureType": "OTHER",
             "additionalInfo": "At call, no early withdrawal notice required."
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1000.00"
-          },
-          {
-            "constraintType": "MAX_BALANCE",
-            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.",
-            "additionalValue": "800000.00"
-          },
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1000.00"
           }
         ],
         "eligibility": [
@@ -1500,7 +1500,6 @@
             "additionalValue": "You need to be an Australian citizen or resident"
           }
         ],
-        "lendingRates": [],
         "fees": [
           {
             "name": "International ATM Withdrawal",
@@ -1624,6 +1623,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -3486,26 +3486,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "features": [
-          {
-            "featureType": "NPP_ENABLED"
-          },
-          {
-            "featureType": "DIGITAL_BANKING",
-            "additionalInfo": "Ability for existing customers to open an account in e-banking"
-          },
-          {
-            "featureType": "UNLIMITED_TXNS",
-            "additionalInfo": "unlimited free e-banking transaction"
-          },
-          {
-            "featureType": "FREE_TXNS",
-            "additionalInfo": "2 free in branch cash withdrawals or transfers per month ",
-            "additionalValue": "2"
-          }
-        ],
         "eligibility": [],
-        "constraints": [],
         "fees": [
           {
             "name": "Bank Cheque Fee",
@@ -3546,6 +3527,25 @@
           }
         ],
         "lendingRates": [],
+        "constraints": [],
+        "features": [
+          {
+            "featureType": "NPP_ENABLED"
+          },
+          {
+            "featureType": "DIGITAL_BANKING",
+            "additionalInfo": "Ability for existing customers to open an account in e-banking"
+          },
+          {
+            "featureType": "UNLIMITED_TXNS",
+            "additionalInfo": "unlimited free e-banking transaction"
+          },
+          {
+            "featureType": "FREE_TXNS",
+            "additionalInfo": "2 free in branch cash withdrawals or transfers per month ",
+            "additionalValue": "2"
+          }
+        ],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -3673,6 +3673,17 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "5000.00"
+          },
+          {
+            "constraintType": "MAX_BALANCE",
+            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
+            "additionalValue": "800000.00"
+          }
+        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -3697,17 +3708,6 @@
           {
             "featureType": "OTHER",
             "additionalInfo": "31 day withdrawal notice if need to access funds before its maturity date."
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "5000.00"
-          },
-          {
-            "constraintType": "MAX_BALANCE",
-            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
-            "additionalValue": "800000.00"
           }
         ],
         "eligibility": [

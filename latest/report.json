@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T23:12:07.688Z",
+  "generatedAt": "2026-12-17T20:43:10.779Z",
   "crawl": {
-    "crawledAt": "2026-12-16T23:12:06.336Z",
+    "crawledAt": "2026-12-17T20:43:09.474Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
     "endpoints": 305,
-    "endpointsOk": 257,
+    "endpointsOk": 256,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -36,6 +36,12 @@
         "status": 404,
         "error": "http-404",
         "detail": "404 | Not found | Resource not found"
+      },
+      {
+        "brands": "Aussie Select",
+        "status": 422,
+        "error": "http-422",
+        "detail": "urn:au-cds:error:cds-all:Field/InvalidPage | Invalid Page | 0"
       },
       {
         "brands": "Australian Financial",
@@ -295,21 +301,20 @@
     "listVersions": {
       "3": 2,
       "4": 1,
-      "5": 254
+      "5": 253
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 12,
-      "7": 1473,
-      "": 1,
+      "7": 1475,
       "none": 1
     },
     "cors": {
-      "browserReady": 240,
-      "preflightOk": 242,
-      "exposesXv": 103,
-      "checked": 257
+      "browserReady": 239,
+      "preflightOk": 241,
+      "exposesXv": 102,
+      "checked": 256
     }
   },
   "products": {
@@ -317,17 +322,17 @@
       "TRANS_AND_SAVINGS_ACCOUNTS": 877,
       "TERM_DEPOSITS": 641
     },
-    "detailsOk": 1516,
-    "detailsMissing": 2,
+    "detailsOk": 1517,
+    "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 740,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 741,
       "TERM_DEPOSITS": 634
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1768,
+        "VARIABLE": 1776,
         "FIXED": 102,
         "BONUS": 243,
         "INTRODUCTORY": 40,
@@ -343,7 +348,7 @@
     },
     "tierMethods": {
       "WHOLE_BALANCE": 10065,
-      "PER_TIER": 1017
+      "PER_TIER": 1025
     }
   },
   "bonus": {
@@ -370,9 +375,8 @@
     {
       "code": "DETAIL_MISSING",
       "description": "In-scope product whose detail request failed",
-      "count": 2,
+      "count": 1,
       "examples": [
-        "Bank of Melbourne — BOMInvestmentCashAccounts: http-404 (404 | Resource Not Found | Product not found)",
         "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)"
       ]
     },
@@ -561,10 +565,10 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 372,
+      "count": 371,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
-        "AMP Bank GO —  AMP Bank GO 6 Month Business Term Deposit",
+        "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO Business Save",
         "AMP Bank GO — AMP Bank GO Everyday Business Account",
         "ANZ — Farm Management Deposit Fixed Term",
@@ -826,6 +830,16 @@
   ],
   "topTd12": [
     {
+      "brand": "People First Bank",
+      "product": "Term Deposit",
+      "productId": "78e74a3d-0266-49ea-9aa7-cb406845da8d",
+      "base": 0.0585,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.0585,
+      "note": "P1Y; Term Tier 12M: 12 month–24 month (WHOLE_BALANCE)"
+    },
+    {
       "brand": "Heritage",
       "product": "Term Deposit",
       "productId": "8f46d7ad-ed48-49a5-a13f-783d3f1102a5",
@@ -837,7 +851,7 @@
     },
     {
       "brand": "AMP Bank GO",
-      "product": " AMP Bank GO 12 Month Term Deposit",
+      "product": "AMP Bank GO 12 Month Term Deposit",
       "productId": "0dd889ec-6502-49ad-9f27-4fbd4d0003cd",
       "base": 0.058,
       "bonus": null,
@@ -964,30 +978,20 @@
       "intro": null,
       "headline": 0.056,
       "note": "P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
-    },
-    {
-      "brand": "RSL Money Prod",
-      "product": "RSL Member Investment Plus",
-      "productId": "TRPMA",
-      "base": 0.056,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.056,
-      "note": "at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
     }
   ],
   "td12Coverage": {
-    "products": 443,
-    "with12m": 137
+    "products": 444,
+    "with12m": 138
   },
   "review": {
     "stats": {
       "candidates": 163,
-      "reviewed": 160,
-      "rateOnly": 60,
+      "reviewed": 159,
+      "rateOnly": 61,
       "reworded": 0,
-      "stale": 3,
-      "queued": 3,
+      "stale": 4,
+      "queued": 4,
       "belowThreshold": 0,
       "threshold": 0.03
     },
@@ -1018,6 +1022,16 @@
         "name": "Reward Saver Account",
         "category": "TRANS_AND_SAVINGS_ACCOUNTS",
         "headline": 0.058499999999999996,
+        "reasons": [
+          "bonus/intro rows"
+        ]
+      },
+      {
+        "key": "people-first-and-heritage-bank-652172:d9772ff5-78d8-46c4-b489-caa0f05d4c98",
+        "brand": "People First Bank",
+        "name": "Dream Fund",
+        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
+        "headline": 0.058,
         "reasons": [
           "bonus/intro rows"
         ]

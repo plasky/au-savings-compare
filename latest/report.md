@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-16T23:12:06.336Z · report 2026-12-16T23:12:07.688Z
+Crawled 2026-12-17T20:43:09.474Z · report 2026-12-17T20:43:10.779Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-16T23:12:06.336Z · report 2026-12-16T23:12:07.688Z
 | Register brands (all industries) | 389 |
 | Brands in scope (banking + non-bank lending) | 305 |
 | Unique product endpoints crawled | 305 |
-| Endpoints answering | 257 / 305 |
+| Endpoints answering | 256 / 305 |
 | In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 877, TERM_DEPOSITS: 641 |
-| Product details fetched | 1516 ok, 2 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 740, TERM_DEPOSITS: 634 |
-| List endpoint versions (x-v) | 5: 254, 3: 2, 4: 1 |
-| Detail endpoint versions (x-v) | 7: 1473, 5: 16, 4: 13, 6: 12, : 1, none: 1 |
-| Browser-callable (CORS ok with x-v) | 240 / 257 |
+| Product details fetched | 1517 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 741, TERM_DEPOSITS: 634 |
+| List endpoint versions (x-v) | 5: 253, 3: 2, 4: 1 |
+| Detail endpoint versions (x-v) | 7: 1475, 5: 16, 4: 13, 6: 12, none: 1 |
+| Browser-callable (CORS ok with x-v) | 239 / 256 |
 
 ### Endpoints that failed
 
@@ -26,6 +26,7 @@ Crawled 2026-12-16T23:12:06.336Z · report 2026-12-16T23:12:07.688Z
 | Allstate Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | AMO | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Aussie Home Loans | 404 | http-404 | 404 \| Not found \| Resource not found |
+| Aussie Select | 422 | http-422 | urn:au-cds:error:cds-all:Field/InvalidPage \| Invalid Page \| 0 |
 | Australian Financial | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Sharia | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -74,10 +75,10 @@ Crawled 2026-12-16T23:12:06.336Z · report 2026-12-16T23:12:07.688Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1768, BONUS: 243, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1776, BONUS: 243, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
 | TERM_DEPOSITS | FIXED: 6302, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10065, PER_TIER: 1017
+Tier application methods: WHOLE_BALANCE: 10065, PER_TIER: 1025
 
 ## Bonus conditions
 
@@ -91,19 +92,20 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 163 | 160 | 60 | 3 | 3 | 0 |
+| 163 | 159 | 61 | 4 | 4 | 0 |
 
 | Brand | Product | Headline | Why |
 | --- | --- | --- | --- |
 | IMB Bank | Reward Saver Kick Start | 6.20% | bonus/intro rows |
 | Defence Bank Limited | iSaver | 5.85% | bonus/intro rows |
 | IMB Bank | Reward Saver Account | 5.85% | bonus/intro rows |
+| People First Bank | Dream Fund | 5.80% | bonus/intro rows |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
-| DETAIL_MISSING | 2 | In-scope product whose detail request failed |
+| DETAIL_MISSING | 1 | In-scope product whose detail request failed |
 | NO_DEPOSIT_RATES | 142 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
@@ -117,11 +119,10 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 | OVERLAPPING_BASE_ROWS | 22 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 16 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 372 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 371 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
-- Bank of Melbourne — BOMInvestmentCashAccounts: http-404 (404 | Resource Not Found | Product not found)
 - Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)
 
 </details>
@@ -261,7 +262,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 <details><summary>NON_PERSONAL_PRODUCT — examples</summary>
 
 - AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit
-- AMP Bank GO —  AMP Bank GO 6 Month Business Term Deposit
+- AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit
 - AMP Bank GO — AMP Bank GO Business Save
 - AMP Bank GO — AMP Bank GO Everyday Business Account
 - ANZ — Farm Management Deposit Fixed Term
@@ -303,12 +304,13 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 
 ## Top 12-month term deposits (personal AUD products)
 
-137 of 443 personal AUD term-deposit products have an identifiable 12-month rate.
+138 of 444 personal AUD term-deposit products have an identifiable 12-month rate.
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |
+| People First Bank | Term Deposit | 5.85% | P1Y; Term Tier 12M: 12 month–24 month (WHOLE_BALANCE) |
 | Heritage | Term Deposit | 5.85% | at maturity; $1,000 or more : $1,000–∞ (WHOLE_BALANCE) |
-| AMP Bank GO |  AMP Bank GO 12 Month Term Deposit | 5.80% | at maturity |
+| AMP Bank GO | AMP Bank GO 12 Month Term Deposit | 5.80% | at maturity |
 | UNITY BANK | Term Deposit | 5.80% | at maturity; Term Deposit_Tier: $1,000–$9,999,999 (WHOLE_BALANCE); Term Deposit_Tier: 12 … |
 | Heartland Bank | Term Deposit | 5.75% | at maturity; Term: 12 month–12 month (WHOLE_BALANCE); Amount: $5,000–∞ (WHOLE_BALANCE) |
 | Suncorp Bank | Term Deposit | 5.75% | at maturity; $5,000 to $99,999: $5,000–$99,999 (WHOLE_BALANCE) |
@@ -321,4 +323,3 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | Heartland Bank | Broker Term Deposit | 5.60% | at maturity; Term: 12 month–12 month (WHOLE_BALANCE); Amount: $10,000–$2,000,000 (WHOLE_B… |
 | RSL Money Prod | RSL Sub-Branch Investment Plus | 5.60% | at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE) |
 | RSL Money Prod | RSL Sub-Branch Income Plus | 5.60% | P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE) |
-| RSL Money Prod | RSL Member Investment Plus | 5.60% | at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE) |

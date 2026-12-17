@@ -13,15 +13,15 @@
     }
   ],
   "list": {
-    "ok": true,
-    "status": 200,
-    "version": "5",
-    "totalPages": 1,
-    "pagesFetched": 1,
-    "productCount": 12,
-    "categoryCounts": {
-      "RESIDENTIAL_MORTGAGES": 12
-    }
+    "ok": false,
+    "status": 422,
+    "version": null,
+    "error": "http-422",
+    "errorDetail": "urn:au-cds:error:cds-all:Field/InvalidPage | Invalid Page | 0",
+    "totalPages": null,
+    "pagesFetched": 0,
+    "productCount": 0,
+    "categoryCounts": {}
   },
   "products": []
 }

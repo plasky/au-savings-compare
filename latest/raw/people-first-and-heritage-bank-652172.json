@@ -266,11 +266,10 @@
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
         "productId": "14ec7f30-78ae-47ec-8437-dc615b8fc055",
-        "effectiveTo": "9999-12-31T00:00:00Z",
-        "lastUpdated": "2026-12-16T05:48:32.168Z",
+        "lastUpdated": "2026-12-17T04:00:10.2Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Offset",
-        "description": "An Offset Account is an everyday transaction account that can help reduce the interest charged on your home loan.",
+        "description": "An Offset Account is a transaction account that can help reduce the interest charged on your home loan.",
         "brand": "b111c64b-b6c9-eb11-a823-000d3a884a20",
         "brandName": "People First Bank",
         "isTailored": false,
@@ -293,13 +292,7 @@
         "features": [
           {
             "featureType": "NPP_ENABLED",
-            "additionalValue": "Enabled to receive Fast Payments.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
-          },
-          {
-            "featureType": "CARD_ACCESS",
-            "additionalValue": "Visa Debit Card",
-            "additionalInfo": "Card access with the convenience of payWave access",
+            "additionalValue": "Enabled to receive OSKO Payments.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
           },
           {
@@ -320,12 +313,12 @@
           },
           {
             "featureType": "DIGITAL_BANKING",
-            "additionalValue": "Easy access to your account 24/7 with the People’s Choice Smartphone and iPhone App, Internet Banking and Phone Banking.",
+            "additionalValue": "Easy access to your account 24/7 with the People First Bank App, Online Banking and Phone Banking.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/banking/ways-to-bank"
           },
           {
             "featureType": "UNLIMITED_TXNS",
-            "additionalValue": "Visa Debit Card 'credit' transactions, EFTPOS purchases (without cash withdrawals), ATM withdrawals, BPAY payments, Cash Deposits, Internet and Phone Banking transfers.",
+            "additionalValue": "Visa Debit Card 'credit' transactions, EFTPOS purchases (without cash withdrawals), ATM withdrawals, BPAY payments, Cash Deposits, Online and Phone Banking transfers.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
           },
           {
@@ -346,10 +339,6 @@
             "additionalValue": "Eligible Home Loan product",
             "additionalInfo": "Offset accounts are avaliable on our eligible variable home loan products",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
-          },
-          {
-            "eligibilityType": "RESIDENCY_STATUS",
-            "additionalValue": "Permanent residents of Australia who reside in Australia at the time of membership application are eligible for membership, regardless of citizenship status."
           },
           {
             "eligibilityType": "NATURAL_PERSON",
@@ -656,6 +645,28 @@
             },
             "currency": "AUD",
             "additionalInfo": "Payable if you fail to make repayments due under your credit contract and your account remains in arrears for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Final Demand",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "15.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Charged when demand is issued to request payment where no credit limit exists.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Notice of Enforcement fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Charged whenever an eforcement notice is issued in relation to a credit contract that is not secured by a mortgage over real property.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           }
         ]
@@ -1703,10 +1714,10 @@
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
         "productId": "525d32b2-bade-4a4b-ad84-4dc8353c78a4",
-        "lastUpdated": "2026-12-16T05:48:33.069Z",
+        "lastUpdated": "2026-12-17T05:45:40.468Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Community and Business Saver",
-        "description": "An online business savings account that allows you to access your funds via Internet and Smart Phone Banking. With competitive interest rates and no monthly account fees",
+        "description": "An online business savings account with competitive interest rates and no monthly account fees",
         "brand": "b111c64b-b6c9-eb11-a823-000d3a884a20",
         "brandName": "People First Bank",
         "isTailored": false,
@@ -1719,12 +1730,12 @@
         "features": [
           {
             "featureType": "NPP_ENABLED",
-            "additionalValue": "Enabled to send and receive Fast Payments.",
+            "additionalValue": "Enabled to send and receive OSKO Payments.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
           },
           {
             "featureType": "DIGITAL_BANKING",
-            "additionalValue": "Easy access to your account 24/7 with the People’s Choice Smartphone and iPhone App, Internet Banking and Phone Banking.",
+            "additionalValue": "Easy access to your account 24/7 with the People First Bank App, Online Banking and Phone Banking.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/banking/ways-to-bank"
           },
           {
@@ -1743,7 +1754,6 @@
           {
             "eligibilityType": "BUSINESS",
             "additionalValue": "Business and non-personal entities",
-            "additionalInfo": "Terms, conditions, fees, charges and lending criteria apply and are available on application",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/business-banking"
           }
         ],
@@ -1951,6 +1961,28 @@
             },
             "additionalInfo": "Applies to any, staff assisted or non staff assisted, transfer made to another People First Bank branded account. A fee will apply to any staff assisted transfer to a Heritage branded account or an account with another financial institution.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Final Demand",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "15.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Charged when demand is issued to request payment where no credit limit exists.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Company and Business Name Search",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "20.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies to each Company or Business Name Search completed",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           }
         ],
         "depositRates": [
@@ -1964,10 +1996,10 @@
               {
                 "additionalInfo": "Credit interest paid on full balance.",
                 "additionalInfoUri": "https://www.peoplefirstbank.com.au/rates/business-rates",
-                "name": "Business Online Account -$1 - $4,999",
+                "name": "Business Online Account - Tier 1",
                 "unitOfMeasure": "DOLLAR",
-                "minimumValue": "1.00",
-                "maximumValue": "4999.00"
+                "minimumValue": "0.00",
+                "maximumValue": "4999.99"
               }
             ],
             "depositRateType": "VARIABLE"
@@ -1982,7 +2014,7 @@
               {
                 "additionalInfo": "Credit interest paid on full balance.",
                 "additionalInfoUri": "https://www.peoplefirstbank.com.au/rates/business-rates",
-                "name": "Business Online Account >$5,000",
+                "name": "Business Online Account - Tier 2",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "5000.00"
               }
@@ -1999,11 +2031,10 @@
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
         "productId": "54256207-7199-45a9-b711-8f5d5cf6943a",
-        "effectiveTo": "9999-12-31T00:00:00Z",
-        "lastUpdated": "2026-12-16T05:48:33.278Z",
+        "lastUpdated": "2026-12-17T04:00:10.826Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Everyday Account",
-        "description": "Flexible transaction account with unlimited selected transactions with no monthly fee",
+        "description": "Flexible transaction account with unlimited transactions with no monthly fee",
         "brand": "b111c64b-b6c9-eb11-a823-000d3a884a20",
         "brandName": "People First Bank",
         "isTailored": false,
@@ -2016,13 +2047,7 @@
         "features": [
           {
             "featureType": "NPP_ENABLED",
-            "additionalValue": "Enabled to send and receive Fast Payments.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
-          },
-          {
-            "featureType": "CARD_ACCESS",
-            "additionalValue": "Visa Debit Card",
-            "additionalInfo": "Card access with the convenience of payWave access",
+            "additionalValue": "Enabled to send and receive OSKO Payments.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
           },
           {
@@ -2043,12 +2068,12 @@
           },
           {
             "featureType": "UNLIMITED_TXNS",
-            "additionalValue": "Make unlimited ATM and EFTPOS transactions, Visa Debit card ‘credit’ purchases, Direct Debits, BPAY®, and People’s Choice Credit Union Branch withdrawals.",
+            "additionalValue": "Make unlimited ATM and EFTPOS transactions, Visa Debit card ‘credit’ purchases, Direct Debits, BPAY®, and People First Bank Branch withdrawals.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
           },
           {
             "featureType": "DIGITAL_BANKING",
-            "additionalValue": "Easy access to your account 24/7 with the People’s Choice Smartphone and iPhone App, Internet Banking and Phone Banking.",
+            "additionalValue": "Easy access to your account 24/7 with the People First Bank App, Online Banking and Phone Banking.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/banking/ways-to-bank"
           },
           {
@@ -2061,13 +2086,8 @@
         "eligibility": [
           {
             "eligibilityType": "MIN_AGE",
-            "additionalValue": "12",
-            "additionalInfo": "12 years and over",
+            "additionalValue": "10",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
-          },
-          {
-            "eligibilityType": "RESIDENCY_STATUS",
-            "additionalValue": "Permanent residents of Australia who reside in Australia at the time of membership application are eligible for membership, regardless of citizenship status."
           },
           {
             "eligibilityType": "NATURAL_PERSON",
@@ -2332,6 +2352,28 @@
             },
             "currency": "AUD",
             "additionalInfo": "Payable if you fail to make repayments due under your credit contract and your account remains in arrears for a period of 20 days or more.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Final Demand",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "15.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Charged when demand is issued to request payment where no credit limit exists.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Notice of Enforcement fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Charged whenever an eforcement notice is issued in relation to a credit contract that is not secured by a mortgage over real property.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           }
         ]
@@ -2624,8 +2666,7 @@
       "productCategory": "TERM_DEPOSITS",
       "detail": {
         "productId": "78e74a3d-0266-49ea-9aa7-cb406845da8d",
-        "effectiveTo": "9999-12-31T00:00:00Z",
-        "lastUpdated": "2026-12-16T05:48:33.597Z",
+        "lastUpdated": "2026-12-17T04:00:11.198Z",
         "productCategory": "TERM_DEPOSITS",
         "name": "Term Deposit",
         "description": "A secure way to invest your money and earn a great return on your investment.",
@@ -2647,7 +2688,7 @@
           },
           {
             "featureType": "DIGITAL_BANKING",
-            "additionalValue": "Easy access to your account 24/7 with the People’s Choice Smartphone and iPhone App, Internet Banking and Phone Banking.",
+            "additionalValue": "Easy access to your account 24/7 with the People First Bank App, Online Banking and Phone Banking.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/banking/ways-to-bank"
           },
           {
@@ -2661,11 +2702,6 @@
             "additionalValue": "Business Term Investment option available",
             "additionalInfo": "A safe and secure way to invest your money and earn a great interest rate on your business' savings.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/business-banking/business-bank-accounts/business-term-deposit"
-          },
-          {
-            "featureType": "RELATIONSHIP_MANAGEMENT",
-            "additionalValue": "One to One Relationship Management available",
-            "additionalInfo": "Our Program One to One provides a higher level of personalised service to members that have significant business with the Credit Union, measured by borrowings and/or deposits. This is achieved by providing each member with their own Relationship Manager as a single point of contact for all their financial service needs."
           }
         ],
         "constraints": [
@@ -2694,86 +2730,7 @@
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/banking/term-deposit"
           }
         ],
-        "eligibility": [
-          {
-            "eligibilityType": "MIN_AGE",
-            "additionalValue": "12",
-            "additionalInfo": "12 years and older",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
-          },
-          {
-            "eligibilityType": "BUSINESS",
-            "additionalValue": "Business and non-personal entities",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/business-banking/business-bank-accounts/business-term-deposit"
-          },
-          {
-            "eligibilityType": "RESIDENCY_STATUS",
-            "additionalValue": "Permanent residents of Australia who reside in Australia at the time of membership application are eligible for membership, regardless of citizenship status."
-          }
-        ],
         "fees": [
-          {
-            "name": "Early Redemption Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "rateBased",
-            "rateBased": {
-              "rateType": "BALANCE",
-              "rate": "0.1"
-            },
-            "additionalValue": "Less than 20% = 80%, 20% to less than 40% = 60%, 40% to less than 60% = 60%, 60% to less than 80% = 20% and 80% and over = 10%",
-            "additionalInfo": "The amount by which the interest will be reduced depends on the percentage of the term that has elapsed as at the date of the withdrawal of funds from the Term Deposit.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Company and Business Name Search",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "20.00"
-            },
-            "additionalInfo": "Applies to each Company or Business Name Search completed",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Signature Verification",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "5.00"
-            },
-            "additionalInfo": "Applies when you request to withdraw funds without sufficient identification.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Duplicate/replacement Statement",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when you request us to provide a copy of a statement that has already been issued (including where you request a paper copy of an eStatement). Charged at the time the statement is requested.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Replacement Interest Statement",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "10.00"
-            },
-            "additionalInfo": "Applies when you request us to provide a copy of an interest statement that has already been issued. Charged at the time the statement is requested.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
-          {
-            "name": "Frequent Statement Fee",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "2.00"
-            },
-            "additionalInfo": "This fee applies to members who request a statement more regularly than the statement cycle specified in the Summary of Term Investment Accounts table in Chapter 7. Excludes eStatements, which are free of charge.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-148"
-          },
           {
             "name": "Early Redemption Fee",
             "feeType": "EVENT",
@@ -4198,10 +4155,10 @@
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
       "detail": {
         "productId": "d2849cce-36a7-4489-a93a-06899147fc57",
-        "lastUpdated": "2026-12-16T05:48:34.772Z",
+        "lastUpdated": "2026-12-17T04:00:12.596Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Community and Business Access",
-        "description": "A business account designed for high-transacting businesses and not-for-profit organisations offering a large number of free transactions each month.",
+        "description": "A business account designed for high-transacting businesses and not-for-profit organisations",
         "brand": "b111c64b-b6c9-eb11-a823-000d3a884a20",
         "brandName": "People First Bank",
         "isTailored": false,
@@ -4214,7 +4171,7 @@
         "features": [
           {
             "featureType": "NPP_ENABLED",
-            "additionalValue": "Enabled to send and receive Fast Payments.",
+            "additionalValue": "Enabled to send and receive OSKO Payments.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
           },
           {
@@ -4223,24 +4180,13 @@
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
           },
           {
-            "featureType": "DIGITAL_WALLET",
-            "additionalValue": "The Pays",
-            "additionalInfo": "Now you can tap and pay using your mobile phone for fast, convenient and secure payments.",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/banking/ways-to-bank/digital-wallet-payments"
-          },
-          {
             "featureType": "DIGITAL_BANKING",
-            "additionalValue": "Easy access to your account 24/7 with the People’s Choice Smartphone and iPhone App, Internet Banking and Phone Banking.",
+            "additionalValue": "Easy access to your account 24/7 with the People First Bank App, Online Banking and Phone Banking.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/banking/ways-to-bank"
           },
           {
-            "featureType": "CARD_ACCESS",
-            "additionalValue": "Visa Debit or Business Visa Debit ",
-            "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
-          },
-          {
             "featureType": "UNLIMITED_TXNS",
-            "additionalValue": "Visa Debit Card 'credit' transactions, EFTPOS purchases (without cash withdrawals), ATM withdrawals, BPAY payments, Cash Deposits, Internet and Phone Banking transfers.",
+            "additionalValue": "Visa Debit Card 'credit' transactions, EFTPOS purchases (without cash withdrawals), ATM withdrawals, BPAY payments, Cash Deposits, Online and Phone Banking transfers.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-2"
           },
           {
@@ -4259,7 +4205,6 @@
           {
             "eligibilityType": "BUSINESS",
             "additionalValue": "Business and non-personal entities",
-            "additionalInfo": "Terms, conditions, fees, charges and lending criteria apply and are available on application",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/business-banking/how-to-open-a-community-and-business-account"
           }
         ],
@@ -4500,6 +4445,39 @@
             "currency": "AUD",
             "additionalInfo": "Payable if you fail to make repayments due under your credit contract and your account remains in arrears for a period of 20 days or more.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Final Demand",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "15.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Charged when demand is issued to request payment where no credit limit exists.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Notice of Enforcement fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "25.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Charged whenever an eforcement notice is issued in relation to a credit contract that is not secured by a mortgage over real property.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
+          },
+          {
+            "name": "Company and Business Name Search",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "20.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Applies to each Company or Business Name Search completed",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf"
           }
         ]
       },
@@ -4513,7 +4491,7 @@
         "productId": "d9772ff5-78d8-46c4-b489-caa0f05d4c98",
         "effectiveFrom": "2021-09-20T00:00:00Z",
         "effectiveTo": "9999-12-31T00:00:00Z",
-        "lastUpdated": "2026-12-16T05:48:34.97Z",
+        "lastUpdated": "2026-12-17T05:45:41.681Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Dream Fund",
         "description": "A savings account that offers bonus interest in any month your account balance grows (not including interest credits)",
@@ -4529,7 +4507,7 @@
         "features": [
           {
             "featureType": "NPP_ENABLED",
-            "additionalValue": "Enabled to send and receive Fast Payments.",
+            "additionalValue": "Enabled to send and receive OSKO Payments.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/brc-8-6-1"
           },
           {
@@ -4539,7 +4517,7 @@
           },
           {
             "featureType": "DIGITAL_BANKING",
-            "additionalValue": "Easy access to your account 24/7 with the People’s Choice Smartphone and iPhone App, Internet Banking and Phone Banking.",
+            "additionalValue": "Easy access to your account 24/7 with the People First Bank App, Online Banking and Phone Banking.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/banking/ways-to-bank"
           },
           {
@@ -4555,10 +4533,6 @@
           }
         ],
         "eligibility": [
-          {
-            "eligibilityType": "RESIDENCY_STATUS",
-            "additionalValue": "Permanent residents of Australia who reside in Australia at the time of membership application are eligible for membership, regardless of citizenship status."
-          },
           {
             "eligibilityType": "NATURAL_PERSON",
             "additionalValue": "Personal Members Only"
@@ -4723,6 +4697,17 @@
             },
             "additionalInfo": "Applies to any, staff assisted or non staff assisted, transfer made to another People First Bank branded account. A fee will apply to any staff assisted transfer to a Heritage branded account or an account with another financial institution.",
             "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
+          },
+          {
+            "name": "Final Demand",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "15.00"
+            },
+            "currency": "AUD",
+            "additionalInfo": "Charged when demand is issued to request payment where no credit limit exists.",
+            "additionalInfoUri": "https://www.peoplefirstbank.com.au/-/media/project/peoplefirst/pfbwebsite/medialibrary/files/general/brochures/brc-8-6-2-fees-and-charges.pdf?rev=5e88251e8fbe4210a0651128cf2024ab"
           }
         ],
         "depositRates": [
@@ -4746,7 +4731,7 @@
             "tiers": [
               {
                 "additionalInfoUri": "https://www.peoplefirstbank.com.au/rates/bank-account-rates",
-                "name": "$0 - $100,000",
+                "name": "Dream Fund Tier 1",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "0.00",
                 "maximumValue": "100000.00",
@@ -4773,7 +4758,7 @@
             "tiers": [
               {
                 "additionalInfoUri": "https://www.peoplefirstbank.com.au/rates/bank-account-rates",
-                "name": "$100000.01 & above",
+                "name": "Dream Fund Tier 2",
                 "unitOfMeasure": "DOLLAR",
                 "minimumValue": "100000.01",
                 "rateApplicationMethod": "PER_TIER",

@@ -20,9 +20,9 @@
     "pagesFetched": 1,
     "productCount": 48,
     "categoryCounts": {
+      "TRANS_AND_SAVINGS_ACCOUNTS": 9,
       "TERM_DEPOSITS": 1,
       "RESIDENTIAL_MORTGAGES": 25,
-      "TRANS_AND_SAVINGS_ACCOUNTS": 9,
       "PERS_LOANS": 10,
       "CRED_AND_CHRG_CARDS": 3
     }
@@ -35,7 +35,7 @@
         "productId": "CREDITUNIONSA_INV",
         "effectiveFrom": "2019-04-04T00:00:00.000+11:00",
         "effectiveTo": "2099-06-01T00:00:00.000+10:00",
-        "lastUpdated": "2026-12-01T00:00:00.000+11:00",
+        "lastUpdated": "2026-12-18T00:00:00.000+11:00",
         "productCategory": "TERM_DEPOSITS",
         "name": "Term Deposit",
         "description": "Term Deposits allow you to lock away funds and earn a fixed interest rate for a set period, so you know exactly how much money you will earn. You can start with investing as little as $1,000. Term Deposits with terms of three, six or nine months automatically have interest paid at maturity. The interest may be paid to a savings account or reinvested. For terms of 12 months or longer, you can have interest paid to your savings account as regularly as fortnightly, monthly, quarterly or annually - it’s your choice!",
@@ -106,7 +106,7 @@
           },
           {
             "depositRateType": "FIXED",
-            "rate": "0.0555",
+            "rate": "0.057",
             "calculationFrequency": "P1D",
             "applicationType": "MATURITY",
             "applicationFrequency": "P5M",
@@ -390,7 +390,7 @@
         "productId": "CREDITUNIONSA_SAV_112",
         "effectiveFrom": "2015-06-01T00:00:00.000+10:00",
         "effectiveTo": "2099-06-01T00:00:00.000+10:00",
-        "lastUpdated": "2026-11-12T00:00:00.000+11:00",
+        "lastUpdated": "2026-12-18T00:00:00.000+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "55+ Account",
         "description": "Our 55+ Account is a transaction account available to all members aged 55 and over. It offers you the ability to earn higher returns without having to lock funds away and has no monthly account keeping fees. Whether you’re working, receiving a pension or retired, that combination is hard to beat. You can request a free Visa Debit Card with payWave which you can load into Google Pay, Apple Pay, Samsung Pay and Garmin Pay. Now you can pay for purchases using your smart device, wherever mobile payment systems are offered. Get unbeatable security through measures such as the Visa Zero Liability policy (which protects against unauthorised transactions) and our own 24/7 fraud monitoring service. You’ll also be able to temporarily lock your card (if you misplace it), plus block payWave, international and online transactions whenever you need to – using the Mobile Banking App or Internet Banking. Online banking with this account is available 24/7 with Internet Banking and our Mobile Banking App. Internet banking will provide you with eStatements as well as the means to securely message each other, reducing paper and postage costs.",
@@ -419,6 +419,10 @@
         "bundles": [],
         "features": [
           {
+            "featureType": "UNLIMITED_TXNS",
+            "additionalInfoUri": "https://www.creditunionsa.com.au/accounts/transaction-accounts/55-account/"
+          },
+          {
             "featureType": "CARD_ACCESS",
             "additionalValue": "Visa debit card",
             "additionalInfoUri": "https://www.creditunionsa.com.au/accounts/transaction-accounts/55-account/"
@@ -426,10 +430,6 @@
           {
             "featureType": "ADDITIONAL_CARDS",
             "additionalValue": "Null",
-            "additionalInfoUri": "https://www.creditunionsa.com.au/accounts/transaction-accounts/55-account/"
-          },
-          {
-            "featureType": "UNLIMITED_TXNS",
             "additionalInfoUri": "https://www.creditunionsa.com.au/accounts/transaction-accounts/55-account/"
           },
           {
@@ -628,6 +628,7 @@
                 "applicabilityConditions": [
                   {
                     "rateApplicabilityType": "ProductRateCondition",
+                    "additionalInfo": "An account for members over 55 years of age",
                     "additionalInfoUri": "https://www.creditunionsa.com.au/rates/savings-and-transaction-accounts/"
                   }
                 ],
@@ -650,6 +651,7 @@
                 "applicabilityConditions": [
                   {
                     "rateApplicabilityType": "ProductRateCondition",
+                    "additionalInfo": "An account for members over 55 years of age",
                     "additionalInfoUri": "https://www.creditunionsa.com.au/rates/savings-and-transaction-accounts/"
                   }
                 ],
@@ -672,6 +674,7 @@
                 "applicabilityConditions": [
                   {
                     "rateApplicabilityType": "ProductRateCondition",
+                    "additionalInfo": "An account for members over 55 years of age",
                     "additionalInfoUri": "https://www.creditunionsa.com.au/rates/savings-and-transaction-accounts/"
                   }
                 ],
@@ -1393,11 +1396,11 @@
         ],
         "fees": [
           {
-            "name": "Deposit Periodic",
-            "feeType": "PERIODIC",
+            "name": "Transaction",
+            "feeType": "TRANSACTION",
             "currency": "AUD",
-            "additionalValue": "No monthly or annual fees",
-            "additionalInfo": "Where permitted by the account terms and conditions, you can perform unlimited transactions of the following types and we will not charge you a transaction fee: ATM enquiry, ATM transfer, ATM withdrawal, Bank@Post deposit, Bank@Post withdrawal, BPAY payment, branch deposit, branch transfer, branch withdrawal, corporate cheque, direct credit, direct debit, EFTPOS cash withdrawal, EFTPOS purchase, internet banking transfer, overseas ATM enquiry, overseas ATM withdrawal, Member Contact Centre transfer or payment, mobile banking transfer, periodical payment, phone banking transfer, Visa debit cash advance, Visa debit purchase. Not all transaction types are permitted on all accounts.",
+            "additionalValue": "No transaction or withdrawal fees",
+            "additionalInfo": "Payable when you perform a transaction in a currency other than Australian dollars using a Visa card. This fee is included in the AUD amount debited to your account and comprises 2.00% charged by third parties and 1.00% charged by Credit Union SA",
             "additionalInfoUri": "https://www.creditunionsa.com.au/fees/accounts/",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {
@@ -1406,11 +1409,11 @@
             "discounts": []
           },
           {
-            "name": "Transaction",
-            "feeType": "TRANSACTION",
+            "name": "Deposit Periodic",
+            "feeType": "PERIODIC",
             "currency": "AUD",
-            "additionalValue": "No transaction or withdrawal fees",
-            "additionalInfo": "Payable when you perform a transaction in a currency other than Australian dollars using a Visa card. This fee is included in the AUD amount debited to your account and comprises 2.00% charged by third parties and 1.00% charged by Credit Union SA",
+            "additionalValue": "No monthly or annual fees",
+            "additionalInfo": "Where permitted by the account terms and conditions, you can perform unlimited transactions of the following types and we will not charge you a transaction fee: ATM enquiry, ATM transfer, ATM withdrawal, Bank@Post deposit, Bank@Post withdrawal, BPAY payment, branch deposit, branch transfer, branch withdrawal, corporate cheque, direct credit, direct debit, EFTPOS cash withdrawal, EFTPOS purchase, internet banking transfer, overseas ATM enquiry, overseas ATM withdrawal, Member Contact Centre transfer or payment, mobile banking transfer, periodical payment, phone banking transfer, Visa debit cash advance, Visa debit purchase. Not all transaction types are permitted on all accounts.",
             "additionalInfoUri": "https://www.creditunionsa.com.au/fees/accounts/",
             "feeMethodUType": "fixedAmount",
             "fixedAmount": {

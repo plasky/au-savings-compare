@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-17T20:43:09.474Z · report 2026-12-17T20:43:10.779Z
+Crawled 2026-12-18T20:41:42.314Z · report 2026-12-18T20:41:43.868Z
 
 ## Coverage
 
@@ -10,11 +10,11 @@ Crawled 2026-12-17T20:43:09.474Z · report 2026-12-17T20:43:10.779Z
 | Brands in scope (banking + non-bank lending) | 305 |
 | Unique product endpoints crawled | 305 |
 | Endpoints answering | 256 / 305 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 877, TERM_DEPOSITS: 641 |
-| Product details fetched | 1517 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 741, TERM_DEPOSITS: 634 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 876, TERM_DEPOSITS: 641 |
+| Product details fetched | 1516 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 740, TERM_DEPOSITS: 634 |
 | List endpoint versions (x-v) | 5: 253, 3: 2, 4: 1 |
-| Detail endpoint versions (x-v) | 7: 1475, 5: 16, 4: 13, 6: 12, none: 1 |
+| Detail endpoint versions (x-v) | 7: 1474, 5: 16, 4: 13, 6: 12, none: 1 |
 | Browser-callable (CORS ok with x-v) | 239 / 256 |
 
 ### Endpoints that failed
@@ -75,10 +75,10 @@ Crawled 2026-12-17T20:43:09.474Z · report 2026-12-17T20:43:10.779Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1776, BONUS: 243, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1763, BONUS: 243, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
 | TERM_DEPOSITS | FIXED: 6302, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10065, PER_TIER: 1025
+Tier application methods: WHOLE_BALANCE: 10065, PER_TIER: 1013
 
 ## Bonus conditions
 
@@ -92,7 +92,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 163 | 159 | 61 | 4 | 4 | 0 |
+| 162 | 157 | 61 | 4 | 4 | 1 |
 
 | Brand | Product | Headline | Why |
 | --- | --- | --- | --- |
@@ -116,7 +116,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 | TIER_LEGACY_CONDITIONS | 3 | Tier applicabilityConditions as a single object (pre-v6 shape) |
 | BONUS_FREE_TEXT_ONLY | 59 | Bonus rate whose conditions exist only as free text |
 | HEADLINE_IMPLAUSIBLE | 9 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
-| OVERLAPPING_BASE_ROWS | 22 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
+| OVERLAPPING_BASE_ROWS | 21 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 16 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
 | NON_PERSONAL_PRODUCT | 371 | Business / SMSF / trust / organisation product (to exclude for a household) |

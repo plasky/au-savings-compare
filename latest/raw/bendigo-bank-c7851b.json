@@ -316,7 +316,6 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "STUDENT",
@@ -337,6 +336,7 @@
             "additionalInfo": "You need to be an Australian citizen or resident"
           }
         ],
+        "constraints": [],
         "fees": [
           {
             "name": "Periodical Payment to Other Financial Institution",
@@ -764,6 +764,12 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
+          }
+        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -805,12 +811,6 @@
           },
           {
             "featureType": "NPP_PAYID"
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -934,21 +934,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1000.00"
-          },
-          {
-            "constraintType": "MAX_BALANCE",
-            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.",
-            "additionalValue": "800000.00"
-          },
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1000.00"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -965,6 +950,21 @@
           {
             "featureType": "OTHER",
             "additionalInfo": "At call, no early withdrawal notice required."
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1000.00"
+          },
+          {
+            "constraintType": "MAX_BALANCE",
+            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.",
+            "additionalValue": "800000.00"
+          },
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1000.00"
           }
         ],
         "eligibility": [
@@ -1072,6 +1072,12 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1.00"
+          }
+        ],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS",
@@ -1104,15 +1110,19 @@
             "featureType": "NPP_PAYID"
           }
         ],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "eligibility": [
           {
             "eligibilityType": "BUSINESS"
+          }
+        ],
+        "lendingRates": [],
+        "depositRates": [
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.0170000000000000",
+            "calculationFrequency": "P1D",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC"
           }
         ],
         "fees": [
@@ -1176,16 +1186,6 @@
             }
           }
         ],
-        "lendingRates": [],
-        "depositRates": [
-          {
-            "depositRateType": "VARIABLE",
-            "rate": "0.0170000000000000",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC"
-          }
-        ],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/business/business-savings-accounts/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -1210,6 +1210,12 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
+          }
+        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -1251,12 +1257,6 @@
           },
           {
             "featureType": "NPP_PAYID"
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -2047,8 +2047,8 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
         "eligibility": [],
+        "constraints": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -2226,6 +2226,7 @@
             "additionalInfo": "Existing customers only"
           }
         ],
+        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -2238,7 +2239,6 @@
             "additionalValue": "1.00"
           }
         ],
-        "eligibility": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",
@@ -3486,6 +3486,25 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "features": [
+          {
+            "featureType": "NPP_ENABLED"
+          },
+          {
+            "featureType": "DIGITAL_BANKING",
+            "additionalInfo": "Ability for existing customers to open an account in e-banking"
+          },
+          {
+            "featureType": "UNLIMITED_TXNS",
+            "additionalInfo": "unlimited free e-banking transaction"
+          },
+          {
+            "featureType": "FREE_TXNS",
+            "additionalInfo": "2 free in branch cash withdrawals or transfers per month ",
+            "additionalValue": "2"
+          }
+        ],
+        "constraints": [],
         "eligibility": [],
         "fees": [
           {
@@ -3527,25 +3546,6 @@
           }
         ],
         "lendingRates": [],
-        "constraints": [],
-        "features": [
-          {
-            "featureType": "NPP_ENABLED"
-          },
-          {
-            "featureType": "DIGITAL_BANKING",
-            "additionalInfo": "Ability for existing customers to open an account in e-banking"
-          },
-          {
-            "featureType": "UNLIMITED_TXNS",
-            "additionalInfo": "unlimited free e-banking transaction"
-          },
-          {
-            "featureType": "FREE_TXNS",
-            "additionalInfo": "2 free in branch cash withdrawals or transfers per month ",
-            "additionalValue": "2"
-          }
-        ],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -3673,17 +3673,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "5000.00"
-          },
-          {
-            "constraintType": "MAX_BALANCE",
-            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
-            "additionalValue": "800000.00"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -3708,6 +3697,17 @@
           {
             "featureType": "OTHER",
             "additionalInfo": "31 day withdrawal notice if need to access funds before its maturity date."
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "5000.00"
+          },
+          {
+            "constraintType": "MAX_BALANCE",
+            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
+            "additionalValue": "800000.00"
           }
         ],
         "eligibility": [

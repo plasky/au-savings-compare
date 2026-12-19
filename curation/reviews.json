@@ -2283,15 +2283,25 @@
       ]
     },
     "defence-bank-3d0eb5:117": {
-      "reviewKey": "c01889fc2ce77f5afe621f6b853be4b6430e3852a3b3cf9e4e697d5cde835a11",
-      "reviewedAt": "2026-11-21T22:55:33.516Z",
+      "reviewKey": "1df0e181bfe48a9e3410efecb91cd705eb6946b74f4a241d4113f7aea151bd33",
+      "reviewedAt": "2026-12-19T22:25:13.275Z",
       "rowSignatures": [
         "4b03c74600f943c1",
-        "13d4936d6bce7c13"
+        "e11c9eb29e61bd49"
       ],
+      "rowShapes": [
+        "a2010347578c3ded",
+        "2d057fb9d9c79d26"
+      ],
+      "rowCores": [
+        "cbb5eec49428b9ff",
+        "cb637ccc19a9c084"
+      ],
+      "shapeKey": "f55e1f1cfbd47720",
       "review": {
         "key": "defence-bank-3d0eb5:117",
-        "reviewKey": "c01889fc2ce77f5afe621f6b853be4b6430e3852a3b3cf9e4e697d5cde835a11",
+        "reviewKey": "1df0e181bfe48a9e3410efecb91cd705eb6946b74f4a241d4113f7aea151bd33",
+        "defaultRole": null,
         "rows": [
           {
             "index": 0,
@@ -2319,7 +2329,7 @@
                 "maxAge": null,
                 "period": "ONCE",
                 "externalOnly": null,
-                "description": "New accounts, funds not previously with Defence Bank"
+                "description": "First iSaver; new funds only"
               },
               {
                 "type": "BALANCE_CAP",
@@ -2329,7 +2339,7 @@
                 "maxAge": null,
                 "period": "NONE",
                 "externalOnly": null,
-                "description": ""
+                "description": "Up to $250,000"
               }
             ],
             "introMonths": 6,
@@ -2343,21 +2353,12 @@
           "newCustomersOnly": null,
           "jointAllowed": true,
           "restrictedTo": null,
-          "notes": "One iSaver per member; new funds only."
+          "notes": "One iSaver per membership; new funds only; not if you've held an iSaver before."
         },
         "statedHeadline": null,
-        "confidence": "medium",
-        "notes": "The 5.60% 'bonus' is a 6-month intro on new accounts up to $250k; no ongoing bonus."
-      },
-      "rowShapes": [
-        "a2010347578c3ded",
-        "c07a8594c7392d8f"
-      ],
-      "shapeKey": "f55e1f1cfbd47720",
-      "rowCores": [
-        "cbb5eec49428b9ff",
-        "3560527b52b4cbc2"
-      ]
+        "confidence": "high",
+        "notes": "Bank now publishes the 6-month bonus (5.35%) separately from the base; its site confirms 0.50 + 5.35 = 5.85% total. Previously the 5.85% total was published as the bonus, which overstated it by 0.50%."
+      }
     },
     "royal-automobile-club-of-queensland-racq-772781:404": {
       "reviewKey": "f4b20ba41afb7123d9e930f510655f6b1c45dd803c68b4ade4f35a88357bc159",
@@ -3673,18 +3674,28 @@
       ]
     },
     "imb-bank-198820:TSA-22-1": {
-      "reviewKey": "85eb8cf8e2758cba07dcfdbbbb7613b29524fa4d768f153ac55cba0fb9b397ff",
-      "reviewedAt": "2026-11-21T22:57:35.499Z",
+      "reviewKey": "043312e65c5283584b3fa6351876eec04b1ee111cf54cd30b7185ec6221fabd6",
+      "reviewedAt": "2026-12-19T22:25:13.275Z",
       "rowSignatures": [
         "393fb8db76992c7d",
-        "5b60b17e8344d46f",
         "5e137c544e6f2994",
-        "bf8fca3d34cea7d4",
-        "33bf6e18b14b551c"
+        "bf8fca3d34cea7d4"
       ],
+      "rowShapes": [
+        "c64fb4fdb31e0936",
+        "a19eecef2e0000b6",
+        "948abb82c2934d17"
+      ],
+      "rowCores": [
+        "0b244de1f99e54df",
+        "8ea2a1704cf357d3",
+        "20eaa59d276bff60"
+      ],
+      "shapeKey": "1f9ff24ba76f3e9f",
       "review": {
         "key": "imb-bank-198820:TSA-22-1",
-        "reviewKey": "85eb8cf8e2758cba07dcfdbbbb7613b29524fa4d768f153ac55cba0fb9b397ff",
+        "reviewKey": "043312e65c5283584b3fa6351876eec04b1ee111cf54cd30b7185ec6221fabd6",
+        "defaultRole": null,
         "rows": [
           {
             "index": 0,
@@ -3701,7 +3712,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "Deposit at least $50"
               },
               {
                 "type": "MAX_WITHDRAWALS",
@@ -3711,7 +3722,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "No withdrawals"
               }
             ],
             "introMonths": null,
@@ -3720,17 +3731,6 @@
           },
           {
             "index": 1,
-            "role": "BONUS",
-            "combine": "ADD_TO_BASE",
-            "alternativeSet": null,
-            "option": null,
-            "conditions": [],
-            "introMonths": null,
-            "termMonths": null,
-            "excludeReason": null
-          },
-          {
-            "index": 2,
             "role": "BASE",
             "combine": "ADD_TO_BASE",
             "alternativeSet": null,
@@ -3741,7 +3741,7 @@
             "excludeReason": null
           },
           {
-            "index": 3,
+            "index": 2,
             "role": "INTRO",
             "combine": "ADD_TO_BASE",
             "alternativeSet": null,
@@ -3755,7 +3755,7 @@
                 "maxAge": null,
                 "period": "ONCE",
                 "externalOnly": null,
-                "description": "Not previously held a Reward Saver"
+                "description": "Never held a Reward Saver"
               },
               {
                 "type": "MIN_DEPOSIT_AMOUNT",
@@ -3765,7 +3765,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "Deposit at least $50"
               },
               {
                 "type": "MAX_WITHDRAWALS",
@@ -3775,20 +3775,9 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "No withdrawals"
               }
             ],
-            "introMonths": 4,
-            "termMonths": null,
-            "excludeReason": null
-          },
-          {
-            "index": 4,
-            "role": "INTRO",
-            "combine": "ADD_TO_BASE",
-            "alternativeSet": null,
-            "option": null,
-            "conditions": [],
             "introMonths": 4,
             "termMonths": null,
             "excludeReason": null
@@ -3803,53 +3792,32 @@
           "notes": ""
         },
         "statedHeadline": null,
-        "confidence": "medium",
-        "notes": "No base rate (0%). Intro bonus stacks on the standard bonus and both need the monthly criteria. A PENSION_RECIPIENT eligibility tag looks spurious."
-      },
-      "rowShapes": [
-        "c64fb4fdb31e0936",
-        "dd52e99c1a15ee43",
-        "a19eecef2e0000b6",
-        "948abb82c2934d17",
-        "671eabe5772c98bc"
-      ],
-      "shapeKey": "89ced47a3ed8788c",
-      "rowCores": [
-        "0b244de1f99e54df",
-        "83a175188aa29117",
-        "8ea2a1704cf357d3",
-        "20eaa59d276bff60",
-        "32094e07624f7cae"
-      ]
+        "confidence": "high",
+        "notes": "Empty 0% rows and the stray pension tag are gone. No base rate; 3.70% bonus with a $50 deposit and no withdrawals, plus a 2.15% intro for the first 4 months on a first Reward Saver = 5.85%."
+      }
     },
     "imb-bank-198820:TSA-22-2": {
-      "reviewKey": "58a5360763f3dee9fcf080e35c45ebd547b67e096e343904586864ea8da8bd37",
-      "reviewedAt": "2026-11-28T22:25:09.222Z",
+      "reviewKey": "b06189acefc8cbbce37856ef2289399ceffe34807f1179110490caa88a19e7ad",
+      "reviewedAt": "2026-12-19T22:25:13.275Z",
       "rowSignatures": [
-        "a95f492888e7fc5d",
         "353607f726a27bac",
-        "1631180129d260d4",
-        "478e32111c6f4b41",
+        "dbf255d95a9a12eb",
         "5e137c544e6f2994"
       ],
       "rowShapes": [
-        "99bd62e949b8f70f",
         "0a339f380d385d74",
-        "94dff7549f0b9b31",
-        "26ddebb631df7864",
+        "eec75e3b5dbb1a76",
         "a19eecef2e0000b6"
       ],
       "rowCores": [
-        "2b3a06ae752f4a93",
         "095ff4250331980b",
-        "c2093159a631d402",
-        "83a175188aa29117",
+        "57bdc75c7697ed99",
         "8ea2a1704cf357d3"
       ],
-      "shapeKey": "f95b1ab81820c5bf",
+      "shapeKey": "590f50f5efc7c90b",
       "review": {
         "key": "imb-bank-198820:TSA-22-2",
-        "reviewKey": "58a5360763f3dee9fcf080e35c45ebd547b67e096e343904586864ea8da8bd37",
+        "reviewKey": "b06189acefc8cbbce37856ef2289399ceffe34807f1179110490caa88a19e7ad",
         "defaultRole": null,
         "rows": [
           {
@@ -3858,7 +3826,28 @@
             "combine": "ADD_TO_BASE",
             "alternativeSet": null,
             "option": null,
-            "conditions": [],
+            "conditions": [
+              {
+                "type": "MIN_DEPOSIT_AMOUNT",
+                "amount": 20,
+                "count": null,
+                "minAge": null,
+                "maxAge": null,
+                "period": "MONTH",
+                "externalOnly": null,
+                "description": "Deposit at least $20"
+              },
+              {
+                "type": "MAX_WITHDRAWALS",
+                "amount": null,
+                "count": 0,
+                "minAge": null,
+                "maxAge": null,
+                "period": "MONTH",
+                "externalOnly": null,
+                "description": "No withdrawals"
+              }
+            ],
             "introMonths": null,
             "termMonths": null,
             "excludeReason": null
@@ -3878,7 +3867,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "Deposit at least $20"
               },
               {
                 "type": "MAX_WITHDRAWALS",
@@ -3888,7 +3877,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "No withdrawals"
               }
             ],
             "introMonths": null,
@@ -3897,49 +3886,6 @@
           },
           {
             "index": 2,
-            "role": "BONUS",
-            "combine": "ADD_TO_BASE",
-            "alternativeSet": null,
-            "option": null,
-            "conditions": [
-              {
-                "type": "MIN_DEPOSIT_AMOUNT",
-                "amount": 20,
-                "count": null,
-                "minAge": null,
-                "maxAge": null,
-                "period": "MONTH",
-                "externalOnly": null,
-                "description": ""
-              },
-              {
-                "type": "MAX_WITHDRAWALS",
-                "amount": null,
-                "count": 0,
-                "minAge": null,
-                "maxAge": null,
-                "period": "MONTH",
-                "externalOnly": null,
-                "description": ""
-              }
-            ],
-            "introMonths": null,
-            "termMonths": null,
-            "excludeReason": null
-          },
-          {
-            "index": 3,
-            "role": "BONUS",
-            "combine": "ADD_TO_BASE",
-            "alternativeSet": null,
-            "option": null,
-            "conditions": [],
-            "introMonths": null,
-            "termMonths": null,
-            "excludeReason": null
-          },
-          {
-            "index": 4,
             "role": "BASE",
             "combine": "ADD_TO_BASE",
             "alternativeSet": null,
@@ -3959,8 +3905,8 @@
           "notes": ""
         },
         "statedHeadline": null,
-        "confidence": "medium",
-        "notes": "Kick Start bonus rose from 2.15% to 2.50% (to $100k) and stacks on the standard 3.70% bonus for 6.20%; both need a $20 deposit and no withdrawals. PENSION_RECIPIENT eligibility tag looks spurious."
+        "confidence": "high",
+        "notes": "Empty 0% rows and the stray pension tag are gone. 3.70% standard bonus plus 2.50% Kick Start bonus on the first $100k = 6.20%, with a $20 deposit and no withdrawals; no base rate."
       }
     },
     "up-548b16:up-saver": {
@@ -6671,16 +6617,27 @@
       ]
     },
     "people-first-and-heritage-bank-652172:d9772ff5-78d8-46c4-b489-caa0f05d4c98": {
-      "reviewKey": "197031c03285f6d3f7d7a440c5ea72243ddfb8283b5e342fd0232526217e2066",
-      "reviewedAt": "2026-11-21T22:59:23.736Z",
+      "reviewKey": "f82f0fdff01e38a987de6c59b12a9fd0d65d0ed6a3c09c2bc0639a30e718737a",
+      "reviewedAt": "2026-12-19T22:25:13.275Z",
       "rowSignatures": [
         "970fba9f8c142234",
-        "6e9eee9b1a1a3b1e",
-        "c11e9be4ba19039a"
+        "0185d7eea3c49346",
+        "bdb88bf511cfd27c"
       ],
+      "rowShapes": [
+        "c583a28495500d2e",
+        "348a48db497d896d",
+        "96394b5cb54211af"
+      ],
+      "rowCores": [
+        "cbb5eec49428b9ff",
+        "5d3de9fe03beeff4",
+        "575feb565e642633"
+      ],
+      "shapeKey": "408bab31476b9987",
       "review": {
         "key": "people-first-and-heritage-bank-652172:d9772ff5-78d8-46c4-b489-caa0f05d4c98",
-        "reviewKey": "197031c03285f6d3f7d7a440c5ea72243ddfb8283b5e342fd0232526217e2066",
+        "reviewKey": "f82f0fdff01e38a987de6c59b12a9fd0d65d0ed6a3c09c2bc0639a30e718737a",
         "defaultRole": null,
         "rows": [
           {
@@ -6709,7 +6666,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "Balance grows (excluding interest)"
               }
             ],
             "introMonths": null,
@@ -6731,7 +6688,7 @@
                 "maxAge": null,
                 "period": "MONTH",
                 "externalOnly": null,
-                "description": ""
+                "description": "Balance grows (excluding interest)"
               }
             ],
             "introMonths": null,
@@ -6745,23 +6702,12 @@
           "newCustomersOnly": null,
           "jointAllowed": null,
           "restrictedTo": null,
-          "notes": ""
+          "notes": "Personal members only."
         },
         "statedHeadline": null,
         "confidence": "high",
-        "notes": ""
-      },
-      "rowShapes": [
-        "c583a28495500d2e",
-        "6df3bc9ac926bec9",
-        "43e200858efc0004"
-      ],
-      "shapeKey": "b93eb4bad0a4da6f",
-      "rowCores": [
-        "cbb5eec49428b9ff",
-        "5d3de9fe03beeff4",
-        "575feb565e642633"
-      ]
+        "notes": "Only tier names and the residency note changed. 0.01 + 5.79 = 5.80% on the first $100k and 4.65% above, in any month the balance grows."
+      }
     },
     "revolut-0420b3:b3ad3f63-c3e5-4a92-ad48-e83edf32325e": {
       "reviewKey": "e81c4dd2f59915c804b90f681861c3996231a0dd10ce499581291c57b79e14cf",

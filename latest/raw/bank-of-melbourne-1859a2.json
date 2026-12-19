@@ -5070,10 +5070,7 @@
     {
       "productId": "BOMTrBusSocietyChequeAccount",
       "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
-      "detail": null,
-      "detailStatus": 404,
-      "detailVersion": "7",
-      "summary": {
+      "detail": {
         "productId": "BOMTrBusSocietyChequeAccount",
         "lastUpdated": "2026-10-23T08:52:13Z",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
@@ -5086,10 +5083,251 @@
           "termsUri": "https://www.bankofmelbourne.com.au/content/dam/bom/downloads/business/bank-accounts/business_accounts_terms.pdf",
           "eligibilityUri": "https://www.bankofmelbourne.com.au/business/bank-accounts/society-cheque-account",
           "feesAndPricingUri": "https://www.bankofmelbourne.com.au/content/dam/bom/downloads/business/bank-accounts/business_accounts_terms.pdf"
-        }
+        },
+        "features": [
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Ideal for schools, charities, community and sporting groups and government agencies"
+          },
+          {
+            "featureType": "UNLIMITED_TXNS",
+            "additionalInfo": "Unlimited monthly deposits and withdrawals"
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "$0 account-keeping fee"
+          },
+          {
+            "featureType": "DIGITAL_BANKING",
+            "additionalInfo": "Free unlimited access to Internet and Phone Banking"
+          },
+          {
+            "featureType": "DIGITAL_BANKING",
+            "additionalInfo": "With PayTo, you can see, review and authorise all new PayTo payments for things such as recurring bills, memberships and subscriptions before the money leaves your account."
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Deposit Only card: For approved office bearers"
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Make non-cash payments via services such as BPAY, Pay Anyone, OSKO, Overseas Telegraphic Transfer (OTT) and Direct Debit."
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Access at any Bank of Melbourne branch, Bank@Post, at all times with Internet and Phone Banking; and via express deposit, automatic payments and deposits and BPAY"
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Statements: At least every six months"
+          },
+          {
+            "featureType": "OTHER",
+            "additionalInfo": "Deposit, receive and access funds, and make payments through a variety of channels including in branch, online and telephone banking"
+          },
+          {
+            "featureType": "NOTIFICATIONS",
+            "additionalValue": "SMS and email alerts are available"
+          },
+          {
+            "featureType": "FRAUD_PROTECTION",
+            "additionalInfo": "The product includes limited range of FRAUD_PROTECTION features."
+          }
+        ],
+        "eligibility": [
+          {
+            "eligibilityType": "MIN_AGE",
+            "additionalValue": "18",
+            "additionalInfo": "Applicant plus all signatories"
+          },
+          {
+            "eligibilityType": "OTHER",
+            "additionalInfo": "Operating in Australia with an Australian address"
+          },
+          {
+            "eligibilityType": "OTHER",
+            "additionalInfo": "Not-for-profit organisations including charities, community and sporting groups, schools, government bodies, and registered political parties"
+          }
+        ],
+        "fees": [
+          {
+            "name": "Account Keeping Fee",
+            "feeType": "PERIODIC",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            },
+            "additionalValue": "P1M"
+          },
+          {
+            "name": "Internet Banking",
+            "feeType": "TRANSACTION",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Express Deposit",
+            "feeType": "DEPOSIT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Phone Banking",
+            "feeType": "TRANSACTION",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "EFTPOS",
+            "feeType": "TRANSACTION",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Bank@Post",
+            "feeType": "TRANSACTION",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Direct Credit",
+            "feeType": "DEPOSIT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Direct Debit",
+            "feeType": "WITHDRAWAL",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Staff assisted transactions",
+            "feeType": "TRANSACTION",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Periodical Payment",
+            "feeType": "PAYMENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "4.00"
+            }
+          },
+          {
+            "name": "Cheque Clearing (withdrawal)",
+            "feeType": "WITHDRAWAL",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Cheque Clearing (deposit)",
+            "feeType": "DEPOSIT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Frequent Statement Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Collection Item",
+            "feeType": "TRANSACTION",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Agency",
+            "feeType": "TRANSACTION",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "0.00"
+            }
+          },
+          {
+            "name": "Overdrawn Fee",
+            "feeType": "EVENT",
+            "feeMethodUType": "fixedAmount",
+            "fixedAmount": {
+              "amount": "15.00"
+            }
+          }
+        ],
+        "depositRates": [
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.00",
+            "calculationFrequency": "P1D",
+            "applicationType": "PERIODIC",
+            "applicationFrequency": "P1M",
+            "tiers": [
+              {
+                "name": "0 to 499",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "0.00",
+                "maximumValue": "499.00",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              }
+            ],
+            "applicabilityConditions": [
+              {
+                "rateApplicabilityType": "OTHER",
+                "additionalInfo": "Currently not applicable"
+              }
+            ]
+          },
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.00",
+            "calculationFrequency": "P1D",
+            "applicationType": "PERIODIC",
+            "applicationFrequency": "P1M",
+            "tiers": [
+              {
+                "name": "500 and over",
+                "unitOfMeasure": "DOLLAR",
+                "minimumValue": "500.00",
+                "rateApplicationMethod": "WHOLE_BALANCE"
+              }
+            ],
+            "applicabilityConditions": [
+              {
+                "rateApplicabilityType": "OTHER",
+                "additionalInfo": "Currently not applicable"
+              }
+            ]
+          }
+        ]
       },
-      "detailError": "http-404",
-      "detailErrorDetail": "404 | Resource Not Found | Product not found"
+      "detailStatus": 200,
+      "detailVersion": "7"
     },
     {
       "productId": "BOMTrBusStatutoryTrustAccount",

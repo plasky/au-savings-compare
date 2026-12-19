@@ -544,7 +544,6 @@
             "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
           }
         ],
-        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -552,6 +551,7 @@
             "additionalValue": "10000.00"
           }
         ],
+        "eligibility": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [
@@ -986,6 +986,7 @@
             "additionalInfo": "Subject to farm management deposit scheme eligibility guidelines."
           }
         ],
+        "lendingRates": [],
         "fees": [
           {
             "name": "Bank Cheque Fee",
@@ -998,7 +999,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -1072,12 +1072,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS",
@@ -1108,6 +1102,12 @@
           },
           {
             "featureType": "NPP_PAYID"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -2034,7 +2034,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -2048,6 +2047,7 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
+        "constraints": [],
         "eligibility": [],
         "fees": [
           {
@@ -2185,6 +2185,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -2194,7 +2195,6 @@
             "applicationType": "PERIODIC"
           }
         ],
-        "lendingRates": [],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/personal/transaction-accounts/everyday-account/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",

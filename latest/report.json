@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T19:57:30.013Z",
+  "generatedAt": "2026-12-19T22:29:34.694Z",
   "crawl": {
-    "crawledAt": "2026-12-19T19:57:27.959Z",
+    "crawledAt": "2026-12-19T22:29:32.598Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
@@ -312,8 +312,8 @@
       "4": 13,
       "5": 16,
       "6": 12,
-      "7": 1452,
-      "none": 1
+      "7": 1453,
+      "": 1
     },
     "cors": {
       "browserReady": 238,
@@ -327,17 +327,17 @@
       "TRANS_AND_SAVINGS_ACCOUNTS": 863,
       "TERM_DEPOSITS": 633
     },
-    "detailsOk": 1494,
-    "detailsMissing": 2,
+    "detailsOk": 1495,
+    "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 726,
+      "TRANS_AND_SAVINGS_ACCOUNTS": 727,
       "TERM_DEPOSITS": 626
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1723,
+        "VARIABLE": 1725,
         "FIXED": 102,
         "BONUS": 243,
         "INTRODUCTORY": 40,
@@ -352,7 +352,7 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 9941,
+      "WHOLE_BALANCE": 9943,
       "PER_TIER": 1003
     }
   },
@@ -380,9 +380,8 @@
     {
       "code": "DETAIL_MISSING",
       "description": "In-scope product whose detail request failed",
-      "count": 2,
+      "count": 1,
       "examples": [
-        "Bank of Melbourne — BOMTrBusSocietyChequeAccount: http-404 (404 | Resource Not Found | Product not found)",
         "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)"
       ]
     },
@@ -571,7 +570,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 367,
+      "count": 368,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -993,55 +992,14 @@
   "review": {
     "stats": {
       "candidates": 162,
-      "reviewed": 157,
+      "reviewed": 161,
       "rateOnly": 61,
       "reworded": 1,
-      "stale": 4,
-      "queued": 4,
+      "stale": 0,
+      "queued": 0,
       "belowThreshold": 1,
       "threshold": 0.03
     },
-    "top": [
-      {
-        "key": "imb-bank-198820:TSA-22-2",
-        "brand": "IMB Bank",
-        "name": "Reward Saver Kick Start",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.062,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      },
-      {
-        "key": "defence-bank-3d0eb5:117",
-        "brand": "Defence Bank Limited",
-        "name": "iSaver",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.058499999999999996,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      },
-      {
-        "key": "imb-bank-198820:TSA-22-1",
-        "brand": "IMB Bank",
-        "name": "Reward Saver Account",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.058499999999999996,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      },
-      {
-        "key": "people-first-and-heritage-bank-652172:d9772ff5-78d8-46c4-b489-caa0f05d4c98",
-        "brand": "People First Bank",
-        "name": "Dream Fund",
-        "category": "TRANS_AND_SAVINGS_ACCOUNTS",
-        "headline": 0.058,
-        "reasons": [
-          "bonus/intro rows"
-        ]
-      }
-    ]
+    "top": []
   }
 }

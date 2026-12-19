@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-19T19:57:27.959Z · report 2026-12-19T19:57:30.013Z
+Crawled 2026-12-19T22:29:32.598Z · report 2026-12-19T22:29:34.694Z
 
 ## Coverage
 
@@ -11,10 +11,10 @@ Crawled 2026-12-19T19:57:27.959Z · report 2026-12-19T19:57:30.013Z
 | Unique product endpoints crawled | 305 |
 | Endpoints answering | 255 / 305 |
 | In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 863, TERM_DEPOSITS: 633 |
-| Product details fetched | 1494 ok, 2 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 726, TERM_DEPOSITS: 626 |
+| Product details fetched | 1495 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 727, TERM_DEPOSITS: 626 |
 | List endpoint versions (x-v) | 5: 252, 3: 2, 4: 1 |
-| Detail endpoint versions (x-v) | 7: 1452, 5: 16, 4: 13, 6: 12, none: 1 |
+| Detail endpoint versions (x-v) | 7: 1453, 5: 16, 4: 13, 6: 12, : 1 |
 | Browser-callable (CORS ok with x-v) | 238 / 255 |
 
 ### Endpoints that failed
@@ -76,10 +76,10 @@ Crawled 2026-12-19T19:57:27.959Z · report 2026-12-19T19:57:30.013Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1723, BONUS: 243, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1725, BONUS: 243, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
 | TERM_DEPOSITS | FIXED: 6254, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 9941, PER_TIER: 1003
+Tier application methods: WHOLE_BALANCE: 9943, PER_TIER: 1003
 
 ## Bonus conditions
 
@@ -93,20 +93,13 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 162 | 157 | 61 | 4 | 4 | 1 |
-
-| Brand | Product | Headline | Why |
-| --- | --- | --- | --- |
-| IMB Bank | Reward Saver Kick Start | 6.20% | bonus/intro rows |
-| Defence Bank Limited | iSaver | 5.85% | bonus/intro rows |
-| IMB Bank | Reward Saver Account | 5.85% | bonus/intro rows |
-| People First Bank | Dream Fund | 5.80% | bonus/intro rows |
+| 162 | 161 | 61 | 0 | 0 | 1 |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
-| DETAIL_MISSING | 2 | In-scope product whose detail request failed |
+| DETAIL_MISSING | 1 | In-scope product whose detail request failed |
 | NO_DEPOSIT_RATES | 142 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
@@ -120,11 +113,10 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 | OVERLAPPING_BASE_ROWS | 21 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 16 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 367 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 368 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
-- Bank of Melbourne — BOMTrBusSocietyChequeAccount: http-404 (404 | Resource Not Found | Product not found)
 - Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)
 
 </details>

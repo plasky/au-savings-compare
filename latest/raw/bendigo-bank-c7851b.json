@@ -316,6 +316,7 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
+        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "STUDENT",
@@ -336,7 +337,6 @@
             "additionalInfo": "You need to be an Australian citizen or resident"
           }
         ],
-        "constraints": [],
         "fees": [
           {
             "name": "Periodical Payment to Other Financial Institution",
@@ -544,6 +544,7 @@
             "additionalInfoUri": "https://www.bendigobank.com.au/globalassets/documents/interestrates/schedule-for-bendigo-foreign-currency-at-call-deposit-account.pdf"
           }
         ],
+        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -551,7 +552,6 @@
             "additionalValue": "10000.00"
           }
         ],
-        "eligibility": [],
         "fees": [],
         "lendingRates": [],
         "depositRates": [
@@ -764,12 +764,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -811,6 +805,12 @@
           },
           {
             "featureType": "NPP_PAYID"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -1115,16 +1115,6 @@
             "eligibilityType": "BUSINESS"
           }
         ],
-        "lendingRates": [],
-        "depositRates": [
-          {
-            "depositRateType": "VARIABLE",
-            "rate": "0.0170000000000000",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC"
-          }
-        ],
         "fees": [
           {
             "name": "Branch Cash Withdrawal",
@@ -1186,6 +1176,16 @@
             }
           }
         ],
+        "lendingRates": [],
+        "depositRates": [
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.0170000000000000",
+            "calculationFrequency": "P1D",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC"
+          }
+        ],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/business/business-savings-accounts/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -1210,12 +1210,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -1257,6 +1251,12 @@
           },
           {
             "featureType": "NPP_PAYID"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
           }
         ],
         "eligibility": [
@@ -2034,6 +2034,7 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -2048,7 +2049,6 @@
           }
         ],
         "eligibility": [],
-        "constraints": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -2185,7 +2185,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -2195,6 +2194,7 @@
             "applicationType": "PERIODIC"
           }
         ],
+        "lendingRates": [],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/personal/transaction-accounts/everyday-account/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -2226,7 +2226,6 @@
             "additionalInfo": "Existing customers only"
           }
         ],
-        "eligibility": [],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
@@ -2239,6 +2238,7 @@
             "additionalValue": "1.00"
           }
         ],
+        "eligibility": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",

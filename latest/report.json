@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T20:41:43.868Z",
+  "generatedAt": "2026-12-19T19:57:30.013Z",
   "crawl": {
-    "crawledAt": "2026-12-18T20:41:42.314Z",
+    "crawledAt": "2026-12-19T19:57:27.959Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
     "endpoints": 305,
-    "endpointsOk": 256,
+    "endpointsOk": 255,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -66,6 +66,11 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "Central West CUL",
+        "status": 502,
+        "error": "http-502"
       },
       {
         "brands": "Collective Lending",
@@ -301,45 +306,45 @@
     "listVersions": {
       "3": 2,
       "4": 1,
-      "5": 253
+      "5": 252
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 12,
-      "7": 1474,
+      "7": 1452,
       "none": 1
     },
     "cors": {
-      "browserReady": 239,
-      "preflightOk": 241,
+      "browserReady": 238,
+      "preflightOk": 240,
       "exposesXv": 102,
-      "checked": 256
+      "checked": 255
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 876,
-      "TERM_DEPOSITS": 641
+      "TRANS_AND_SAVINGS_ACCOUNTS": 863,
+      "TERM_DEPOSITS": 633
     },
-    "detailsOk": 1516,
-    "detailsMissing": 1,
+    "detailsOk": 1494,
+    "detailsMissing": 2,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 740,
-      "TERM_DEPOSITS": 634
+      "TRANS_AND_SAVINGS_ACCOUNTS": 726,
+      "TERM_DEPOSITS": 626
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1763,
+        "VARIABLE": 1723,
         "FIXED": 102,
         "BONUS": 243,
         "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6302,
+        "FIXED": 6254,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -347,8 +352,8 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 10065,
-      "PER_TIER": 1013
+      "WHOLE_BALANCE": 9941,
+      "PER_TIER": 1003
     }
   },
   "bonus": {
@@ -375,8 +380,9 @@
     {
       "code": "DETAIL_MISSING",
       "description": "In-scope product whose detail request failed",
-      "count": 1,
+      "count": 2,
       "examples": [
+        "Bank of Melbourne — BOMTrBusSocietyChequeAccount: http-404 (404 | Resource Not Found | Product not found)",
         "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)"
       ]
     },
@@ -565,7 +571,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 371,
+      "count": 367,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -981,8 +987,8 @@
     }
   ],
   "td12Coverage": {
-    "products": 444,
-    "with12m": 138
+    "products": 436,
+    "with12m": 136
   },
   "review": {
     "stats": {

@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-18T20:41:42.314Z · report 2026-12-18T20:41:43.868Z
+Crawled 2026-12-19T19:57:27.959Z · report 2026-12-19T19:57:30.013Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-18T20:41:42.314Z · report 2026-12-18T20:41:43.868Z
 | Register brands (all industries) | 389 |
 | Brands in scope (banking + non-bank lending) | 305 |
 | Unique product endpoints crawled | 305 |
-| Endpoints answering | 256 / 305 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 876, TERM_DEPOSITS: 641 |
-| Product details fetched | 1516 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 740, TERM_DEPOSITS: 634 |
-| List endpoint versions (x-v) | 5: 253, 3: 2, 4: 1 |
-| Detail endpoint versions (x-v) | 7: 1474, 5: 16, 4: 13, 6: 12, none: 1 |
-| Browser-callable (CORS ok with x-v) | 239 / 256 |
+| Endpoints answering | 255 / 305 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 863, TERM_DEPOSITS: 633 |
+| Product details fetched | 1494 ok, 2 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 726, TERM_DEPOSITS: 626 |
+| List endpoint versions (x-v) | 5: 252, 3: 2, 4: 1 |
+| Detail endpoint versions (x-v) | 7: 1452, 5: 16, 4: 13, 6: 12, none: 1 |
+| Browser-callable (CORS ok with x-v) | 238 / 255 |
 
 ### Endpoints that failed
 
@@ -31,6 +31,7 @@ Crawled 2026-12-18T20:41:42.314Z · report 2026-12-18T20:41:43.868Z
 | Axis Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Sharia | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Better Mortgage Management | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Central West CUL | 502 | http-502 |  |
 | Collective Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | CSC Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Direct Credit Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -75,10 +76,10 @@ Crawled 2026-12-18T20:41:42.314Z · report 2026-12-18T20:41:43.868Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1763, BONUS: 243, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 6302, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1723, BONUS: 243, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
+| TERM_DEPOSITS | FIXED: 6254, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 10065, PER_TIER: 1013
+Tier application methods: WHOLE_BALANCE: 9941, PER_TIER: 1003
 
 ## Bonus conditions
 
@@ -105,7 +106,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
-| DETAIL_MISSING | 1 | In-scope product whose detail request failed |
+| DETAIL_MISSING | 2 | In-scope product whose detail request failed |
 | NO_DEPOSIT_RATES | 142 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
@@ -119,10 +120,11 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 | OVERLAPPING_BASE_ROWS | 21 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 16 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 371 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 367 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
+- Bank of Melbourne — BOMTrBusSocietyChequeAccount: http-404 (404 | Resource Not Found | Product not found)
 - Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)
 
 </details>
@@ -304,7 +306,7 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 
 ## Top 12-month term deposits (personal AUD products)
 
-138 of 444 personal AUD term-deposit products have an identifiable 12-month rate.
+136 of 436 personal AUD term-deposit products have an identifiable 12-month rate.
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |

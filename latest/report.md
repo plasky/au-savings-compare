@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-19T22:29:32.598Z · report 2026-12-19T22:29:34.694Z
+Crawled 2026-12-20T20:14:33.374Z · report 2026-12-20T20:14:34.652Z
 
 ## Coverage
 

@@ -608,6 +608,7 @@
           }
         ],
         "eligibility": [],
+        "lendingRates": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",
@@ -628,7 +629,6 @@
             }
           }
         ],
-        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "FIXED",
@@ -1209,7 +1209,6 @@
         "brandName": "Bendigo Bank",
         "isTailored": false,
         "bundles": [],
-        "cardArt": [],
         "features": [
           {
             "featureType": "OTHER",
@@ -1253,12 +1252,7 @@
             "featureType": "NPP_PAYID"
           }
         ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
+        "cardArt": [],
         "eligibility": [
           {
             "eligibilityType": "BUSINESS"
@@ -1430,6 +1424,12 @@
             "fixedAmount": {
               "amount": "3.750000"
             }
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
           }
         ],
         "lendingRates": [],
@@ -3673,6 +3673,17 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "5000.00"
+          },
+          {
+            "constraintType": "MAX_BALANCE",
+            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
+            "additionalValue": "800000.00"
+          }
+        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -3697,17 +3708,6 @@
           {
             "featureType": "OTHER",
             "additionalInfo": "31 day withdrawal notice if need to access funds before its maturity date."
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "5000.00"
-          },
-          {
-            "constraintType": "MAX_BALANCE",
-            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
-            "additionalValue": "800000.00"
           }
         ],
         "eligibility": [
@@ -4112,13 +4112,13 @@
             "featureType": "DIGITAL_BANKING"
           }
         ],
-        "eligibility": [],
         "constraints": [
           {
             "constraintType": "MIN_BALANCE",
             "additionalValue": "1000.00"
           }
         ],
+        "eligibility": [],
         "fees": [
           {
             "name": "Cash Withdrawal (in branch)",

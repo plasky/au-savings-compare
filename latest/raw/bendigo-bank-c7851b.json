@@ -608,7 +608,6 @@
           }
         ],
         "eligibility": [],
-        "lendingRates": [],
         "fees": [
           {
             "name": "Bank Cheque Withdrawal",
@@ -629,6 +628,7 @@
             }
           }
         ],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "FIXED",
@@ -1072,6 +1072,13 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "lendingRates": [],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1.00"
+          }
+        ],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS",
@@ -1104,15 +1111,18 @@
             "featureType": "NPP_PAYID"
           }
         ],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "eligibility": [
           {
             "eligibilityType": "BUSINESS"
+          }
+        ],
+        "depositRates": [
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.0170000000000000",
+            "calculationFrequency": "P1D",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC"
           }
         ],
         "fees": [
@@ -1176,16 +1186,6 @@
             }
           }
         ],
-        "lendingRates": [],
-        "depositRates": [
-          {
-            "depositRateType": "VARIABLE",
-            "rate": "0.0170000000000000",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC"
-          }
-        ],
         "additionalInformation": {
           "overviewUri": "https://www.bendigobank.com.au/business/business-savings-accounts/",
           "termsUri": "https://www.bendigobank.com.au/disclosure-documents/",
@@ -1209,6 +1209,7 @@
         "brandName": "Bendigo Bank",
         "isTailored": false,
         "bundles": [],
+        "cardArt": [],
         "features": [
           {
             "featureType": "OTHER",
@@ -1252,7 +1253,12 @@
             "featureType": "NPP_PAYID"
           }
         ],
-        "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "1.00"
+          }
+        ],
         "eligibility": [
           {
             "eligibilityType": "BUSINESS"
@@ -1424,12 +1430,6 @@
             "fixedAmount": {
               "amount": "3.750000"
             }
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "1.00"
           }
         ],
         "lendingRates": [],
@@ -2034,6 +2034,8 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [],
+        "eligibility": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -2047,8 +2049,6 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
-        "constraints": [],
-        "eligibility": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -3605,8 +3605,8 @@
             "additionalInfo": "Grow your balance every month "
           }
         ],
-        "fees": [],
         "lendingRates": [],
+        "fees": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -3673,17 +3673,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "OPENING_BALANCE",
-            "additionalValue": "5000.00"
-          },
-          {
-            "constraintType": "MAX_BALANCE",
-            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
-            "additionalValue": "800000.00"
-          }
-        ],
         "features": [
           {
             "featureType": "OTHER",
@@ -3708,6 +3697,17 @@
           {
             "featureType": "OTHER",
             "additionalInfo": "31 day withdrawal notice if need to access funds before its maturity date."
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "OPENING_BALANCE",
+            "additionalValue": "5000.00"
+          },
+          {
+            "constraintType": "MAX_BALANCE",
+            "additionalInfo": "The total of all FMD’s held in a client’s name must not exceed $800,000.00",
+            "additionalValue": "800000.00"
           }
         ],
         "eligibility": [
@@ -4099,6 +4099,12 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1000.00"
+          }
+        ],
         "features": [
           {
             "featureType": "BILL_PAYMENT",
@@ -4110,12 +4116,6 @@
           },
           {
             "featureType": "DIGITAL_BANKING"
-          }
-        ],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1000.00"
           }
         ],
         "eligibility": [],

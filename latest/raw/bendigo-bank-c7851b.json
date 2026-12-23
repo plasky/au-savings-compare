@@ -1072,13 +1072,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "lendingRates": [],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1.00"
-          }
-        ],
         "features": [
           {
             "featureType": "UNLIMITED_TXNS",
@@ -1111,18 +1104,15 @@
             "featureType": "NPP_PAYID"
           }
         ],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1.00"
+          }
+        ],
         "eligibility": [
           {
             "eligibilityType": "BUSINESS"
-          }
-        ],
-        "depositRates": [
-          {
-            "depositRateType": "VARIABLE",
-            "rate": "0.0170000000000000",
-            "calculationFrequency": "P1D",
-            "applicationFrequency": "P1M",
-            "applicationType": "PERIODIC"
           }
         ],
         "fees": [
@@ -1184,6 +1174,16 @@
             "fixedAmount": {
               "amount": "3.750000"
             }
+          }
+        ],
+        "lendingRates": [],
+        "depositRates": [
+          {
+            "depositRateType": "VARIABLE",
+            "rate": "0.0170000000000000",
+            "calculationFrequency": "P1D",
+            "applicationFrequency": "P1M",
+            "applicationType": "PERIODIC"
           }
         ],
         "additionalInformation": {
@@ -1658,15 +1658,15 @@
         "isTailored": true,
         "bundles": [],
         "cardArt": [],
-        "features": [
-          {
-            "featureType": "DIGITAL_BANKING"
-          }
-        ],
         "constraints": [
           {
             "constraintType": "OPENING_BALANCE",
             "additionalValue": "5000.00"
+          }
+        ],
+        "features": [
+          {
+            "featureType": "DIGITAL_BANKING"
           }
         ],
         "eligibility": [],
@@ -2034,8 +2034,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [],
-        "eligibility": [],
         "features": [
           {
             "featureType": "DIGITAL_BANKING",
@@ -2049,6 +2047,8 @@
             "additionalValue": "A card is available for the product to access funds"
           }
         ],
+        "constraints": [],
+        "eligibility": [],
         "fees": [
           {
             "name": "Staff Assisted Transaction In Branch Fee",
@@ -3598,15 +3598,15 @@
             "additionalInfo": "Ability for existing customers to open an account in e-banking"
           }
         ],
-        "constraints": [],
         "eligibility": [
           {
             "eligibilityType": "OTHER",
             "additionalInfo": "Grow your balance every month "
           }
         ],
-        "lendingRates": [],
+        "constraints": [],
         "fees": [],
+        "lendingRates": [],
         "depositRates": [
           {
             "depositRateType": "VARIABLE",
@@ -4099,12 +4099,6 @@
         "isTailored": false,
         "bundles": [],
         "cardArt": [],
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "1000.00"
-          }
-        ],
         "features": [
           {
             "featureType": "BILL_PAYMENT",
@@ -4116,6 +4110,12 @@
           },
           {
             "featureType": "DIGITAL_BANKING"
+          }
+        ],
+        "constraints": [
+          {
+            "constraintType": "MIN_BALANCE",
+            "additionalValue": "1000.00"
           }
         ],
         "eligibility": [],

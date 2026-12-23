@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T21:39:13.391Z",
+  "generatedAt": "2026-12-23T21:28:49.290Z",
   "crawl": {
-    "crawledAt": "2026-12-22T21:39:12.059Z",
+    "crawledAt": "2026-12-23T21:28:47.146Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
@@ -344,6 +344,11 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "QBANK",
+        "status": 502,
+        "error": "http-502"
+      },
+      {
         "brands": "RAM Trucks Finance",
         "status": 403,
         "error": "http-403"
@@ -407,12 +412,6 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
-      },
-      {
-        "brands": "St.George Bank",
-        "status": 406,
-        "error": "http-406",
-        "detail": "406 | Unsupported Version | Value 1 is invalid for the x-v header. Versions available: 5"
       },
       {
         "brands": "State Custodians",
@@ -508,8 +507,9 @@
       "4": 13,
       "5": 16,
       "6": 12,
-      "7": 1433,
-      "none": 2
+      "7": 1431,
+      "none": 1,
+      "": 1
     },
     "cors": {
       "browserReady": 199,
@@ -520,50 +520,50 @@
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 849,
-      "TERM_DEPOSITS": 628
+      "TRANS_AND_SAVINGS_ACCOUNTS": 853,
+      "TERM_DEPOSITS": 622
     },
-    "detailsOk": 1476,
+    "detailsOk": 1474,
     "detailsMissing": 1,
     "withDepositRates": {
       "TRANS_AND_SAVINGS_ACCOUNTS": 717,
-      "TERM_DEPOSITS": 621
+      "TERM_DEPOSITS": 615
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1671,
-        "FIXED": 94,
-        "BONUS": 235,
-        "INTRODUCTORY": 38,
+        "VARIABLE": 1707,
+        "FIXED": 102,
+        "BONUS": 241,
+        "INTRODUCTORY": 40,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6139,
-        "BONUS": 12,
+        "FIXED": 6151,
+        "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
         "VARIABLE": 60
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 9812,
-      "PER_TIER": 991
+      "WHOLE_BALANCE": 9817,
+      "PER_TIER": 994
     }
   },
   "bonus": {
-    "rows": 250,
-    "withStructured": 159,
+    "rows": 260,
+    "withStructured": 171,
     "freeTextOnly": 59,
     "structuredOnly": 0,
-    "neither": 32,
+    "neither": 30,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 54,
-      "MIN_DEPOSIT_AMOUNT": 86,
-      "DEPOSIT_BALANCE_INCREASED": 48,
+      "MIN_DEPOSIT_AMOUNT": 94,
+      "DEPOSIT_BALANCE_INCREASED": 54,
       "MAX_WITHDRAWAL_AMOUNT": 7,
-      "ONLINE_ONLY": 11,
+      "ONLINE_ONLY": 15,
       "MIN_PURCHASES": 11,
       "EXISTING_CUST": 8,
       "NEW_ACCOUNTS": 4,
@@ -584,7 +584,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 138,
+      "count": 142,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -727,7 +727,7 @@
     {
       "code": "OVERLAPPING_BASE_ROWS",
       "description": "Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating",
-      "count": 20,
+      "count": 21,
       "examples": [
         "ANZ — Farm Management Deposit Fixed Term: 5 base rates at $10k",
         "Bank of China — PassbookSaving AUD Statement : 2 base rates at $10k",
@@ -740,7 +740,7 @@
     {
       "code": "INTRO_MAYBE_TOTAL",
       "description": "Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base",
-      "count": 15,
+      "count": 16,
       "examples": [
         "Bank of Melbourne — Maxi Saver: base 1.25%, intro 4.15%",
         "Bank of Queensland — Business WebSavings Account: base 1.50%, intro 5.00%",
@@ -766,7 +766,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 362,
+      "count": 367,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -1111,16 +1111,6 @@
       "note": "at maturity; Term: 12 month–12 month (WHOLE_BALANCE); Amount: $10,000–$2,000,000 (WHOLE_BALANCE)"
     },
     {
-      "brand": "QBANK",
-      "product": "Term Deposit 12 Month",
-      "productId": "I12_Term_12",
-      "base": 0.0565,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.0565,
-      "note": "at maturity; Term Deposit 12 Month_Tier_3: $250,000–$9,999,999 (WHOLE_BALANCE); Term Deposit 12 Month_Tier_3: 12 month–12 month (WHOLE_BALANCE)"
-    },
-    {
       "brand": "AMB Bank Product ",
       "product": "Teen Plus",
       "productId": "4f86dc3e-4af2-40a4-adcf-210d341f538f",
@@ -1179,17 +1169,27 @@
       "intro": null,
       "headline": 0.056,
       "note": "P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
+    },
+    {
+      "brand": "RSL Money Prod",
+      "product": "RSL Member Investment Plus",
+      "productId": "TRPMA",
+      "base": 0.056,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.056,
+      "note": "at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
     }
   ],
   "td12Coverage": {
-    "products": 432,
+    "products": 425,
     "with12m": 132
   },
   "review": {
     "stats": {
-      "candidates": 158,
-      "reviewed": 157,
-      "rateOnly": 61,
+      "candidates": 161,
+      "reviewed": 160,
+      "rateOnly": 60,
       "reworded": 1,
       "stale": 0,
       "queued": 0,

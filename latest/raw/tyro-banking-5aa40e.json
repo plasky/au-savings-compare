@@ -47,28 +47,8 @@
         "brandName": "Tyro Banking",
         "constraints": [
           {
-            "additionalInfo": "You can hold a maximum of 10 accounts for this product.",
-            "additionalValue": "10.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
             "additionalInfo": "You can only hold a maximum of 1 card per person, per account for this product.",
             "additionalValue": "1.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "Maximum single transaction limit of $20,000.",
-            "additionalValue": "20000.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "Daily domestic single card transaction limit of $20,000.",
-            "additionalValue": "20000.00",
-            "constraintType": "MAX_LIMIT"
-          },
-          {
-            "additionalInfo": "Maximum cumulative value of transactions is $100,000 per day.",
-            "additionalValue": "100000.00",
             "constraintType": "MAX_LIMIT"
           },
           {
@@ -77,7 +57,12 @@
             "constraintType": "MAX_LIMIT"
           },
           {
-            "additionalInfo": "International single card transaction limit of $20,000.",
+            "additionalInfo": "Maximum cumulative value of transactions is $100,000 per day.",
+            "additionalValue": "100000.00",
+            "constraintType": "MAX_LIMIT"
+          },
+          {
+            "additionalInfo": "Daily domestic single card transaction limit of $20,000.",
             "additionalValue": "20000.00",
             "constraintType": "MAX_LIMIT"
           },
@@ -87,13 +72,28 @@
             "constraintType": "MIN_LIMIT"
           },
           {
+            "additionalInfo": "Single cash ATM/POS withdrawal limit of $2,009.99.",
+            "additionalValue": "2009.99",
+            "constraintType": "MAX_LIMIT"
+          },
+          {
+            "additionalInfo": "International single card transaction limit of $20,000.",
+            "additionalValue": "20000.00",
+            "constraintType": "MAX_LIMIT"
+          },
+          {
             "additionalInfo": "Offline transaction limit of $250.",
             "additionalValue": "250.00",
             "constraintType": "MAX_LIMIT"
           },
           {
-            "additionalInfo": "Single cash ATM/POS withdrawal limit of $2,009.99.",
-            "additionalValue": "2009.99",
+            "additionalInfo": "Maximum single transaction limit of $20,000.",
+            "additionalValue": "20000.00",
+            "constraintType": "MAX_LIMIT"
+          },
+          {
+            "additionalInfo": "You can hold a maximum of 10 accounts for this product.",
+            "additionalValue": "10.00",
             "constraintType": "MAX_LIMIT"
           }
         ],
@@ -112,18 +112,6 @@
         ],
         "features": [
           {
-            "additionalInfo": "The product includes fraud protection functionality.",
-            "featureType": "FRAUD_PROTECTION"
-          },
-          {
-            "additionalInfo": "Make transfers and send payments in real time.",
-            "featureType": "NPP_ENABLED"
-          },
-          {
-            "additionalInfo": "You can access your accounts on your mobile for all your online banking.",
-            "featureType": "DIGITAL_BANKING"
-          },
-          {
             "additionalValue": "Link your transaction account to VISA® debit card.",
             "featureType": "CARD_ACCESS"
           },
@@ -132,8 +120,20 @@
             "featureType": "NOTIFICATIONS"
           },
           {
+            "additionalInfo": "The product includes fraud protection functionality.",
+            "featureType": "FRAUD_PROTECTION"
+          },
+          {
+            "additionalInfo": "Make transfers and send payments in real time.",
+            "featureType": "NPP_ENABLED"
+          },
+          {
             "additionalInfo": "Use this account to make and received PayID payments.",
             "featureType": "NPP_PAYID"
+          },
+          {
+            "additionalInfo": "You can access your accounts on your mobile for all your online banking.",
+            "featureType": "DIGITAL_BANKING"
           }
         ],
         "isTailored": false,

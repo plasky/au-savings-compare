@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-23T21:28:47.146Z · report 2026-12-23T21:28:49.290Z
+Crawled 2026-12-24T21:26:50.122Z · report 2026-12-24T21:26:51.517Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-23T21:28:47.146Z · report 2026-12-23T21:28:49.290Z
 | Register brands (all industries) | 389 |
 | Brands in scope (banking + non-bank lending) | 305 |
 | Unique product endpoints crawled | 305 |
-| Endpoints answering | 216 / 305 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 853, TERM_DEPOSITS: 622 |
-| Product details fetched | 1474 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 717, TERM_DEPOSITS: 615 |
-| List endpoint versions (x-v) | 5: 213, 3: 2, 4: 1 |
-| Detail endpoint versions (x-v) | 7: 1431, 5: 16, 4: 13, 6: 12, none: 1, : 1 |
-| Browser-callable (CORS ok with x-v) | 199 / 216 |
+| Endpoints answering | 207 / 305 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 754, TERM_DEPOSITS: 571 |
+| Product details fetched | 1323 ok, 2 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 630, TERM_DEPOSITS: 565 |
+| List endpoint versions (x-v) | 5: 204, 3: 2, 4: 1 |
+| Detail endpoint versions (x-v) | 7: 1282, 5: 16, 4: 13, 6: 12 |
+| Browser-callable (CORS ok with x-v) | 190 / 207 |
 
 ### Endpoints that failed
 
@@ -36,8 +36,11 @@ Crawled 2026-12-23T21:28:47.146Z · report 2026-12-23T21:28:49.290Z
 | Australian Financial | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Axis Sharia | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Bank of us | 0 | UND_ERR_CONNECT_TIMEOUT |  |
+| Bendigo Bank | 0 | UND_ERR_CONNECT_TIMEOUT |  |
 | Bentley Financial Services Australia | 403 | http-403 |  |
 | Better Mortgage Management | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Central Murray Bank | 404 | http-404 |  |
 | Central West CUL | 502 | http-502 |  |
 | Collective Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Connective Advance | 403 | http-403 |  |
@@ -54,14 +57,17 @@ Crawled 2026-12-23T21:28:47.146Z · report 2026-12-23T21:28:49.290Z
 | Finsure Thrive | 403 | http-403 |  |
 | Folio Mortgage & Finance (AL&M) | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | FreedomLend | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Greater Bank | 0 | timeout |  |
 | Greenhouse Mortgages | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Greenline Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Horizon Bank | 502 | http-502 |  |
 | humm | 403 | http-403 |  |
 | Ijarah Finance | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Ikhlas Finance Australia | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | INEOS Grenadier Financial Services | 403 | http-403 |  |
 | Infinity Group | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Jaguar Financial Services | 403 | http-403 |  |
+| Laboratories Credit Union | 404 | http-404 |  |
 | Lamborghini Financial Services | 403 | http-403 |  |
 | Land Rover Financial Services | 403 | http-403 |  |
 | LDV Financial Services | 403 | http-403 |  |
@@ -73,6 +79,7 @@ Crawled 2026-12-23T21:28:47.146Z · report 2026-12-23T21:28:49.290Z
 | Mortgage Ezy | 403 | http-403 |  |
 | Mortgage Street | 200 | invalid-json |  |
 | Mortgageway | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Newcastle Permanent | 0 | UND_ERR_CONNECT_TIMEOUT |  |
 | Nissan Financial Services | 403 | http-403 |  |
 | ORANGE CREDIT UNION LTD | 404 | http-404 |  |
 | Origin Mortgage Management Services | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
@@ -97,10 +104,12 @@ Crawled 2026-12-23T21:28:47.146Z · report 2026-12-23T21:28:49.290Z
 | So Money | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | State Custodians | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Synergy Home Loans | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| The Mac | 404 | http-404 |  |
 | The Sydney Home Loan Centre | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Thinktank by LMG | 403 | http-403 |  |
 | Thinktank | 403 | http-403 |  |
 | Thriday | 0 | ENOTFOUND |  |
+| TMCU | 404 | http-404 |  |
 | Tradies Finance | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Volkswagen Financial Services | 403 | http-403 |  |
 | Volvo Car Financial Services | 403 | http-403 |  |
@@ -115,31 +124,31 @@ Crawled 2026-12-23T21:28:47.146Z · report 2026-12-23T21:28:49.290Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1707, BONUS: 241, FIXED: 102, INTRODUCTORY: 40, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 6151, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1529, BONUS: 219, FIXED: 102, INTRODUCTORY: 38, BUNDLE_BONUS: 3 |
+| TERM_DEPOSITS | FIXED: 5519, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 9817, PER_TIER: 994
+Tier application methods: WHOLE_BALANCE: 8691, PER_TIER: 901
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 260 | 171 (66%) | 0 (0%) | 59 (23%) | 30 (12%) |
+| 238 | 169 (71%) | 0 (0%) | 51 (21%) | 18 (8%) |
 
-Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT_BALANCE_INCREASED: 54, OTHER: 18, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
+Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT_BALANCE_INCREASED: 52, OTHER: 18, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
 ## Claude review queue (weekly, in chat)
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 161 | 160 | 60 | 0 | 0 | 1 |
+| 149 | 148 | 54 | 0 | 0 | 1 |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
-| DETAIL_MISSING | 1 | In-scope product whose detail request failed |
-| NO_DEPOSIT_RATES | 142 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
+| DETAIL_MISSING | 2 | In-scope product whose detail request failed |
+| NO_DEPOSIT_RATES | 128 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
 | INTRO_WITHOUT_DURATION | 1 | INTRODUCTORY rate without an ISO 8601 duration in additionalValue |
@@ -147,16 +156,17 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 | TIER_MAX_ZERO | 58 | Tier maximumValue of 0 (often meant as "no maximum") |
 | TIER_NUMERIC_VALUES | 140 | Tier min/max sent as numbers instead of strings |
 | TIER_LEGACY_CONDITIONS | 3 | Tier applicabilityConditions as a single object (pre-v6 shape) |
-| BONUS_FREE_TEXT_ONLY | 59 | Bonus rate whose conditions exist only as free text |
-| HEADLINE_IMPLAUSIBLE | 9 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
-| OVERLAPPING_BASE_ROWS | 21 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
-| INTRO_MAYBE_TOTAL | 16 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
-| NON_AUD_PRODUCT | 41 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 367 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| BONUS_FREE_TEXT_ONLY | 51 | Bonus rate whose conditions exist only as free text |
+| HEADLINE_IMPLAUSIBLE | 8 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
+| OVERLAPPING_BASE_ROWS | 20 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
+| INTRO_MAYBE_TOTAL | 15 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
+| NON_AUD_PRODUCT | 40 | Foreign-currency product (to exclude) |
+| NON_PERSONAL_PRODUCT | 345 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
 - Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)
+- BankSA — BSAForeignCurrencyAccount: http-404 (404 | Resource Not Found | Product not found)
 
 </details>
 
@@ -250,12 +260,12 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 <details><summary>HEADLINE_IMPLAUSIBLE — examples</summary>
 
-- Bendigo Bank — Bendigo Reward Saver: base 0.10% + bonus 10.30%
 - Defence Bank Limited — Salute Account: base 4.25% + bonus 6.00%
 - My State PM Production — Bonus Saver: base — + bonus 10.95%
 - Traditional Credit Union — S1 Everyday Account: base 200.00% + bonus —
 - Traditional Credit Union — S2 Budget Account: base 200.00% + bonus —
 - Traditional Credit Union — S3 Christmas Club Account: base 225.00% + bonus —
+- Traditional Credit Union — S4 Family/Clan/Group Account: base 225.00% + bonus —
 
 </details>
 
@@ -311,7 +321,6 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | --- | --- | --- | --- | --- | --- | --- |
 | Revolut | Revolut Instant Access Savings | 5.55% | — | 6.50% | 12.05% | 4 base alternatives; intro may be total |
 | My State PM Production | Bonus Saver | — | 10.95% | — | 10.95% | 2 bonuses stacked |
-| Bendigo Bank | Bendigo Reward Saver | 0.10% | 10.30% | — | 10.40% | 2 bonuses stacked |
 | Defence Bank Limited | Salute Account | 4.25% | 6.00% | — | 10.25% |  |
 | Rabobank | High Interest Savings Account | 4.30% | — | 2.25% | 6.55% |  |
 | ING BANK (Australia) Ltd | Savings Booster | 2.75% | 3.15% | 0.60% | 6.50% |  |
@@ -320,7 +329,6 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | Virgin Money Australia | Virgin Money Boost Saver | 0.05% | 6.25% | — | 6.30% | 2 bonuses stacked |
 | Westpac | Westpac eSaver | 1.25% | 1.00% | 4.05% | 6.30% | 2 bonuses stacked; intro may be total |
 | Bank of Queensland | Future Saver Account | 0.05% | 6.20% | — | 6.25% |  |
-| Newcastle Permanent | Smart Saver Account (under 25) | 0.05% | 6.20% | — | 6.25% |  |
 | IMB Bank | Reward Saver Kick Start | 0.00% | 6.20% | — | 6.20% | 2 bonuses stacked |
 | Westpac | Westpac Life | 0.10% | 6.10% | — | 6.20% | 2 bonuses stacked |
 | Bank Australia | Bonus Saver | 0.10% | 5.50% | 0.50% | 6.10% |  |
@@ -334,10 +342,12 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | bcu | Bonus Saver | 0.05% | — | 5.80% | 5.85% | intro may be total |
 | FIRST OPTION BANK | SAVINGS + BONUS | 0.25% | 5.60% | — | 5.85% |  |
 | ME Bank | HomeME | 0.05% | 5.80% | — | 5.85% |  |
+| P&N Bank | Hi Saver Account | 0.05% | — | 5.80% | 5.85% | intro may be total |
+| St.George Bank | Maxi Saver | 1.25% | 0.45% | 4.15% | 5.85% | intro may be total |
 
 ## Top 12-month term deposits (personal AUD products)
 
-132 of 425 personal AUD term-deposit products have an identifiable 12-month rate.
+115 of 379 personal AUD term-deposit products have an identifiable 12-month rate.
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |

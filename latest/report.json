@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T21:28:49.290Z",
+  "generatedAt": "2026-12-24T21:26:51.517Z",
   "crawl": {
-    "crawledAt": "2026-12-23T21:28:47.146Z",
+    "crawledAt": "2026-12-24T21:26:50.122Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
     "endpoints": 305,
-    "endpointsOk": 216,
+    "endpointsOk": 207,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -92,6 +92,16 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "Bank of us",
+        "status": 0,
+        "error": "UND_ERR_CONNECT_TIMEOUT"
+      },
+      {
+        "brands": "Bendigo Bank",
+        "status": 0,
+        "error": "UND_ERR_CONNECT_TIMEOUT"
+      },
+      {
         "brands": "Bentley Financial Services Australia",
         "status": 403,
         "error": "http-403"
@@ -101,6 +111,11 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "Central Murray Bank",
+        "status": 404,
+        "error": "http-404"
       },
       {
         "brands": "Central West CUL",
@@ -191,6 +206,11 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "Greater Bank",
+        "status": 0,
+        "error": "timeout"
+      },
+      {
         "brands": "Greenhouse Mortgages",
         "status": 400,
         "error": "http-400",
@@ -201,6 +221,11 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "Horizon Bank",
+        "status": 502,
+        "error": "http-502"
       },
       {
         "brands": "humm",
@@ -234,6 +259,11 @@
         "brands": "Jaguar Financial Services",
         "status": 403,
         "error": "http-403"
+      },
+      {
+        "brands": "Laboratories Credit Union",
+        "status": 404,
+        "error": "http-404"
       },
       {
         "brands": "Lamborghini Financial Services",
@@ -293,6 +323,11 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "Newcastle Permanent",
+        "status": 0,
+        "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       {
         "brands": "Nissan Financial Services",
@@ -426,6 +461,11 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "The Mac",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
         "brands": "The Sydney Home Loan Centre",
         "status": 400,
         "error": "http-400",
@@ -445,6 +485,11 @@
         "brands": "Thriday",
         "status": 0,
         "error": "ENOTFOUND"
+      },
+      {
+        "brands": "TMCU",
+        "status": 404,
+        "error": "http-404"
       },
       {
         "brands": "Tradies Finance",
@@ -501,46 +546,44 @@
     "listVersions": {
       "3": 2,
       "4": 1,
-      "5": 213
+      "5": 204
     },
     "detailVersions": {
       "4": 13,
       "5": 16,
       "6": 12,
-      "7": 1431,
-      "none": 1,
-      "": 1
+      "7": 1282
     },
     "cors": {
-      "browserReady": 199,
-      "preflightOk": 201,
-      "exposesXv": 64,
-      "checked": 216
+      "browserReady": 190,
+      "preflightOk": 192,
+      "exposesXv": 63,
+      "checked": 207
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 853,
-      "TERM_DEPOSITS": 622
+      "TRANS_AND_SAVINGS_ACCOUNTS": 754,
+      "TERM_DEPOSITS": 571
     },
-    "detailsOk": 1474,
-    "detailsMissing": 1,
+    "detailsOk": 1323,
+    "detailsMissing": 2,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 717,
-      "TERM_DEPOSITS": 615
+      "TRANS_AND_SAVINGS_ACCOUNTS": 630,
+      "TERM_DEPOSITS": 565
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1707,
+        "VARIABLE": 1529,
         "FIXED": 102,
-        "BONUS": 241,
-        "INTRODUCTORY": 40,
+        "BONUS": 219,
+        "INTRODUCTORY": 38,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 6151,
+        "FIXED": 5519,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -548,20 +591,20 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 9817,
-      "PER_TIER": 994
+      "WHOLE_BALANCE": 8691,
+      "PER_TIER": 901
     }
   },
   "bonus": {
-    "rows": 260,
-    "withStructured": 171,
-    "freeTextOnly": 59,
+    "rows": 238,
+    "withStructured": 169,
+    "freeTextOnly": 51,
     "structuredOnly": 0,
-    "neither": 30,
+    "neither": 18,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 54,
       "MIN_DEPOSIT_AMOUNT": 94,
-      "DEPOSIT_BALANCE_INCREASED": 54,
+      "DEPOSIT_BALANCE_INCREASED": 52,
       "MAX_WITHDRAWAL_AMOUNT": 7,
       "ONLINE_ONLY": 15,
       "MIN_PURCHASES": 11,
@@ -576,15 +619,16 @@
     {
       "code": "DETAIL_MISSING",
       "description": "In-scope product whose detail request failed",
-      "count": 1,
+      "count": 2,
       "examples": [
-        "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)"
+        "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)",
+        "BankSA — BSAForeignCurrencyAccount: http-404 (404 | Resource Not Found | Product not found)"
       ]
     },
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 142,
+      "count": 128,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -701,7 +745,7 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 59,
+      "count": 51,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
@@ -714,20 +758,20 @@
     {
       "code": "HEADLINE_IMPLAUSIBLE",
       "description": "Base + stacked bonuses at $10k above 9% — likely a \"total rate\" bonus double-counted, or bad data",
-      "count": 9,
+      "count": 8,
       "examples": [
-        "Bendigo Bank — Bendigo Reward Saver: base 0.10% + bonus 10.30%",
         "Defence Bank Limited — Salute Account: base 4.25% + bonus 6.00%",
         "My State PM Production — Bonus Saver: base — + bonus 10.95%",
         "Traditional Credit Union — S1 Everyday Account: base 200.00% + bonus —",
         "Traditional Credit Union — S2 Budget Account: base 200.00% + bonus —",
-        "Traditional Credit Union — S3 Christmas Club Account: base 225.00% + bonus —"
+        "Traditional Credit Union — S3 Christmas Club Account: base 225.00% + bonus —",
+        "Traditional Credit Union — S4 Family/Clan/Group Account: base 225.00% + bonus —"
       ]
     },
     {
       "code": "OVERLAPPING_BASE_ROWS",
       "description": "Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating",
-      "count": 21,
+      "count": 20,
       "examples": [
         "ANZ — Farm Management Deposit Fixed Term: 5 base rates at $10k",
         "Bank of China — PassbookSaving AUD Statement : 2 base rates at $10k",
@@ -740,7 +784,7 @@
     {
       "code": "INTRO_MAYBE_TOTAL",
       "description": "Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base",
-      "count": 16,
+      "count": 15,
       "examples": [
         "Bank of Melbourne — Maxi Saver: base 1.25%, intro 4.15%",
         "Bank of Queensland — Business WebSavings Account: base 1.50%, intro 5.00%",
@@ -753,7 +797,7 @@
     {
       "code": "NON_AUD_PRODUCT",
       "description": "Foreign-currency product (to exclude)",
-      "count": 41,
+      "count": 40,
       "examples": [
         "Arab Bank Australia Ltd Prod — Swiss Francs/CHF Term Deposit (Monthly)",
         "Arab Bank Australia Ltd Prod — EURO Term Deposit (Monthly)",
@@ -766,7 +810,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 367,
+      "count": 345,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -796,16 +840,6 @@
       "bonus": 0.1095,
       "intro": null,
       "headline": 0.1095,
-      "note": "2 bonuses stacked"
-    },
-    {
-      "brand": "Bendigo Bank",
-      "product": "Bendigo Reward Saver",
-      "productId": "cb6f3716-4e76-4e5b-b79d-0720756a21ac",
-      "base": 0.001,
-      "bonus": 0.103,
-      "intro": null,
-      "headline": 0.104,
       "note": "2 bonuses stacked"
     },
     {
@@ -882,16 +916,6 @@
       "brand": "Bank of Queensland",
       "product": "Future Saver Account",
       "productId": "1c906e88-5c03-ee11-8f6e-00224814d330",
-      "base": 0.0005,
-      "bonus": 0.062,
-      "intro": null,
-      "headline": 0.0625,
-      "note": ""
-    },
-    {
-      "brand": "Newcastle Permanent",
-      "product": "Smart Saver Account (under 25)",
-      "productId": "AC_smartsaveryouth",
       "base": 0.0005,
       "bonus": 0.062,
       "intro": null,
@@ -1027,6 +1051,26 @@
       "intro": null,
       "headline": 0.0585,
       "note": ""
+    },
+    {
+      "brand": "P&N Bank",
+      "product": "Hi Saver Account",
+      "productId": "37",
+      "base": 0.0005,
+      "bonus": null,
+      "intro": 0.058,
+      "headline": 0.0585,
+      "note": "intro may be total"
+    },
+    {
+      "brand": "St.George Bank",
+      "product": "Maxi Saver",
+      "productId": "STGSavMaxiSaver",
+      "base": 0.0125,
+      "bonus": 0.0045,
+      "intro": 0.0415,
+      "headline": 0.0585,
+      "note": "intro may be total"
     }
   ],
   "topTd12": [
@@ -1182,14 +1226,14 @@
     }
   ],
   "td12Coverage": {
-    "products": 425,
-    "with12m": 132
+    "products": 379,
+    "with12m": 115
   },
   "review": {
     "stats": {
-      "candidates": 161,
-      "reviewed": 160,
-      "rateOnly": 60,
+      "candidates": 149,
+      "reviewed": 148,
+      "rateOnly": 54,
       "reworded": 1,
       "stale": 0,
       "queued": 0,

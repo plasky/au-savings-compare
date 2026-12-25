@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T21:26:51.517Z",
+  "generatedAt": "2026-12-25T21:29:37.215Z",
   "crawl": {
-    "crawledAt": "2026-12-24T21:26:50.122Z",
+    "crawledAt": "2026-12-25T21:29:35.379Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
     "endpoints": 305,
-    "endpointsOk": 207,
+    "endpointsOk": 206,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -514,6 +514,11 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "Woolworths Team Bank",
+        "status": 521,
+        "error": "http-521"
+      },
+      {
         "brands": "Xin Financial Pty Ltd",
         "status": 400,
         "error": "http-400",
@@ -544,46 +549,45 @@
       }
     ],
     "listVersions": {
-      "3": 2,
+      "3": 1,
       "4": 1,
       "5": 204
     },
     "detailVersions": {
-      "4": 13,
       "5": 16,
       "6": 12,
-      "7": 1282
+      "7": 1283
     },
     "cors": {
-      "browserReady": 190,
-      "preflightOk": 192,
+      "browserReady": 189,
+      "preflightOk": 191,
       "exposesXv": 63,
-      "checked": 207
+      "checked": 206
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 754,
-      "TERM_DEPOSITS": 571
+      "TRANS_AND_SAVINGS_ACCOUNTS": 749,
+      "TERM_DEPOSITS": 563
     },
-    "detailsOk": 1323,
-    "detailsMissing": 2,
+    "detailsOk": 1311,
+    "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 630,
-      "TERM_DEPOSITS": 565
+      "TRANS_AND_SAVINGS_ACCOUNTS": 625,
+      "TERM_DEPOSITS": 557
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1529,
+        "VARIABLE": 1523,
         "FIXED": 102,
-        "BONUS": 219,
+        "BONUS": 217,
         "INTRODUCTORY": 38,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 5519,
+        "FIXED": 5511,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -591,16 +595,16 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 8691,
-      "PER_TIER": 901
+      "WHOLE_BALANCE": 8675,
+      "PER_TIER": 897
     }
   },
   "bonus": {
-    "rows": 238,
+    "rows": 236,
     "withStructured": 169,
     "freeTextOnly": 51,
     "structuredOnly": 0,
-    "neither": 18,
+    "neither": 16,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 54,
       "MIN_DEPOSIT_AMOUNT": 94,
@@ -619,16 +623,15 @@
     {
       "code": "DETAIL_MISSING",
       "description": "In-scope product whose detail request failed",
-      "count": 2,
+      "count": 1,
       "examples": [
-        "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)",
-        "BankSA — BSAForeignCurrencyAccount: http-404 (404 | Resource Not Found | Product not found)"
+        "Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)"
       ]
     },
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 128,
+      "count": 129,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -722,7 +725,7 @@
     {
       "code": "TIER_NUMERIC_VALUES",
       "description": "Tier min/max sent as numbers instead of strings",
-      "count": 140,
+      "count": 120,
       "examples": [
         "Credit Union SA — 55+ Account: tier 55+ Account < $50,000 min=0 max=undefined",
         "Credit Union SA — 55+ Account: tier 55+ Account $50,000 - $250,000 min=50000 max=undefined",
@@ -1226,13 +1229,13 @@
     }
   ],
   "td12Coverage": {
-    "products": 379,
-    "with12m": 115
+    "products": 371,
+    "with12m": 114
   },
   "review": {
     "stats": {
-      "candidates": 149,
-      "reviewed": 148,
+      "candidates": 148,
+      "reviewed": 147,
       "rateOnly": 54,
       "reworded": 1,
       "stale": 0,

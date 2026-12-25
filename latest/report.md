@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-24T21:26:50.122Z · report 2026-12-24T21:26:51.517Z
+Crawled 2026-12-25T21:29:35.379Z · report 2026-12-25T21:29:37.215Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-24T21:26:50.122Z · report 2026-12-24T21:26:51.517Z
 | Register brands (all industries) | 389 |
 | Brands in scope (banking + non-bank lending) | 305 |
 | Unique product endpoints crawled | 305 |
-| Endpoints answering | 207 / 305 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 754, TERM_DEPOSITS: 571 |
-| Product details fetched | 1323 ok, 2 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 630, TERM_DEPOSITS: 565 |
-| List endpoint versions (x-v) | 5: 204, 3: 2, 4: 1 |
-| Detail endpoint versions (x-v) | 7: 1282, 5: 16, 4: 13, 6: 12 |
-| Browser-callable (CORS ok with x-v) | 190 / 207 |
+| Endpoints answering | 206 / 305 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 749, TERM_DEPOSITS: 563 |
+| Product details fetched | 1311 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 625, TERM_DEPOSITS: 557 |
+| List endpoint versions (x-v) | 5: 204, 3: 1, 4: 1 |
+| Detail endpoint versions (x-v) | 7: 1283, 5: 16, 6: 12 |
+| Browser-callable (CORS ok with x-v) | 189 / 206 |
 
 ### Endpoints that failed
 
@@ -114,6 +114,7 @@ Crawled 2026-12-24T21:26:50.122Z · report 2026-12-24T21:26:51.517Z
 | Volkswagen Financial Services | 403 | http-403 |  |
 | Volvo Car Financial Services | 403 | http-403 |  |
 | WFG | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| Woolworths Team Bank | 521 | http-521 |  |
 | Xin Financial Pty Ltd | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Yard Financial | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | YBR Lending Solutions | 403 | http-403 |  |
@@ -124,16 +125,16 @@ Crawled 2026-12-24T21:26:50.122Z · report 2026-12-24T21:26:51.517Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1529, BONUS: 219, FIXED: 102, INTRODUCTORY: 38, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 5519, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1523, BONUS: 217, FIXED: 102, INTRODUCTORY: 38, BUNDLE_BONUS: 3 |
+| TERM_DEPOSITS | FIXED: 5511, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 8691, PER_TIER: 901
+Tier application methods: WHOLE_BALANCE: 8675, PER_TIER: 897
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 238 | 169 (71%) | 0 (0%) | 51 (21%) | 18 (8%) |
+| 236 | 169 (72%) | 0 (0%) | 51 (22%) | 16 (7%) |
 
 Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT_BALANCE_INCREASED: 52, OTHER: 18, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 7, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
@@ -141,20 +142,20 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 149 | 148 | 54 | 0 | 0 | 1 |
+| 148 | 147 | 54 | 0 | 0 | 1 |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
-| DETAIL_MISSING | 2 | In-scope product whose detail request failed |
-| NO_DEPOSIT_RATES | 128 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
+| DETAIL_MISSING | 1 | In-scope product whose detail request failed |
+| NO_DEPOSIT_RATES | 129 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
 | INTRO_WITHOUT_DURATION | 1 | INTRODUCTORY rate without an ISO 8601 duration in additionalValue |
 | TD_RATE_WITHOUT_TERM | 3 | Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers) |
 | TIER_MAX_ZERO | 58 | Tier maximumValue of 0 (often meant as "no maximum") |
-| TIER_NUMERIC_VALUES | 140 | Tier min/max sent as numbers instead of strings |
+| TIER_NUMERIC_VALUES | 120 | Tier min/max sent as numbers instead of strings |
 | TIER_LEGACY_CONDITIONS | 3 | Tier applicabilityConditions as a single object (pre-v6 shape) |
 | BONUS_FREE_TEXT_ONLY | 51 | Bonus rate whose conditions exist only as free text |
 | HEADLINE_IMPLAUSIBLE | 8 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
@@ -166,7 +167,6 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 94, MAX_WITHDRAWALS: 54, DEPOSIT
 <details><summary>DETAIL_MISSING — examples</summary>
 
 - Bank of Sydney — usd_fccy_account: http-406 (PCUA006 | Unsupported Version | Unable to find the version requested in x-v)
-- BankSA — BSAForeignCurrencyAccount: http-404 (404 | Resource Not Found | Product not found)
 
 </details>
 
@@ -347,7 +347,7 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 
 ## Top 12-month term deposits (personal AUD products)
 
-115 of 379 personal AUD term-deposit products have an identifiable 12-month rate.
+114 of 371 personal AUD term-deposit products have an identifiable 12-month rate.
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |

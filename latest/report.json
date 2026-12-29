@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T00:47:30.267Z",
+  "generatedAt": "2026-12-29T22:22:31.915Z",
   "crawl": {
-    "crawledAt": "2026-12-29T00:47:28.484Z",
+    "crawledAt": "2026-12-29T22:22:29.847Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
     "endpoints": 305,
-    "endpointsOk": 206,
+    "endpointsOk": 205,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -114,8 +114,8 @@
       },
       {
         "brands": "Central Murray Bank",
-        "status": 530,
-        "error": "http-530"
+        "status": 404,
+        "error": "http-404"
       },
       {
         "brands": "Central West CUL",
@@ -254,6 +254,11 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "ING BANK (Australia) Ltd",
+        "status": 502,
+        "error": "http-502"
       },
       {
         "brands": "Jaguar Financial Services",
@@ -551,44 +556,43 @@
     "listVersions": {
       "3": 1,
       "4": 1,
-      "5": 204
+      "5": 203
     },
     "detailVersions": {
       "5": 16,
       "6": 12,
-      "7": 1281,
-      "none": 2
+      "7": 1276
     },
     "cors": {
-      "browserReady": 189,
-      "preflightOk": 191,
-      "exposesXv": 63,
-      "checked": 206
+      "browserReady": 188,
+      "preflightOk": 190,
+      "exposesXv": 62,
+      "checked": 205
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 749,
-      "TERM_DEPOSITS": 563
+      "TRANS_AND_SAVINGS_ACCOUNTS": 745,
+      "TERM_DEPOSITS": 560
     },
-    "detailsOk": 1311,
+    "detailsOk": 1304,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 625,
-      "TERM_DEPOSITS": 557
+      "TRANS_AND_SAVINGS_ACCOUNTS": 622,
+      "TERM_DEPOSITS": 555
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1523,
+        "VARIABLE": 1516,
         "FIXED": 102,
-        "BONUS": 217,
-        "INTRODUCTORY": 38,
+        "BONUS": 216,
+        "INTRODUCTORY": 36,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 5511,
+        "FIXED": 5495,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -596,20 +600,20 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 8675,
-      "PER_TIER": 897
+      "WHOLE_BALANCE": 8674,
+      "PER_TIER": 889
     }
   },
   "bonus": {
-    "rows": 236,
-    "withStructured": 169,
+    "rows": 235,
+    "withStructured": 168,
     "freeTextOnly": 51,
     "structuredOnly": 0,
     "neither": 16,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 54,
       "MIN_DEPOSIT_AMOUNT": 94,
-      "DEPOSIT_BALANCE_INCREASED": 52,
+      "DEPOSIT_BALANCE_INCREASED": 51,
       "MAX_WITHDRAWAL_AMOUNT": 7,
       "ONLINE_ONLY": 15,
       "MIN_PURCHASES": 11,
@@ -632,7 +636,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 129,
+      "count": 127,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -664,8 +668,11 @@
     {
       "code": "RATE_NEGATIVE",
       "description": "Negative rate",
-      "count": 0,
-      "examples": []
+      "count": 2,
+      "examples": [
+        "CommBank — Foreign Currency Account (Retail): VARIABLE rate=\"-0.00675\"",
+        "CommBank — Foreign Currency Account (Business): VARIABLE rate=\"-0.00675\""
+      ]
     },
     {
       "code": "UNKNOWN_RATE_TYPE",
@@ -814,7 +821,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 345,
+      "count": 343,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -864,16 +871,6 @@
       "bonus": null,
       "intro": 0.0225,
       "headline": 0.0655,
-      "note": ""
-    },
-    {
-      "brand": "ING BANK (Australia) Ltd",
-      "product": "Savings Booster",
-      "productId": "68a5c23f-36d8-42fe-b55b-a4849b815448",
-      "base": 0.0275,
-      "bonus": 0.0315,
-      "intro": 0.006,
-      "headline": 0.065,
       "note": ""
     },
     {
@@ -1075,6 +1072,16 @@
       "intro": 0.0415,
       "headline": 0.0585,
       "note": "intro may be total"
+    },
+    {
+      "brand": "Defence Bank Limited",
+      "product": "iSaver",
+      "productId": "117",
+      "base": 0.005,
+      "bonus": null,
+      "intro": 0.0535,
+      "headline": 0.058499999999999996,
+      "note": "intro may be total"
     }
   ],
   "topTd12": [
@@ -1230,13 +1237,13 @@
     }
   ],
   "td12Coverage": {
-    "products": 371,
-    "with12m": 114
+    "products": 370,
+    "with12m": 113
   },
   "review": {
     "stats": {
-      "candidates": 148,
-      "reviewed": 147,
+      "candidates": 147,
+      "reviewed": 146,
       "rateOnly": 54,
       "reworded": 1,
       "stale": 0,

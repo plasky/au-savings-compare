@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-27T20:54:47.587Z · report 2026-12-27T20:54:49.157Z
+Crawled 2026-12-29T00:47:28.484Z · report 2026-12-29T00:47:30.267Z
 
 ## Coverage
 
@@ -14,7 +14,7 @@ Crawled 2026-12-27T20:54:47.587Z · report 2026-12-27T20:54:49.157Z
 | Product details fetched | 1311 ok, 1 failed |
 | Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 625, TERM_DEPOSITS: 557 |
 | List endpoint versions (x-v) | 5: 204, 3: 1, 4: 1 |
-| Detail endpoint versions (x-v) | 7: 1282, 5: 16, 6: 12, none: 1 |
+| Detail endpoint versions (x-v) | 7: 1281, 5: 16, 6: 12, none: 2 |
 | Browser-callable (CORS ok with x-v) | 189 / 206 |
 
 ### Endpoints that failed
@@ -40,7 +40,7 @@ Crawled 2026-12-27T20:54:47.587Z · report 2026-12-27T20:54:49.157Z
 | Bendigo Bank | 0 | UND_ERR_CONNECT_TIMEOUT |  |
 | Bentley Financial Services Australia | 403 | http-403 |  |
 | Better Mortgage Management | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
-| Central Murray Bank | 404 | http-404 |  |
+| Central Murray Bank | 530 | http-530 |  |
 | Central West CUL | 502 | http-502 |  |
 | Collective Lending | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
 | Connective Advance | 403 | http-403 |  |

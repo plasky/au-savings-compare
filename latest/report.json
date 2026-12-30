@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T22:22:31.915Z",
+  "generatedAt": "2026-12-30T22:21:13.642Z",
   "crawl": {
-    "crawledAt": "2026-12-29T22:22:29.847Z",
+    "crawledAt": "2026-12-30T22:21:12.059Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
     "endpoints": 305,
-    "endpointsOk": 205,
+    "endpointsOk": 199,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -80,6 +80,11 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "Auswide Bank Ltd",
+        "status": 0,
+        "error": "ECONNRESET"
+      },
+      {
         "brands": "Axis Lending",
         "status": 400,
         "error": "http-400",
@@ -111,6 +116,11 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "Cairns bank",
+        "status": 502,
+        "error": "http-502"
       },
       {
         "brands": "Central Murray Bank",
@@ -228,6 +238,11 @@
         "error": "http-502"
       },
       {
+        "brands": "Hume Bank",
+        "status": 0,
+        "error": "UND_ERR_CONNECT_TIMEOUT"
+      },
+      {
         "brands": "humm",
         "status": 403,
         "error": "http-403"
@@ -254,11 +269,6 @@
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
-      },
-      {
-        "brands": "ING BANK (Australia) Ltd",
-        "status": 502,
-        "error": "http-502"
       },
       {
         "brands": "Jaguar Financial Services",
@@ -295,6 +305,11 @@
         "brands": "MA Money",
         "status": 403,
         "error": "http-403"
+      },
+      {
+        "brands": "Maitland Mutual Limited",
+        "status": 503,
+        "error": "http-503"
       },
       {
         "brands": "Meezan Islamic Finance",
@@ -338,6 +353,11 @@
         "brands": "Nissan Financial Services",
         "status": 403,
         "error": "http-403"
+      },
+      {
+        "brands": "Northern Inland Credit Union Limited",
+        "status": 502,
+        "error": "http-502"
       },
       {
         "brands": "ORANGE CREDIT UNION LTD",
@@ -385,8 +405,8 @@
       },
       {
         "brands": "QBANK",
-        "status": 502,
-        "error": "http-502"
+        "status": 403,
+        "error": "http-403"
       },
       {
         "brands": "RAM Trucks Finance",
@@ -454,10 +474,20 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "Southern Cross Credit Union",
+        "status": 502,
+        "error": "http-502"
+      },
+      {
         "brands": "State Custodians",
         "status": 400,
         "error": "http-400",
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
+      },
+      {
+        "brands": "SWSbank",
+        "status": 530,
+        "error": "http-530"
       },
       {
         "brands": "Synergy Home Loans",
@@ -555,44 +585,43 @@
     ],
     "listVersions": {
       "3": 1,
-      "4": 1,
-      "5": 203
+      "5": 198
     },
     "detailVersions": {
       "5": 16,
-      "6": 12,
-      "7": 1276
+      "7": 1170,
+      "none": 2
     },
     "cors": {
-      "browserReady": 188,
-      "preflightOk": 190,
-      "exposesXv": 62,
-      "checked": 205
+      "browserReady": 182,
+      "preflightOk": 184,
+      "exposesXv": 63,
+      "checked": 199
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 745,
-      "TERM_DEPOSITS": 560
+      "TRANS_AND_SAVINGS_ACCOUNTS": 678,
+      "TERM_DEPOSITS": 511
     },
-    "detailsOk": 1304,
+    "detailsOk": 1188,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 622,
-      "TERM_DEPOSITS": 555
+      "TRANS_AND_SAVINGS_ACCOUNTS": 561,
+      "TERM_DEPOSITS": 505
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1516,
+        "VARIABLE": 1391,
         "FIXED": 102,
-        "BONUS": 216,
-        "INTRODUCTORY": 36,
+        "BONUS": 199,
+        "INTRODUCTORY": 38,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 5495,
+        "FIXED": 4838,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -600,20 +629,20 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 8674,
-      "PER_TIER": 889
+      "WHOLE_BALANCE": 7273,
+      "PER_TIER": 847
     }
   },
   "bonus": {
-    "rows": 235,
-    "withStructured": 168,
-    "freeTextOnly": 51,
+    "rows": 218,
+    "withStructured": 167,
+    "freeTextOnly": 35,
     "structuredOnly": 0,
     "neither": 16,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 54,
-      "MIN_DEPOSIT_AMOUNT": 94,
-      "DEPOSIT_BALANCE_INCREASED": 51,
+      "MIN_DEPOSIT_AMOUNT": 92,
+      "DEPOSIT_BALANCE_INCREASED": 52,
       "MAX_WITHDRAWAL_AMOUNT": 7,
       "ONLINE_ONLY": 15,
       "MIN_PURCHASES": 11,
@@ -636,7 +665,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 127,
+      "count": 122,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -756,14 +785,14 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 51,
+      "count": 35,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
-        "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
-        "A-Auswide Bank — BONUS PLUS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
-        "A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
-        "A-Auswide Bank — ZIGGY KIDS SAVER: BONUS / Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no wit…",
-        "Bank of China — Term Deposit AUD 1M: Term Deposit AUD 1M,Rollover Bonus Rate, when your 1 month term deposit auto rollover to the new term."
+        "Bank of China — Term Deposit AUD 1M: Term Deposit AUD 1M,Rollover Bonus Rate, when your 1 month term deposit auto rollover to the new term.",
+        "Bank of China — Term Deposit AUD 4M: Term deposit rate bonus rate only apply to overseas student customer with balance between 1000 to 500,000 AUD",
+        "Bank of China — Online Saver Statement: Online Saver Statement, new account bonus rate 3.25% for first 4 months for balance $3,000 to $499,999.99, only new cus…",
+        "Bank of Queensland — Simple Saver Account: For newly opened accounts, 0.55% will be applied to the account for the first 4 months.",
+        "BankVic — Bonus Saver: Deposit $100 per month and make no withdrawals to earn bonus interest"
       ]
     },
     {
@@ -821,7 +850,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 343,
+      "count": 290,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -871,6 +900,16 @@
       "bonus": null,
       "intro": 0.0225,
       "headline": 0.0655,
+      "note": ""
+    },
+    {
+      "brand": "ING BANK (Australia) Ltd",
+      "product": "Savings Booster",
+      "productId": "68a5c23f-36d8-42fe-b55b-a4849b815448",
+      "base": 0.0275,
+      "bonus": 0.0315,
+      "intro": 0.006,
+      "headline": 0.065,
       "note": ""
     },
     {
@@ -1072,16 +1111,6 @@
       "intro": 0.0415,
       "headline": 0.0585,
       "note": "intro may be total"
-    },
-    {
-      "brand": "Defence Bank Limited",
-      "product": "iSaver",
-      "productId": "117",
-      "base": 0.005,
-      "bonus": null,
-      "intro": 0.0535,
-      "headline": 0.058499999999999996,
-      "note": "intro may be total"
     }
   ],
   "topTd12": [
@@ -1144,16 +1173,6 @@
       "intro": null,
       "headline": 0.0575,
       "note": "at maturity; $5,000 to $99,999: $5,000–$99,999 (WHOLE_BALANCE)"
-    },
-    {
-      "brand": "SCCU",
-      "product": "TERM DEPOSIT",
-      "productId": "STANDARD_TERM_DEPOSIT",
-      "base": 0.057,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.057,
-      "note": "at maturity; TERM DEPOSIT_Tier: $5,000–$20,000,000 (WHOLE_BALANCE); TERM DEPOSIT_Tier: 12 month–12 month (WHOLE_BALANCE)"
     },
     {
       "brand": "Heartland Bank",
@@ -1234,17 +1253,27 @@
       "intro": null,
       "headline": 0.056,
       "note": "at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
+    },
+    {
+      "brand": "RSL Money Prod",
+      "product": "RSL Member Income Plus",
+      "productId": "TRPMT",
+      "base": 0.056,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.056,
+      "note": "P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
     }
   ],
   "td12Coverage": {
-    "products": 370,
-    "with12m": 113
+    "products": 349,
+    "with12m": 109
   },
   "review": {
     "stats": {
-      "candidates": 147,
-      "reviewed": 146,
-      "rateOnly": 54,
+      "candidates": 138,
+      "reviewed": 137,
+      "rateOnly": 48,
       "reworded": 1,
       "stale": 0,
       "queued": 0,

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T22:21:13.642Z",
+  "generatedAt": "2026-12-31T22:05:08.720Z",
   "crawl": {
-    "crawledAt": "2026-12-30T22:21:12.059Z",
+    "crawledAt": "2026-12-31T22:05:06.622Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
     "endpoints": 305,
-    "endpointsOk": 199,
+    "endpointsOk": 196,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -100,6 +100,11 @@
         "brands": "Bank of us",
         "status": 0,
         "error": "UND_ERR_CONNECT_TIMEOUT"
+      },
+      {
+        "brands": "bankWAW",
+        "status": 404,
+        "error": "http-404"
       },
       {
         "brands": "Bendigo Bank",
@@ -236,11 +241,6 @@
         "brands": "Horizon Bank",
         "status": 502,
         "error": "http-502"
-      },
-      {
-        "brands": "Hume Bank",
-        "status": 0,
-        "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       {
         "brands": "humm",
@@ -387,6 +387,11 @@
         "error": "http-403"
       },
       {
+        "brands": "Police Credit Union Ltd",
+        "status": 0,
+        "error": "timeout"
+      },
+      {
         "brands": "Porsche Financial Services",
         "status": 403,
         "error": "http-403"
@@ -434,6 +439,11 @@
         "brands": "RedZed",
         "status": 403,
         "error": "http-403"
+      },
+      {
+        "brands": "Regional Australia Bank",
+        "status": 404,
+        "error": "http-404"
       },
       {
         "brands": "Renault Financial Services",
@@ -533,6 +543,11 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "Unity Bank",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
         "brands": "Volkswagen Financial Services",
         "status": 403,
         "error": "http-403"
@@ -585,43 +600,42 @@
     ],
     "listVersions": {
       "3": 1,
-      "5": 198
+      "5": 195
     },
     "detailVersions": {
       "5": 16,
-      "7": 1170,
-      "none": 2
+      "7": 1120
     },
     "cors": {
-      "browserReady": 182,
-      "preflightOk": 184,
-      "exposesXv": 63,
-      "checked": 199
+      "browserReady": 179,
+      "preflightOk": 181,
+      "exposesXv": 62,
+      "checked": 196
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 678,
-      "TERM_DEPOSITS": 511
+      "TRANS_AND_SAVINGS_ACCOUNTS": 639,
+      "TERM_DEPOSITS": 498
     },
-    "detailsOk": 1188,
+    "detailsOk": 1136,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 561,
-      "TERM_DEPOSITS": 505
+      "TRANS_AND_SAVINGS_ACCOUNTS": 520,
+      "TERM_DEPOSITS": 492
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1391,
+        "VARIABLE": 1326,
         "FIXED": 102,
-        "BONUS": 199,
-        "INTRODUCTORY": 38,
+        "BONUS": 192,
+        "INTRODUCTORY": 37,
         "BUNDLE_BONUS": 3
       },
       "TERM_DEPOSITS": {
-        "FIXED": 4838,
+        "FIXED": 4415,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -629,21 +643,21 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 7273,
-      "PER_TIER": 847
+      "WHOLE_BALANCE": 6427,
+      "PER_TIER": 829
     }
   },
   "bonus": {
-    "rows": 218,
-    "withStructured": 167,
-    "freeTextOnly": 35,
+    "rows": 211,
+    "withStructured": 168,
+    "freeTextOnly": 34,
     "structuredOnly": 0,
-    "neither": 16,
+    "neither": 9,
     "conditionTypes": {
       "MAX_WITHDRAWALS": 54,
-      "MIN_DEPOSIT_AMOUNT": 92,
+      "MIN_DEPOSIT_AMOUNT": 93,
       "DEPOSIT_BALANCE_INCREASED": 52,
-      "MAX_WITHDRAWAL_AMOUNT": 7,
+      "MAX_WITHDRAWAL_AMOUNT": 6,
       "ONLINE_ONLY": 15,
       "MIN_PURCHASES": 11,
       "EXISTING_CUST": 8,
@@ -665,7 +679,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 122,
+      "count": 124,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -697,10 +711,12 @@
     {
       "code": "RATE_NEGATIVE",
       "description": "Negative rate",
-      "count": 2,
+      "count": 4,
       "examples": [
-        "CommBank — Foreign Currency Account (Retail): VARIABLE rate=\"-0.00675\"",
-        "CommBank — Foreign Currency Account (Business): VARIABLE rate=\"-0.00675\""
+        "CommBank — Foreign Currency Account (Retail): VARIABLE rate=\"-0.01275\"",
+        "CommBank — Foreign Currency Account (Retail): VARIABLE rate=\"-0.00275\"",
+        "CommBank — Foreign Currency Account (Business): VARIABLE rate=\"-0.01275\"",
+        "CommBank — Foreign Currency Account (Business): VARIABLE rate=\"-0.00275\""
       ]
     },
     {
@@ -785,7 +801,7 @@
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 35,
+      "count": 34,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "Bank of China — Term Deposit AUD 1M: Term Deposit AUD 1M,Rollover Bonus Rate, when your 1 month term deposit auto rollover to the new term.",
@@ -850,7 +866,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 290,
+      "count": 279,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -993,16 +1009,6 @@
       "note": ""
     },
     {
-      "brand": "Regional Australia Bank",
-      "product": "Savings Account",
-      "productId": "8fa9fb51-9f4d-4d3f-b586-f9b48c25287d",
-      "base": 0.0375,
-      "bonus": null,
-      "intro": 0.022,
-      "headline": 0.0595,
-      "note": ""
-    },
-    {
       "brand": "Summerland Bank",
       "product": "iSave Online",
       "productId": "3",
@@ -1111,6 +1117,16 @@
       "intro": 0.0415,
       "headline": 0.0585,
       "note": "intro may be total"
+    },
+    {
+      "brand": "Defence Bank Limited",
+      "product": "iSaver",
+      "productId": "117",
+      "base": 0.005,
+      "bonus": null,
+      "intro": 0.0535,
+      "headline": 0.058499999999999996,
+      "note": "intro may be total"
     }
   ],
   "topTd12": [
@@ -1143,16 +1159,6 @@
       "intro": null,
       "headline": 0.058,
       "note": "at maturity"
-    },
-    {
-      "brand": "UNITY BANK",
-      "product": "Term Deposit",
-      "productId": "I30_ALL_TERMS",
-      "base": 0.058,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.058,
-      "note": "at maturity; Term Deposit_Tier: $1,000–$9,999,999 (WHOLE_BALANCE); Term Deposit_Tier: 12 month–12 month (WHOLE_BALANCE)"
     },
     {
       "brand": "Heartland Bank",
@@ -1205,16 +1211,6 @@
       "note": "at maturity; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
     },
     {
-      "brand": "Community First Credit Union",
-      "product": "12 Month Term Deposit Special",
-      "productId": "12_TERM_DEPOSIT_MTH_SPECIAL",
-      "base": 0.056,
-      "bonus": null,
-      "intro": null,
-      "headline": 0.056,
-      "note": "P12M; 12 Month Term Deposit Special_Tier: $10,000–$2,000,000 (WHOLE_BALANCE); 12 Month Term Deposit Special_Tier: 12 month–12 month (WHOLE_BALANCE)"
-    },
-    {
       "brand": "WARWICK CREDIT UNION",
       "product": "FIXED TERM DEPOSITS",
       "productId": "I2_12M_$200,000_plus",
@@ -1263,17 +1259,37 @@
       "intro": null,
       "headline": 0.056,
       "note": "P1Y; Tier 1: $1,000–∞ (WHOLE_BALANCE)"
+    },
+    {
+      "brand": "Bank First Production",
+      "product": "Preschool Long Service Leave 1 Year Term Deposit",
+      "productId": "01b75f79-4873-4db3-9773-d79095a3426d",
+      "base": 0.0555,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.0555,
+      "note": "at maturity"
+    },
+    {
+      "brand": "Bank First Production",
+      "product": "1 Year Term Deposit",
+      "productId": "993169e5-0490-4e85-a2c9-011f3c689e97",
+      "base": 0.0555,
+      "bonus": null,
+      "intro": null,
+      "headline": 0.0555,
+      "note": "at maturity; 1 Year Term Deposit: 365 day–365 day (WHOLE_BALANCE); 1 Year Term Deposit: $500.01–$9,999,999.99 (WHOLE_BALANCE)"
     }
   ],
   "td12Coverage": {
-    "products": 349,
-    "with12m": 109
+    "products": 338,
+    "with12m": 98
   },
   "review": {
     "stats": {
-      "candidates": 138,
-      "reviewed": 137,
-      "rateOnly": 48,
+      "candidates": 132,
+      "reviewed": 131,
+      "rateOnly": 42,
       "reworded": 1,
       "stale": 0,
       "queued": 0,

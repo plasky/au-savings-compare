@@ -18,91 +18,18 @@
     "version": "5",
     "totalPages": 1,
     "pagesFetched": 1,
-    "productCount": 94,
+    "productCount": 93,
     "categoryCounts": {
       "RESIDENTIAL_MORTGAGES": 60,
       "TRANS_AND_SAVINGS_ACCOUNTS": 12,
       "OVERDRAFTS": 4,
-      "TERM_DEPOSITS": 11,
+      "TERM_DEPOSITS": 10,
       "BUSINESS_LOANS": 2,
       "PERS_LOANS": 4,
       "CRED_AND_CHRG_CARDS": 1
     }
   },
   "products": [
-    {
-      "productId": "12_TERM_DEPOSIT_MTH_SPECIAL",
-      "productCategory": "TERM_DEPOSITS",
-      "detail": {
-        "constraints": [
-          {
-            "constraintType": "MIN_BALANCE",
-            "additionalValue": "10000.00",
-            "additionalInfo": "Minimum deposit amount"
-          }
-        ],
-        "fees": [
-          {
-            "name": "COPY_OF_STATEMENT_(ALREADY_ISSUED)",
-            "feeType": "EVENT",
-            "feeMethodUType": "fixedAmount",
-            "fixedAmount": {
-              "amount": "1.50"
-            },
-            "currency": "AUD",
-            "additionalInfo": "Charged per page. For statements issued prior to January 1997 the fee is $3 per page.",
-            "additionalInfoUri": "https://communityfirst.com.au/tools/rates-and-fees"
-          }
-        ],
-        "depositRates": [
-          {
-            "depositRateType": "FIXED",
-            "rate": "0.056",
-            "calculationFrequency": "P1D",
-            "applicationType": "PERIODIC",
-            "applicationFrequency": "P12M",
-            "tiers": [
-              {
-                "name": "12 Month Term Deposit Special_Tier",
-                "unitOfMeasure": "DOLLAR",
-                "minimumValue": "10000.00",
-                "maximumValue": "2000000.00",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              },
-              {
-                "name": "12 Month Term Deposit Special_Tier",
-                "unitOfMeasure": "MONTH",
-                "minimumValue": "12",
-                "maximumValue": "12",
-                "rateApplicationMethod": "WHOLE_BALANCE"
-              }
-            ],
-            "additionalValue": "P12M",
-            "additionalInfo": "Interest paid on Maturity.",
-            "additionalInfoUri": "https://communityfirst.com.au/products/term-deposits"
-          }
-        ],
-        "productCategory": "TERM_DEPOSITS",
-        "productId": "12_TERM_DEPOSIT_MTH_SPECIAL",
-        "effectiveFrom": "2026-10-02T00:00:00.000+10:00",
-        "effectiveTo": "2026-12-31T00:00:00.000+11:00",
-        "lastUpdated": "2026-10-21T15:26:51.000+11:00",
-        "name": "12 Month Term Deposit Special",
-        "description": "Lock in a fixed return for your savings at a competitive interest rate for 12 months. A Community First term deposit is a safe and secure way to invest your money when you want certainty.",
-        "brand": "C",
-        "brandName": "Community First Credit Union",
-        "applicationUri": "https://communityfirst.com.au/products/term-deposits",
-        "isTailored": false,
-        "additionalInformation": {
-          "overviewUri": "https://communityfirst.com.au/products/term-deposits",
-          "termsUri": "https://communityfirst.com.au/support/important-information/disclosure-documents",
-          "eligibilityUri": "https://communityfirst.com.au/support/important-information/disclosure-documents",
-          "feesAndPricingUri": "https://communityfirst.com.au/tools/rates-and-fees"
-        }
-      },
-      "detailStatus": 200,
-      "detailVersion": "7"
-    },
     {
       "productId": "I12-TD-12-ANL",
       "productCategory": "TERM_DEPOSITS",
@@ -4687,7 +4614,7 @@
         }
       },
       "detailStatus": 200,
-      "detailVersion": null
+      "detailVersion": "7"
     },
     {
       "productId": "S98-FBAA",

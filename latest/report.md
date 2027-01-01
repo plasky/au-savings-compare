@@ -1,6 +1,6 @@
 # CDR product data — crawl report
 
-Crawled 2026-12-31T22:05:06.622Z · report 2026-12-31T22:05:08.720Z
+Crawled 2027-01-01T22:28:07.418Z · report 2027-01-01T22:28:09.134Z
 
 ## Coverage
 
@@ -9,13 +9,13 @@ Crawled 2026-12-31T22:05:06.622Z · report 2026-12-31T22:05:08.720Z
 | Register brands (all industries) | 389 |
 | Brands in scope (banking + non-bank lending) | 305 |
 | Unique product endpoints crawled | 305 |
-| Endpoints answering | 196 / 305 |
-| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 639, TERM_DEPOSITS: 498 |
-| Product details fetched | 1136 ok, 1 failed |
-| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 520, TERM_DEPOSITS: 492 |
-| List endpoint versions (x-v) | 5: 195, 3: 1 |
-| Detail endpoint versions (x-v) | 7: 1120, 5: 16 |
-| Browser-callable (CORS ok with x-v) | 179 / 196 |
+| Endpoints answering | 195 / 305 |
+| In-scope products (savings/transaction + term deposits) | TRANS_AND_SAVINGS_ACCOUNTS: 631, TERM_DEPOSITS: 492 |
+| Product details fetched | 1122 ok, 1 failed |
+| Products with deposit rates | TRANS_AND_SAVINGS_ACCOUNTS: 515, TERM_DEPOSITS: 486 |
+| List endpoint versions (x-v) | 5: 194, 3: 1 |
+| Detail endpoint versions (x-v) | 7: 1120, 5: 2 |
+| Browser-callable (CORS ok with x-v) | 178 / 195 |
 
 ### Endpoints that failed
 
@@ -83,6 +83,7 @@ Crawled 2026-12-31T22:05:06.622Z · report 2026-12-31T22:05:08.720Z
 | Mortgage Ezy | 403 | http-403 |  |
 | Mortgage Street | 200 | invalid-json |  |
 | Mortgageway | 400 | http-400 | urn:au-cds:error:cds-all:Field/Invalid \| Invalid Field \| Invalid Field |
+| MyState Bank | 404 | http-404 |  |
 | Newcastle Permanent | 0 | UND_ERR_CONNECT_TIMEOUT |  |
 | Nissan Financial Services | 403 | http-403 |  |
 | Northern Inland Credit Union Limited | 502 | http-502 |  |
@@ -135,16 +136,16 @@ Crawled 2026-12-31T22:05:06.622Z · report 2026-12-31T22:05:08.720Z
 
 | Category | Rows by depositRateType |
 | --- | --- |
-| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1326, BONUS: 192, FIXED: 102, INTRODUCTORY: 37, BUNDLE_BONUS: 3 |
-| TERM_DEPOSITS | FIXED: 4415, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
+| TRANS_AND_SAVINGS_ACCOUNTS | VARIABLE: 1320, BONUS: 191, FIXED: 102, INTRODUCTORY: 36, BUNDLE_BONUS: 2 |
+| TERM_DEPOSITS | FIXED: 4334, VARIABLE: 60, INTRODUCTORY: 33, BONUS: 16, MARKET_LINKED: 1 |
 
-Tier application methods: WHOLE_BALANCE: 6427, PER_TIER: 829
+Tier application methods: WHOLE_BALANCE: 6407, PER_TIER: 756
 
 ## Bonus conditions
 
 | Bonus rows | Structured + text | Structured only | Free text only | Neither |
 | --- | --- | --- | --- | --- |
-| 211 | 168 (80%) | 0 (0%) | 34 (16%) | 9 (4%) |
+| 209 | 168 (80%) | 0 (0%) | 32 (15%) | 9 (4%) |
 
 Structured condition types: MIN_DEPOSIT_AMOUNT: 93, MAX_WITHDRAWALS: 54, DEPOSIT_BALANCE_INCREASED: 52, OTHER: 18, ONLINE_ONLY: 15, MIN_PURCHASES: 11, MIN_DEPOSITS: 9, EXISTING_CUST: 8, MAX_WITHDRAWAL_AMOUNT: 6, NEW_CUSTOMER: 5, NEW_ACCOUNTS: 4
 
@@ -152,28 +153,27 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 93, MAX_WITHDRAWALS: 54, DEPOSIT
 
 | Needing judgement | Reviewed | Rates changed only (review kept) | Changed since review | Queued (≥3.0%) | Below threshold |
 | --- | --- | --- | --- | --- | --- |
-| 132 | 131 | 42 | 0 | 0 | 1 |
+| 130 | 129 | 42 | 0 | 0 | 1 |
 
 ## Data-quality flags
 
 | Flag | Count | Meaning |
 | --- | --- | --- |
 | DETAIL_MISSING | 1 | In-scope product whose detail request failed |
-| NO_DEPOSIT_RATES | 124 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
+| NO_DEPOSIT_RATES | 121 | Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs) |
 | RATE_LOOKS_LIKE_PERCENT | 15 | Rate above 25% — probably published as a percentage ("5.33") instead of a fraction ("0.0533") |
 | RATE_NEGATIVE | 4 | Negative rate |
-| SAVINGS_WITHOUT_BASE | 6 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
+| SAVINGS_WITHOUT_BASE | 5 | Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate |
 | INTRO_WITHOUT_DURATION | 1 | INTRODUCTORY rate without an ISO 8601 duration in additionalValue |
 | TD_RATE_WITHOUT_TERM | 3 | Term-deposit base rate with no determinable term (no duration, no MONTH/DAY tiers) |
-| TIER_MAX_ZERO | 58 | Tier maximumValue of 0 (often meant as "no maximum") |
-| TIER_NUMERIC_VALUES | 120 | Tier min/max sent as numbers instead of strings |
-| TIER_LEGACY_CONDITIONS | 3 | Tier applicabilityConditions as a single object (pre-v6 shape) |
-| BONUS_FREE_TEXT_ONLY | 34 | Bonus rate whose conditions exist only as free text |
-| HEADLINE_IMPLAUSIBLE | 8 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
+| TIER_MAX_ZERO | 57 | Tier maximumValue of 0 (often meant as "no maximum") |
+| TIER_NUMERIC_VALUES | 27 | Tier min/max sent as numbers instead of strings |
+| BONUS_FREE_TEXT_ONLY | 32 | Bonus rate whose conditions exist only as free text |
+| HEADLINE_IMPLAUSIBLE | 7 | Base + stacked bonuses at $10k above 9% — likely a "total rate" bonus double-counted, or bad data |
 | OVERLAPPING_BASE_ROWS | 20 | Several different base rates apply at the same balance — plan or eligibility alternatives that need disambiguating |
 | INTRO_MAYBE_TOTAL | 15 | Introductory rate of 3%+ — probably published as the total rate rather than an add-on to base |
 | NON_AUD_PRODUCT | 40 | Foreign-currency product (to exclude) |
-| NON_PERSONAL_PRODUCT | 279 | Business / SMSF / trust / organisation product (to exclude for a household) |
+| NON_PERSONAL_PRODUCT | 277 | Business / SMSF / trust / organisation product (to exclude for a household) |
 
 <details><summary>DETAIL_MISSING — examples</summary>
 
@@ -217,7 +217,6 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 93, MAX_WITHDRAWALS: 54, DEPOSIT
 - Dnister — My Community Saver
 - Dnister — iSaver
 - IMB Bank — Christmas Club Account
-- My State PM Production — Bonus Saver
 - Summerland Bank — Bonus Saver
 - Ubank — Save account
 
@@ -241,7 +240,7 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 93, MAX_WITHDRAWALS: 54, DEPOSIT
 
 - bcu — Power Saver: tier Floating DOLLAR
 - Dnister — Pensioner Savings: tier Pensioner Savings Rate Tier 3 DOLLAR
-- My State PM Production — Bonus Saver: tier Base_Rate PERCENT
+- RSL Money Prod — RSL Sub-Branch Investment Plus: tier Tier 1 DOLLAR
 - RSL Money Prod — RSL Sub-Branch Investment Plus: tier Tier 1 DOLLAR
 - RSL Money Prod — RSL Sub-Branch Investment Plus: tier Tier 1 DOLLAR
 - RSL Money Prod — RSL Sub-Branch Investment Plus: tier Tier 1 DOLLAR
@@ -253,17 +252,9 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 93, MAX_WITHDRAWALS: 54, DEPOSIT
 - Credit Union SA — 55+ Account: tier 55+ Account < $50,000 min=0 max=undefined
 - Credit Union SA — 55+ Account: tier 55+ Account $50,000 - $250,000 min=50000 max=undefined
 - Credit Union SA — 55+ Account: tier 55+ Account > $250,000 min=250000 max=undefined
-- My State PM Production — Ord Minnett - Regular Term Deposit: tier P10M min=10 max=10
-- My State PM Production — Ord Minnett - Regular Term Deposit: tier P7M min=7 max=7
-- My State PM Production — Ord Minnett - Regular Term Deposit: tier P8M min=8 max=8
-
-</details>
-
-<details><summary>TIER_LEGACY_CONDITIONS — examples</summary>
-
-- My State PM Production — Hello Saver account: tier >$500k
-- My State PM Production — Hello Saver account: tier <$500k
-- My State PM Production — Hello Saver account: tier Welcome Rate
+- Traditional Credit Union — S1 Everyday Account: tier S1 Interest Rate Tier 1 min=1 max=999.99
+- Traditional Credit Union — S1 Everyday Account: tier S1 Interest Rate Tier 2 min=1000 max=0
+- Traditional Credit Union — S2 Budget Account: tier S2 Interest Tier 1 min=1 max=999.99
 
 </details>
 
@@ -281,11 +272,11 @@ Structured condition types: MIN_DEPOSIT_AMOUNT: 93, MAX_WITHDRAWALS: 54, DEPOSIT
 <details><summary>HEADLINE_IMPLAUSIBLE — examples</summary>
 
 - Defence Bank Limited — Salute Account: base 4.25% + bonus 6.00%
-- My State PM Production — Bonus Saver: base — + bonus 10.95%
 - Traditional Credit Union — S1 Everyday Account: base 200.00% + bonus —
 - Traditional Credit Union — S2 Budget Account: base 200.00% + bonus —
 - Traditional Credit Union — S3 Christmas Club Account: base 225.00% + bonus —
 - Traditional Credit Union — S4 Family/Clan/Group Account: base 225.00% + bonus —
+- Traditional Credit Union — S6 Student Account: base 200.00% + bonus —
 
 </details>
 
@@ -340,7 +331,6 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | Brand | Product | Base | Bonus | Intro | Headline | Note |
 | --- | --- | --- | --- | --- | --- | --- |
 | Revolut | Revolut Instant Access Savings | 5.55% | — | 6.50% | 12.05% | 4 base alternatives; intro may be total |
-| My State PM Production | Bonus Saver | — | 10.95% | — | 10.95% | 2 bonuses stacked |
 | Defence Bank Limited | Salute Account | 4.25% | 6.00% | — | 10.25% |  |
 | Rabobank | High Interest Savings Account | 4.30% | — | 2.25% | 6.55% |  |
 | ING BANK (Australia) Ltd | Savings Booster | 2.75% | 3.15% | 0.60% | 6.50% |  |
@@ -364,10 +354,11 @@ Headline = base + stacked bonuses (+ intro where present), assuming all conditio
 | P&N Bank | Hi Saver Account | 0.05% | — | 5.80% | 5.85% | intro may be total |
 | St.George Bank | Maxi Saver | 1.25% | 0.45% | 4.15% | 5.85% | intro may be total |
 | Defence Bank Limited | iSaver | 0.50% | — | 5.35% | 5.85% | intro may be total |
+| Great Southern Bank | Goal Saver | 0.50% | 5.35% | — | 5.85% |  |
 
 ## Top 12-month term deposits (personal AUD products)
 
-98 of 338 personal AUD term-deposit products have an identifiable 12-month rate.
+93 of 333 personal AUD term-deposit products have an identifiable 12-month rate.
 
 | Brand | Product | Rate | Paid / tiers |
 | --- | --- | --- | --- |

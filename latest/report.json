@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T22:05:08.720Z",
+  "generatedAt": "2027-01-01T22:28:09.134Z",
   "crawl": {
-    "crawledAt": "2026-12-31T22:05:06.622Z",
+    "crawledAt": "2027-01-01T22:28:07.418Z",
     "registerOk": true,
     "brandsTotal": 389,
     "brandsInScope": 305,
     "endpoints": 305,
-    "endpointsOk": 196,
+    "endpointsOk": 195,
     "endpointsFailed": [
       {
         "brands": "AAA Mortgage Finance",
@@ -345,6 +345,11 @@
         "detail": "urn:au-cds:error:cds-all:Field/Invalid | Invalid Field | Invalid Field"
       },
       {
+        "brands": "MyState Bank",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
         "brands": "Newcastle Permanent",
         "status": 0,
         "error": "UND_ERR_CONNECT_TIMEOUT"
@@ -600,42 +605,42 @@
     ],
     "listVersions": {
       "3": 1,
-      "5": 195
+      "5": 194
     },
     "detailVersions": {
-      "5": 16,
+      "5": 2,
       "7": 1120
     },
     "cors": {
-      "browserReady": 179,
-      "preflightOk": 181,
-      "exposesXv": 62,
-      "checked": 196
+      "browserReady": 178,
+      "preflightOk": 180,
+      "exposesXv": 61,
+      "checked": 195
     }
   },
   "products": {
     "byCategory": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 639,
-      "TERM_DEPOSITS": 498
+      "TRANS_AND_SAVINGS_ACCOUNTS": 631,
+      "TERM_DEPOSITS": 492
     },
-    "detailsOk": 1136,
+    "detailsOk": 1122,
     "detailsMissing": 1,
     "withDepositRates": {
-      "TRANS_AND_SAVINGS_ACCOUNTS": 520,
-      "TERM_DEPOSITS": 492
+      "TRANS_AND_SAVINGS_ACCOUNTS": 515,
+      "TERM_DEPOSITS": 486
     }
   },
   "rates": {
     "rowsByType": {
       "TRANS_AND_SAVINGS_ACCOUNTS": {
-        "VARIABLE": 1326,
+        "VARIABLE": 1320,
         "FIXED": 102,
-        "BONUS": 192,
-        "INTRODUCTORY": 37,
-        "BUNDLE_BONUS": 3
+        "BONUS": 191,
+        "INTRODUCTORY": 36,
+        "BUNDLE_BONUS": 2
       },
       "TERM_DEPOSITS": {
-        "FIXED": 4415,
+        "FIXED": 4334,
         "BONUS": 16,
         "INTRODUCTORY": 33,
         "MARKET_LINKED": 1,
@@ -643,14 +648,14 @@
       }
     },
     "tierMethods": {
-      "WHOLE_BALANCE": 6427,
-      "PER_TIER": 829
+      "WHOLE_BALANCE": 6407,
+      "PER_TIER": 756
     }
   },
   "bonus": {
-    "rows": 211,
+    "rows": 209,
     "withStructured": 168,
-    "freeTextOnly": 34,
+    "freeTextOnly": 32,
     "structuredOnly": 0,
     "neither": 9,
     "conditionTypes": {
@@ -679,7 +684,7 @@
     {
       "code": "NO_DEPOSIT_RATES",
       "description": "Product detail has no depositRates (common for transaction accounts; a problem for savings/TDs)",
-      "count": 124,
+      "count": 121,
       "examples": [
         "ANZ — ANZ Business Extra [TRANS_AND_SAVINGS_ACCOUNTS]",
         "ANZ — ANZ Access Advantage [TRANS_AND_SAVINGS_ACCOUNTS]",
@@ -734,12 +739,11 @@
     {
       "code": "SAVINGS_WITHOUT_BASE",
       "description": "Savings/transaction product with rates but no base (FIXED/VARIABLE/FLOATING/MARKET_LINKED) rate",
-      "count": 6,
+      "count": 5,
       "examples": [
         "Dnister — My Community Saver",
         "Dnister — iSaver",
         "IMB Bank — Christmas Club Account",
-        "My State PM Production — Bonus Saver",
         "Summerland Bank — Bonus Saver",
         "Ubank — Save account"
       ]
@@ -765,11 +769,11 @@
     {
       "code": "TIER_MAX_ZERO",
       "description": "Tier maximumValue of 0 (often meant as \"no maximum\")",
-      "count": 58,
+      "count": 57,
       "examples": [
         "bcu — Power Saver: tier Floating DOLLAR",
         "Dnister — Pensioner Savings: tier Pensioner Savings Rate Tier 3 DOLLAR",
-        "My State PM Production — Bonus Saver: tier Base_Rate PERCENT",
+        "RSL Money Prod — RSL Sub-Branch Investment Plus: tier Tier 1 DOLLAR",
         "RSL Money Prod — RSL Sub-Branch Investment Plus: tier Tier 1 DOLLAR",
         "RSL Money Prod — RSL Sub-Branch Investment Plus: tier Tier 1 DOLLAR",
         "RSL Money Prod — RSL Sub-Branch Investment Plus: tier Tier 1 DOLLAR"
@@ -778,30 +782,26 @@
     {
       "code": "TIER_NUMERIC_VALUES",
       "description": "Tier min/max sent as numbers instead of strings",
-      "count": 120,
+      "count": 27,
       "examples": [
         "Credit Union SA — 55+ Account: tier 55+ Account < $50,000 min=0 max=undefined",
         "Credit Union SA — 55+ Account: tier 55+ Account $50,000 - $250,000 min=50000 max=undefined",
         "Credit Union SA — 55+ Account: tier 55+ Account > $250,000 min=250000 max=undefined",
-        "My State PM Production — Ord Minnett - Regular Term Deposit: tier P10M min=10 max=10",
-        "My State PM Production — Ord Minnett - Regular Term Deposit: tier P7M min=7 max=7",
-        "My State PM Production — Ord Minnett - Regular Term Deposit: tier P8M min=8 max=8"
+        "Traditional Credit Union — S1 Everyday Account: tier S1 Interest Rate Tier 1 min=1 max=999.99",
+        "Traditional Credit Union — S1 Everyday Account: tier S1 Interest Rate Tier 2 min=1000 max=0",
+        "Traditional Credit Union — S2 Budget Account: tier S2 Interest Tier 1 min=1 max=999.99"
       ]
     },
     {
       "code": "TIER_LEGACY_CONDITIONS",
       "description": "Tier applicabilityConditions as a single object (pre-v6 shape)",
-      "count": 3,
-      "examples": [
-        "My State PM Production — Hello Saver account: tier >$500k",
-        "My State PM Production — Hello Saver account: tier <$500k",
-        "My State PM Production — Hello Saver account: tier Welcome Rate"
-      ]
+      "count": 0,
+      "examples": []
     },
     {
       "code": "BONUS_FREE_TEXT_ONLY",
       "description": "Bonus rate whose conditions exist only as free text",
-      "count": 34,
+      "count": 32,
       "examples": [
         "AMB Bank Product  — Online Saver: The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 a…",
         "Bank of China — Term Deposit AUD 1M: Term Deposit AUD 1M,Rollover Bonus Rate, when your 1 month term deposit auto rollover to the new term.",
@@ -814,14 +814,14 @@
     {
       "code": "HEADLINE_IMPLAUSIBLE",
       "description": "Base + stacked bonuses at $10k above 9% — likely a \"total rate\" bonus double-counted, or bad data",
-      "count": 8,
+      "count": 7,
       "examples": [
         "Defence Bank Limited — Salute Account: base 4.25% + bonus 6.00%",
-        "My State PM Production — Bonus Saver: base — + bonus 10.95%",
         "Traditional Credit Union — S1 Everyday Account: base 200.00% + bonus —",
         "Traditional Credit Union — S2 Budget Account: base 200.00% + bonus —",
         "Traditional Credit Union — S3 Christmas Club Account: base 225.00% + bonus —",
-        "Traditional Credit Union — S4 Family/Clan/Group Account: base 225.00% + bonus —"
+        "Traditional Credit Union — S4 Family/Clan/Group Account: base 225.00% + bonus —",
+        "Traditional Credit Union — S6 Student Account: base 200.00% + bonus —"
       ]
     },
     {
@@ -866,7 +866,7 @@
     {
       "code": "NON_PERSONAL_PRODUCT",
       "description": "Business / SMSF / trust / organisation product (to exclude for a household)",
-      "count": 279,
+      "count": 277,
       "examples": [
         "AMP Bank GO — AMP Bank GO 12 Month Business Term Deposit",
         "AMP Bank GO — AMP Bank GO 6 Month Business Term Deposit",
@@ -887,16 +887,6 @@
       "intro": 0.065,
       "headline": 0.1205,
       "note": "4 base alternatives; intro may be total"
-    },
-    {
-      "brand": "My State PM Production",
-      "product": "Bonus Saver",
-      "productId": "f2c94853-abb7-4c8e-ae43-66427d186380",
-      "base": null,
-      "bonus": 0.1095,
-      "intro": null,
-      "headline": 0.1095,
-      "note": "2 bonuses stacked"
     },
     {
       "brand": "Defence Bank Limited",
@@ -1127,6 +1117,16 @@
       "intro": 0.0535,
       "headline": 0.058499999999999996,
       "note": "intro may be total"
+    },
+    {
+      "brand": "Great Southern Bank",
+      "product": "Goal Saver",
+      "productId": "2000-3200",
+      "base": 0.005,
+      "bonus": 0.0535,
+      "intro": null,
+      "headline": 0.058499999999999996,
+      "note": ""
     }
   ],
   "topTd12": [
@@ -1282,13 +1282,13 @@
     }
   ],
   "td12Coverage": {
-    "products": 338,
-    "with12m": 98
+    "products": 333,
+    "with12m": 93
   },
   "review": {
     "stats": {
-      "candidates": 132,
-      "reviewed": 131,
+      "candidates": 130,
+      "reviewed": 129,
       "rateOnly": 42,
       "reworded": 1,
       "stale": 0,
